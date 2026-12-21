@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Our Services | PERFECT AI SOLUTIONS</title>
+    <meta
+      name="description"
+      content="Explore Web Development, Digital Marketing, AI Automation and Software Development services by PERFECT AI SOLUTIONS."
+    />
+
+    <meta name="theme-color" content="#f5f8fc" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="features.css" />
+    <link rel="stylesheet" href="theme.css" />
+
+    <style>
+      .services-overview {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px;
+      }
+
+      .service-category {
+        display: block;
+        padding: 25px;
+        border-radius: 22px;
+        background: linear-gradient(145deg, #102b42, #071827);
+        border: 1px solid rgba(80, 220, 255, 0.25);
+        text-decoration: none;
+        transition: 0.35s ease;
+      }
+
+      .service-category:hover {
+        transform: translateY(-6px);
+        border-color: #55eaff;
+        box-shadow: 0 15px 40px rgba(0, 210, 255, 0.13);
+      }
+
+      .service-category-header {
+        margin-bottom: 22px;
+      }
+
+      .service-category-header h2 {
+        color: #fff;
+        font-size: 25px;
+        margin-bottom: 8px;
+      }
+
+      .service-category-header h2 span {
+        color: #55eaff;
+      }
+
+      .service-category-header p {
+        color: #c4d5e2;
+        font-size: 14px;
+        line-height: 1.7;
+      }
+
+      .sub-services-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .sub-service-card {
+        min-height: 115px;
+        padding: 17px;
+        border-radius: 13px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        background-image:
+          linear-gradient(0deg, rgba(2, 12, 25, 0.96), rgba(2, 12, 25, 0.35)),
+          var(--card-image);
+        background-size: cover;
+        background-position: center;
+        border: 1px solid rgba(255, 255, 255, 0.13);
+        transition: 0.3s ease;
+      }
+
+      .service-category:hover .sub-service-card {
+        border-color: rgba(85, 234, 255, 0.25);
+      }
+
+      .sub-service-card h3 {
+        color: #fff;
+        font-size: 14px;
+        margin: 0;
+      }
+
+      .service-category-footer {
+        margin-top: 22px;
+        color: #55eaff;
+        font-weight: 700;
+        font-size: 14px;
+      }
+
+      @media (max-width: 850px) {
+        .services-overview {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media (max-width: 500px) {
+        .service-category {
+          padding: 18px;
+        }
+
+        .sub-services-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+
+        .sub-service-card {
+          min-height: 105px;
+          padding: 10px;
+        }
+
+        .sub-service-card h3 {
+          font-size: 12px;
+          overflow-wrap: anywhere;
+        }
+      }
+    </style>
+    <link rel="stylesheet" href="mobile-backgrounds.css" />
+  <link rel="stylesheet" href="perfect-ai-visual-redesign.css" />
+</head>
+
+  <body class="site-theme services-page pas-services">
+    <div id="scrollProgress"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+      <div class="nav-container">
+        <a href="index.html" class="logo" aria-label="PERFECT AI SOLUTIONS Home"><img src="images/perfect-ai-solutions-logo.png" alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow" style="display:block;width:190px;max-width:42vw;height:auto;object-fit:contain;"></a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="mainNavbar"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="navbar" id="mainNavbar" aria-label="Main navigation">
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About Us</a>
+          <a href="services.html" class="active">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="index.html#contact">Contact</a>
+          <a
+            href="https://wa.me/919384938974"
+            class="nav-cta"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Let's Talk</a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="page-hero page-hero-centered">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="hero-blob blob-a"></span>
+          <span class="hero-blob blob-b"></span>
+          <span class="hero-blob blob-c"></span>
+
+          <svg
+            class="hero-waves wave-back"
+            viewBox="0 0 2880 420"
+            preserveAspectRatio="none"
+          >
+            <defs>
+              <linearGradient
+                id="waveGradBack"
+                x1="0"
+                y1="0"
+                x2="1440"
+                y2="0"
+                spreadMethod="reflect"
+              >
+                <stop offset="0" stop-color="#17dcd8" stop-opacity="0.55" />
+                <stop offset="0.55" stop-color="#4f8dff" stop-opacity="0.45" />
+                <stop offset="1" stop-color="#9b4dff" stop-opacity="0.5" />
+              </linearGradient>
+            </defs>
+            <path
+              fill="url(#waveGradBack)"
+              d="M0 210 C262 90 458 90 720 210 S1178 330 1440 210 C1702 90 1898 90 2160 210 S2618 330 2880 210 V420 H0 Z"
+            />
+          </svg>
+
+          <svg
+            class="hero-waves wave-mid"
+            viewBox="0 0 2880 420"
+            preserveAspectRatio="none"
+          >
+            <defs>
+              <linearGradient
+                id="waveGradMid"
+                x1="0"
+                y1="0"
+                x2="1440"
+                y2="0"
+                spreadMethod="reflect"
+              >
+                <stop offset="0" stop-color="#12d4d6" stop-opacity="0.8" />
+                <stop offset="0.5" stop-color="#3b82ff" stop-opacity="0.72" />
+                <stop offset="1" stop-color="#8a3ffc" stop-opacity="0.78" />
+              </linearGradient>
+            </defs>
+            <path
+              fill="url(#waveGradMid)"
+              d="M0 250 C262 170 458 170 720 250 S1178 330 1440 250 C1702 170 1898 170 2160 250 S2618 330 2880 250 V420 H0 Z"
+            />
+          </svg>
+
+          <svg
+            class="hero-waves wave-front"
+            viewBox="0 0 2880 420"
+            preserveAspectRatio="none"
+          >
+            <path
+              fill="rgba(255,255,255,0.28)"
+              d="M0 300 C262 240 458 240 720 300 S1178 360 1440 300 C1702 240 1898 240 2160 300 S2618 360 2880 300 V420 H0 Z"
+            />
+          </svg>
+        </div>
+
+        <div class="page-hero-container">
+          <div class="page-hero-content">
+            <span class="hero-eyebrow"> PERFECT AI SOLUTIONS · WHAT WE DO </span>
+
+            <h1>OUR DIGITAL <span>SOLUTIONS.</span></h1>
+
+            <p>
+              Smart ideas. Powerful technology. Meaningful digital experiences.
+              Discover all the services that help your business move forward.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#services" class="primary-btn">Explore Services</a>
+              <a href="index.html#contact" class="secondary-btn">
+                Start a Project
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="section-heading reveal">
+          <span class="section-tag">OUR EXPERTISE</span>
+          <h2>Our Digital <span>Services</span></h2>
+          <p>Explore our complete range of technology and digital solutions.</p>
+        </div>
+
+        <div class="services-overview">
+          <!-- DIGITAL MARKETING -->
+          <a href="digital-marketing.html" class="service-category reveal">
+            <div class="service-category-header">
+              <h2>01. Digital <span>Marketing</span></h2>
+              <p>Grow your brand and reach more customers online.</p>
+            </div>
+
+            <div class="sub-services-grid">
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&quot;);
+                "
+              >
+                <h3>SEO</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1557838923-2985c318be48?w=700&quot;);
+                "
+              >
+                <h3>Google Ads</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=700&quot;);
+                "
+              >
+                <h3>Meta Ads</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=700&quot;);
+                "
+              >
+                <h3>Social Media Marketing</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=700&quot;);
+                "
+              >
+                <h3>Content Marketing</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=700&quot;);
+                "
+              >
+                <h3>Video Editing</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=700&quot;);
+                "
+              >
+                <h3>Reels & Shorts Creation</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&quot;);
+                "
+              >
+                <h3>Brand Promotion</h3>
+              </div>
+            </div>
+
+            <div class="service-category-footer">
+              Explore Digital Marketing →
+            </div>
+          </a>
+
+          <!-- WEB DEVELOPMENT -->
+          <a href="web-development.html" class="service-category reveal">
+            <div class="service-category-header">
+              <h2>02. Web <span>Development</span></h2>
+              <p>Build a powerful and professional online presence.</p>
+            </div>
+
+            <div class="sub-services-grid">
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700&quot;);
+                "
+              >
+                <h3>Business Website</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700&quot;);
+                "
+              >
+                <h3>E-commerce Website</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=700&quot;);
+                "
+              >
+                <h3>Portfolio Website</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1559028012-481c04fa702d?w=700&quot;);
+                "
+              >
+                <h3>Landing Page Development</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=700&quot;);
+                "
+              >
+                <h3>Custom Web Applications</h3>
+              </div>
+            </div>
+
+            <div class="service-category-footer">Explore Web Development →</div>
+          </a>
+
+          <!-- AI & AUTOMATION -->
+          <a href="ai-automation.html" class="service-category reveal">
+            <div class="service-category-header">
+              <h2>03. AI &amp; <span>Automation</span></h2>
+              <p>Make your business smarter with intelligent automation.</p>
+            </div>
+
+            <div class="sub-services-grid">
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1535378620166-273708d44e4c?w=700&quot;);
+                "
+              >
+                <h3>WhatsApp Automation</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700&quot;);
+                "
+              >
+                <h3>AI Chatbots</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700&quot;);
+                "
+              >
+                <h3>AI Integration</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&quot;);
+                "
+              >
+                <h3>Workflow Automation</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=700&quot;);
+                "
+              >
+                <h3>Business Process Automation</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1556761175-b413da4baf72?w=700&quot;);
+                "
+              >
+                <h3>Lead Capture Automation</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&quot;);
+                "
+              >
+                <h3>Automated Reports & Analytics</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700&quot;);
+                "
+              >
+                <h3>Appointment & Booking Automation</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700&quot;);
+                "
+              >
+                <h3>CRM & Email Automation</h3>
+              </div>
+            </div>
+
+            <div class="service-category-footer">Explore AI & Automation →</div>
+          </a>
+
+          <!-- SOFTWARE DEVELOPMENT -->
+          <a href="software-development.html" class="service-category reveal">
+            <div class="service-category-header">
+              <h2>04. Software <span>Development</span></h2>
+              <p>Powerful software solutions designed for your business.</p>
+            </div>
+
+            <div class="sub-services-grid">
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&quot;);
+                "
+              >
+                <h3>Custom Software Development</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700&quot;);
+                "
+              >
+                <h3>ERP Development</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&quot;);
+                "
+              >
+                <h3>CRM Development</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=700&quot;);
+                "
+              >
+                <h3>Inventory Management</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=700&quot;);
+                "
+              >
+                <h3>Billing & Invoice Software</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=700&quot;);
+                "
+              >
+                <h3>HR & Employee Management</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=700&quot;);
+                "
+              >
+                <h3>Backend & Database Solutions</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700&quot;);
+                "
+              >
+                <h3>School & College Management</h3>
+              </div>
+            </div>
+
+            <div class="service-category-footer">
+              Explore Software Development →
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="final-cta-section">
+        <div class="final-cta-box reveal">
+          <span class="section-tag">LET'S COLLABORATE</span>
+          <h2>Have a Project <span>in Mind?</span></h2>
+          <p>Let's turn your idea into a powerful digital experience.</p>
+
+          <a
+            href="https://wa.me/919384938974"
+            class="primary-btn"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Let's Talk
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-column footer-brand">
+          <a href="index.html" class="logo" aria-label="PERFECT AI SOLUTIONS"><img src="images/perfect-ai-solutions-logo.png" alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow" style="display:block;width:190px;max-width:42vw;height:auto;object-fit:contain;"></a>
+          <p>
+            Building digital experiences through innovation, technology and
+            creativity.
+          </p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Quick Links</h3>
+          <a href="index.html#home">Home</a>
+          <a href="index.html#about">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Our Services</h3>
+          <a href="services.html#services">Web Development</a>
+          <a href="services.html#services">Digital Marketing</a>
+          <a href="services.html#services">AI &amp; Automation</a>
+          <a href="services.html#services">Software Development</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Contact</h3>
+          <a
+            href="https://wa.me/919384938974"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            +91 93849 38974
+          </a>
+          <a href="mailto:perfectaisolution@gmail.com">
+            perfectaisolution@gmail.com
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 PERFECT AI SOLUTIONS. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <button type="button" id="backToTop" aria-label="Back to top">↑</button>
+
+    <script type="module" src="script.js"></script>
+    <script src="site-enhancements.js" defer></script>
+    <script src="perfect-ai-intro.js" defer></script>
+</body>
+</html>

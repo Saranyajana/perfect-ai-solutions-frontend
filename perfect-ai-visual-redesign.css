@@ -1,0 +1,309 @@
+/* PERFECT AI SOLUTIONS — page-specific visual layer
+   This file is intentionally additive: existing layout, forms, APIs and navigation remain in place. */
+:root {
+  --pas-ink: #17243a;
+  --pas-blue: #2369d8;
+  --pas-cyan: #37c5df;
+  --pas-paper: #f6f9fd;
+}
+html { scroll-behavior: smooth; }
+body[class*="pas-"] {
+  background-color: #f5f8fc !important;
+  color: var(--pas-ink);
+  position: relative;
+  isolation: isolate;
+}
+body[class*="pas-"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    linear-gradient(115deg, rgba(250,252,255,.94), rgba(242,248,255,.80) 48%, rgba(245,250,255,.91)),
+    var(--pas-page-bg, radial-gradient(circle at 78% 18%, #d8edff, #f7faff 55%, #edf3fb));
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+body[class*="pas-"]::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .48;
+  background-image: radial-gradient(rgba(35,105,216,.16) .7px, transparent .7px);
+  background-size: 24px 24px;
+  mask-image: linear-gradient(to bottom, black, transparent 82%);
+}
+.pas-home { --pas-page-bg: url("images/home-tech-background1.png"); }
+.pas-home-alt { --pas-page-bg: url("images/perfect-ai-hero-bg.png"); }
+.pas-about { --pas-page-bg: url("images/about-background1.png"); }
+.pas-services { --pas-page-bg: url("images/services-bg.jpg"); }
+.pas-web { --pas-page-bg: url("images/web-hero1.png"); }
+.pas-software { --pas-page-bg: url("images/Software-bg1.png"); }
+.pas-automation { --pas-page-bg: url("images/ai-bg2.png"); }
+.pas-marketing { --pas-page-bg: url("images/digital-marketing-bg1.png"); }
+.pas-design { --pas-page-bg: url("images/3d-modeling.jpg"); }
+.pas-portfolio { --pas-page-bg: url("assets/portfolio-bg.png"); }
+.pas-project { --pas-page-bg: url("images/ai-modeling.jpg"); }
+.pas-civil { --pas-page-bg: url("images/about-background.png"); }
+
+/* Calm, premium glass surfaces; avoid changing controls or component geometry. */
+body[class*="pas-"] .header,
+body[class*="pas-"] header.header {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+body[class*="pas-"] img { max-width: 100%; }
+body[class*="pas-"] :focus-visible {
+  outline: 3px solid rgba(48,139,232,.75);
+  outline-offset: 3px;
+}
+
+/* Distinct page intro: same brand asset, page-specific motion treatment. */
+.pas-intro {
+  --intro-accent: #3a8ce8;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  padding: 28px;
+  background:
+    radial-gradient(ellipse at 50% 46%, rgba(255,255,255,.98), rgba(240,247,255,.96) 45%, rgba(222,237,252,.98)),
+    #f5f9ff;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity .65s ease, visibility .65s ease;
+}
+.pas-intro.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
+.pas-intro__scene {
+  position: absolute;
+  inset: -12%;
+  opacity: .7;
+  background:
+    radial-gradient(circle at 50% 50%, transparent 0 15%, rgba(57,139,226,.12) 15.2% 15.5%, transparent 15.8% 27%, rgba(57,139,226,.10) 27.2% 27.5%, transparent 27.8%),
+    repeating-linear-gradient(125deg, transparent 0 62px, rgba(51,135,222,.09) 63px 64px, transparent 65px 128px);
+  animation: pas-scene-drift 8s linear infinite;
+}
+.pas-intro__orb {
+  position: absolute;
+  width: min(42vw, 420px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(49,137,226,.25);
+  border-radius: 50%;
+  box-shadow: 0 0 80px rgba(59,146,228,.13), inset 0 0 55px rgba(59,146,228,.08);
+  animation: pas-orbit 5s ease-in-out infinite;
+}
+.pas-intro__orb::before, .pas-intro__orb::after {
+  content: "";
+  position: absolute;
+  inset: 12%;
+  border: 1px solid rgba(55,197,223,.28);
+  border-radius: 50%;
+  transform: rotateX(66deg) rotate(22deg);
+}
+.pas-intro__orb::after { inset: 22%; transform: rotateY(68deg) rotate(-35deg); }
+.pas-intro__content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(760px, 92vw);
+  text-align: center;
+  animation: pas-logo-arrive 1.15s cubic-bezier(.2,.8,.2,1) both;
+}
+.pas-intro__logo {
+  display: block;
+  width: min(650px, 84vw);
+  height: auto;
+  max-height: 245px;
+  object-fit: contain;
+  filter: drop-shadow(0 18px 30px rgba(28,76,137,.12));
+}
+.pas-intro__line {
+  width: min(320px, 55vw);
+  height: 2px;
+  margin-top: 25px;
+  overflow: hidden;
+  background: rgba(42,115,196,.14);
+}
+.pas-intro__line::after {
+  content: "";
+  display: block;
+  width: 42%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, #2f83df, #47c8df, transparent);
+  animation: pas-progress 1.65s ease-in-out infinite;
+}
+.pas-intro__skip {
+  position: absolute;
+  z-index: 3;
+  right: 24px;
+  bottom: 22px;
+  border: 1px solid rgba(35,105,216,.25);
+  border-radius: 999px;
+  padding: 10px 17px;
+  color: #244b7d;
+  background: rgba(255,255,255,.72);
+  font: 600 12px/1.2 system-ui, sans-serif;
+  letter-spacing: .12em;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+.pas-intro--home { --intro-accent: #3188e8; }
+.pas-intro--home .pas-intro__scene { animation: pas-pulse 3s ease-in-out infinite; }
+.pas-intro--home-alt .pas-intro__orb { transform: scale(.72); animation: pas-expand 2.5s ease-out infinite; }
+.pas-intro--about .pas-intro__scene { background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.9) 49%, transparent 63%); animation: pas-light-sweep 3s ease-in-out infinite; }
+.pas-intro--services .pas-intro__orb { border-radius: 28%; transform: rotate(45deg); animation: pas-turn 6s linear infinite; }
+.pas-intro--web .pas-intro__orb { border-radius: 12px; transform: perspective(500px) rotateY(-22deg); animation: pas-window 3.2s ease-in-out infinite; }
+.pas-intro--software .pas-intro__orb { border-radius: 22%; transform: rotate(45deg) scale(.8); animation: pas-assemble 2.8s ease-in-out infinite; }
+.pas-intro--automation .pas-intro__scene { background: radial-gradient(circle, transparent 0 9%, rgba(55,197,223,.25) 9.2% 9.5%, transparent 9.7% 25%), repeating-radial-gradient(circle, transparent 0 34px, rgba(49,137,226,.12) 35px 36px); animation: pas-network 5s linear infinite; }
+.pas-intro--marketing .pas-intro__orb { border-radius: 50% 50% 12% 50%; transform: rotate(-25deg); animation: pas-growth 2.7s ease-in-out infinite; }
+.pas-intro--design .pas-intro__orb { border-radius: 32%; transform: rotate(15deg) scale(.86); animation: pas-design-float 3s ease-in-out infinite; }
+.pas-intro--portfolio .pas-intro__scene { background: repeating-linear-gradient(90deg, transparent 0 10%, rgba(53,126,205,.1) 10.1% 10.25%, transparent 10.35% 20%); animation: pas-gallery 5s ease-in-out infinite; }
+.pas-intro--project .pas-intro__orb { border-radius: 18%; transform: rotateX(60deg) rotateZ(20deg); animation: pas-project-turn 4s ease-in-out infinite; }
+.pas-intro--civil .pas-intro__orb { border-radius: 8px; transform: rotate(45deg) scale(.72); animation: pas-architecture 3s ease-in-out infinite; }
+
+@keyframes pas-logo-arrive { from { opacity: 0; transform: translateY(22px) scale(.94); filter: blur(8px); } to { opacity: 1; transform: none; filter: blur(0); } }
+@keyframes pas-progress { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+@keyframes pas-scene-drift { to { transform: rotate(360deg) scale(1.08); } }
+@keyframes pas-orbit { 50% { transform: scale(1.08) rotate(90deg); } }
+@keyframes pas-pulse { 50% { transform: scale(1.08); opacity: .9; } }
+@keyframes pas-expand { 0% { transform: scale(.5); opacity: .2; } 65% { transform: scale(1.18); opacity: .8; } 100% { transform: scale(1.35); opacity: 0; } }
+@keyframes pas-light-sweep { 0%,100% { transform: translateX(-20%); opacity: .2; } 50% { transform: translateX(20%); opacity: .9; } }
+@keyframes pas-turn { to { rotate: 405deg; } }
+@keyframes pas-window { 50% { transform: perspective(500px) rotateY(22deg) scale(1.06); } }
+@keyframes pas-assemble { 0%,100% { scale: .75; rotate: 0deg; } 50% { scale: 1.08; rotate: 90deg; } }
+@keyframes pas-network { to { transform: rotate(360deg); } }
+@keyframes pas-growth { 50% { transform: rotate(5deg) scale(1.16); } }
+@keyframes pas-design-float { 50% { transform: rotate(-12deg) scale(1.06) translateY(-12px); } }
+@keyframes pas-gallery { 50% { transform: translateX(5%) scale(1.05); } }
+@keyframes pas-project-turn { 50% { transform: rotateX(20deg) rotateZ(200deg) scale(1.12); } }
+@keyframes pas-architecture { 50% { transform: rotate(135deg) scale(1.03); } }
+
+@media (max-width: 700px) {
+  body[class*="pas-"]::before { background-position: center top; }
+  .pas-intro { padding: 18px; }
+  .pas-intro__logo { width: min(88vw, 520px); max-height: 180px; }
+  .pas-intro__orb { width: 68vw; }
+  .pas-intro__skip { right: 16px; bottom: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pas-intro *, .pas-intro__scene, .pas-intro__orb, .pas-intro__content { animation: none !important; transition: none !important; }
+}
+
+
+/* ==========================================================
+   Page-specific hero photography + responsive framing
+   Brand logo and existing page content are left untouched.
+   ========================================================== */
+.pas-home .hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.80), rgba(7,30,63,.40) 58%, rgba(5,18,43,.24)), url("images/home-tech-background1.png") !important;
+  background-size: cover !important;
+  background-position: center 44% !important;
+  background-repeat: no-repeat !important;
+}
+.pas-about .about-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.40)), url("images/about-background1.png") !important;
+  background-size: cover !important; background-position: center 42% !important;
+}
+.pas-services .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.80), rgba(7,30,63,.38)), url("images/services-bg.jpg") !important;
+  background-size: cover !important; background-position: center 44% !important;
+}
+.pas-web .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.36)), url("images/web-hero1.png") !important;
+  background-size: cover !important; background-position: center 45% !important;
+}
+.pas-software .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.36)), url("images/Software-bg1.png") !important;
+  background-size: cover !important; background-position: center 45% !important;
+}
+.pas-automation .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.36)), url("images/ai-bg2.png") !important;
+  background-size: cover !important; background-position: center 45% !important;
+}
+.pas-marketing .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.36)), url("images/digital-marketing-bg1.png") !important;
+  background-size: cover !important; background-position: center 45% !important;
+}
+.pas-design .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.36)), url("images/3d-modeling.jpg") !important;
+  background-size: cover !important; background-position: center 45% !important;
+}
+.pas-portfolio .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.36)), url("assets/portfolio-bg.png") !important;
+  background-size: cover !important; background-position: center 45% !important;
+}
+.pas-project .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.36)), url("images/ai-modeling.jpg") !important;
+  background-size: cover !important; background-position: center 45% !important;
+}
+.pas-civil .page-hero {
+  background-image: linear-gradient(90deg, rgba(5,18,43,.82), rgba(7,30,63,.36)), url("images/about-background.png") !important;
+  background-size: cover !important; background-position: center 45% !important;
+}
+/* Keep hero content above the photographic treatment. */
+.pas-home .hero > *,
+body[class*="pas-"] .page-hero > *,
+.pas-about .about-hero > * { position: relative; z-index: 1; }
+body[class*="pas-"] .hero-bg { pointer-events: none; }
+
+/* Premium, readable homepage-only intro. */
+#pas-home-intro {
+  position: fixed; inset: 0; z-index: 1000000; display: grid; place-items: center;
+  overflow: hidden; padding: 28px;
+  color: #fff; background: radial-gradient(ellipse at 50% 45%, #163e70 0%, #091d3b 48%, #050f24 100%);
+  opacity: 1; visibility: visible; transition: opacity .6s ease, visibility .6s ease;
+}
+#pas-home-intro.is-exiting { opacity: 0; visibility: hidden; pointer-events: none; }
+.pas-intro-grid { position: absolute; inset: 0; opacity: .20;
+  background-image: linear-gradient(rgba(100,190,255,.18) 1px, transparent 1px), linear-gradient(90deg, rgba(100,190,255,.18) 1px, transparent 1px);
+  background-size: 54px 54px; mask-image: radial-gradient(ellipse, #000 10%, transparent 78%); }
+.pas-intro-glow { position: absolute; width: min(70vw,650px); aspect-ratio: 1; border-radius: 50%; filter: blur(2px); pointer-events: none; }
+.pas-intro-glow-one { background: radial-gradient(circle, rgba(29,155,255,.23), transparent 68%); top: -30%; left: -15%; }
+.pas-intro-glow-two { background: radial-gradient(circle, rgba(91,79,255,.20), transparent 68%); bottom: -38%; right: -12%; }
+.pas-intro-center { position: relative; z-index: 2; width: min(850px, 94vw); display: flex; flex-direction: column; align-items: center; text-align: center; animation: pasIntroRise .9s cubic-bezier(.2,.8,.2,1) both; }
+.pas-intro-ring { position: absolute; z-index: -1; top: 50%; left: 50%; width: min(72vw,660px); aspect-ratio: 1; border: 1px solid rgba(113,210,255,.25); border-radius: 50%; transform: translate(-50%,-55%); box-shadow: 0 0 90px rgba(38,151,255,.12), inset 0 0 70px rgba(38,151,255,.08); animation: pasIntroPulse 3s ease-in-out infinite; }
+.pas-intro-brand { display: block; width: min(570px, 82vw); max-height: 190px; object-fit: contain; filter: drop-shadow(0 15px 35px rgba(0,0,0,.3)); }
+.pas-intro-kicker { margin-top: 28px; color: #7ce9ff; font: 700 11px/1.4 system-ui,sans-serif; letter-spacing: .32em; }
+.pas-intro-center h1 { margin: 13px 0 0; color: #fff; font: 800 clamp(29px,5vw,54px)/1.12 system-ui,sans-serif; letter-spacing: -.035em; }
+.pas-intro-center h1 span { display: block; color: #7ddfff; }
+.pas-intro-center p { max-width: 590px; margin: 18px auto 0; color: rgba(232,244,255,.82); font: 400 clamp(13px,1.5vw,16px)/1.75 system-ui,sans-serif; }
+.pas-intro-progress { width: min(270px,55vw); height: 3px; margin-top: 30px; overflow: hidden; border-radius: 9px; background: rgba(255,255,255,.18); }
+.pas-intro-progress span { display: block; width: 40%; height: 100%; border-radius: inherit; background: linear-gradient(90deg,#2b9fff,#73f0ff); animation: pasIntroLoad 3.35s ease-in-out forwards; }
+.pas-intro-skip { margin-top: 25px; border: 1px solid rgba(150,214,255,.35); border-radius: 99px; padding: 9px 17px; color: #eaf8ff; background: rgba(255,255,255,.07); font: 600 11px system-ui,sans-serif; letter-spacing: .12em; cursor: pointer; }
+.pas-intro-skip span { margin-left: 7px; color: #7ce9ff; }
+@keyframes pasIntroRise { from { opacity: 0; transform: translateY(24px) scale(.97); filter: blur(8px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes pasIntroPulse { 50% { transform: translate(-50%,-55%) scale(1.07); opacity: .55; } }
+@keyframes pasIntroLoad { from { transform: translateX(-110%); } to { transform: translateX(260%); } }
+
+@media (max-width: 768px) {
+  .pas-home .hero, .pas-about .about-hero, body[class*="pas-"] .page-hero {
+    background-size: cover !important; background-repeat: no-repeat !important;
+    background-position: center center !important;
+  }
+  .pas-home .hero { background-position: 58% center !important; }
+  .pas-about .about-hero { background-position: 60% center !important; }
+  .pas-intro-center { width: min(560px, 92vw); }
+  .pas-intro-brand { width: min(440px, 88vw); max-height: 135px; }
+  .pas-intro-kicker { margin-top: 20px; font-size: 9px; letter-spacing: .22em; }
+  .pas-intro-center p { max-width: 430px; }
+  .pas-intro-ring { width: 92vw; }
+}
+@media (max-width: 430px) {
+  #pas-home-intro { padding: 20px; }
+  .pas-intro-brand { width: 90vw; max-height: 110px; }
+  .pas-intro-center h1 { font-size: clamp(27px,8vw,36px); }
+  .pas-intro-center p { font-size: 13px; line-height: 1.6; }
+  .pas-intro-kicker { font-size: 8px; letter-spacing: .17em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #pas-home-intro *, #pas-home-intro *::before { animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+}
