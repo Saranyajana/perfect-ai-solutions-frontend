@@ -1,0 +1,319 @@
+/* ==========================================================================
+   PERFECT AI SOLUTIONS — visual redesign layer
+   Loaded LAST on every public page (after mobile-backgrounds.css).
+   Owns: hero backgrounds, hero text/nav contrast, brand-blue buttons.
+   It deliberately uses `:root body…` selectors so it wins over the older
+   !important rules in theme.css / home.css / features.css / style.css
+   without editing them.  Images live in /images/bg-*.webp (one per page).
+   ========================================================================== */
+
+:root {
+  --pas-ink: #040813;
+  --pas-navy: #08122b;
+  --pas-royal: #2f66e0;
+  --pas-royal-deep: #2557c8;
+  --pas-azure: #5b8def;
+  --pas-sky: #8fb4ff;
+  --pas-ice: #e3edff;
+}
+
+/* ---------- 1. one cinematic background per page ---------- */
+body.home-page:not(.about-page) { --pas-hero: url("images/home-tech-background.png"); }
+body.about-page                 { --pas-hero: url("images/about-background.png"); }
+body.services-page              { --pas-hero: url("images/services-bg.jpg"); }
+body.web-page                   { --pas-hero: url("images/web-hero.png"); }
+body.software-page              { --pas-hero: url("images/Software-bg1.png"); }
+body.ai-page                    { --pas-hero: url("images/ai-bg1.png"); }
+body.dm-page                    { --pas-hero: url("images/digital-marketing-bg1.png"); }
+body.ux-page                    { --pas-hero: url("images/web-hero1.png"); }
+body.civil-page                 { --pas-hero: url("images/about-background1.png"); }
+body.portfolio-page             { --pas-hero: url("images/home-tech-background1.png"); }
+body.project-details-page       { --pas-hero: url("images/Software-bg.png"); }
+body { --pas-pos: center center; }
+
+:root body.home-page:not(.about-page) .hero,
+:root body.about-page .about-hero,
+:root body.site-theme .page-hero {
+  background:
+    linear-gradient(180deg, rgba(24, 30, 42, 0.38) 0%, rgba(24, 30, 42, 0.48) 55%, rgba(24, 30, 42, 0.62) 100%),
+    var(--pas-hero) var(--pas-pos) / cover no-repeat,
+    #eaf2ff !important;
+  color: var(--pas-ice);
+}
+
+/* centered heroes (Services, Project Details): calm the scene behind the headline */
+:root body.site-theme .page-hero.page-hero-centered {
+  background:
+    radial-gradient(ellipse 70% 78% at 50% 52%, rgba(24, 30, 42, 0.48) 0%, rgba(24, 30, 42, 0.25) 65%, rgba(24, 30, 42, 0.12) 100%),
+    linear-gradient(180deg, rgba(24, 30, 42, 0.38) 0%, rgba(24, 30, 42, 0.48) 55%, rgba(24, 30, 42, 0.62) 100%),
+    var(--pas-hero) var(--pas-pos) / cover no-repeat,
+    #eaf2ff !important;
+}
+
+/* Portfolio spotlight card: its old photo had text baked into it, which
+   clashed with the live text. Glass panel instead. */
+:root body.portfolio-page .portfolio-hero-spotlight {
+  background: linear-gradient(145deg, rgba(14, 32, 92, 0.8), rgba(6, 14, 38, 0.92)) !important;
+  border-color: rgba(143, 180, 255, 0.35) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* old teal/purple animated blobs + waves: retired */
+:root body.home-page .hero .hero-bg,
+:root body.site-theme .page-hero .hero-bg {
+  display: none !important;
+}
+:root body.home-page .hero::before,
+:root body.home-page .hero::after,
+:root body.site-theme .page-hero::before,
+:root body.site-theme .page-hero::after {
+  background-image: none !important;
+}
+
+/* ---------- 2. hero text stays readable on the dark scenes ---------- */
+:root body.home-page .hero h1,
+:root body.about-page .about-hero h1,
+:root body.site-theme .page-hero h1 {
+  color: #fff !important;
+  text-shadow: 0 2px 28px rgba(3, 8, 24, 0.65);
+}
+:root body.home-page .hero h1 span,
+:root body.about-page .about-hero h1 span,
+:root body.site-theme .page-hero h1 span {
+  background: linear-gradient(90deg, #8fb4ff 0%, #c9dcff 55%, #ffffff 100%) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+  text-shadow: none;
+}
+:root body.home-page .hero p,
+:root body.about-page .about-hero p,
+:root body.site-theme .page-hero p,
+:root body.site-theme .page-hero .hero-subtitle {
+  color: rgba(231, 239, 255, 0.9) !important;
+  text-shadow: 0 2px 14px rgba(3, 8, 24, 0.7);
+}
+:root body.site-theme .page-hero .hero-subtitle {
+  color: var(--pas-sky) !important;
+}
+:root body.home-page .hero .hero-eyebrow,
+:root body.about-page .about-tag,
+:root body.site-theme .page-hero .hero-eyebrow {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(143, 180, 255, 0.45) !important;
+  color: #c9dcff !important;
+  -webkit-text-fill-color: #c9dcff !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  backdrop-filter: blur(6px);
+}
+:root body.home-page .hero .hero-trust span,
+:root body.site-theme .page-hero .hero-trust span {
+  color: #dbe7ff !important;
+  text-shadow: 0 1px 10px rgba(3, 8, 24, 0.7);
+}
+
+/* ---------- 3. brand-blue actions (replaces teal/purple) ---------- */
+:root body.home-page .hero .primary-btn,
+:root body.site-theme .page-hero .primary-btn,
+:root body.about-page .about-button,
+:root body .nav-cta {
+  background: linear-gradient(135deg, #4b82f4 0%, #2557c8 100%) !important;
+  color: #fff !important;
+  border: 1px solid rgba(255, 255, 255, 0.22) !important;
+  box-shadow: 0 10px 28px rgba(37, 87, 200, 0.45) !important;
+}
+:root body.home-page .hero .secondary-btn,
+:root body.site-theme .page-hero .secondary-btn {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #fff !important;
+  border: 1px solid rgba(227, 237, 255, 0.5) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* ---------- 4. transparent header over the dark hero (desktop) ---------- */
+@media (min-width: 901px) {
+  :root body .header:not(.scrolled) .navbar > a:not(.nav-cta),
+  :root body .header:not(.scrolled) .navbar > a:not(.nav-cta):visited {
+    color: #eaf1ff !important;
+    text-shadow: 0 1px 12px rgba(3, 8, 24, 0.55);
+  }
+  :root body .header:not(.scrolled) .navbar > a:not(.nav-cta):hover,
+  :root body .header:not(.scrolled) .navbar > a.active:not(.nav-cta) {
+    color: #fff !important;
+  }
+}
+/* the logo artwork has a white background: give its tile a clean edge */
+.header .logo img {
+  border-radius: 10px;
+  box-shadow: 0 6px 22px rgba(3, 8, 24, 0.35);
+}
+
+/* ---------- 5. small screens: frame the visual mass, keep text clear ---------- */
+@media (max-width: 768px) {
+  body { --pas-pos: 68% center; }
+  :root body.home-page:not(.about-page) .hero,
+  :root body.about-page .about-hero,
+  :root body.site-theme .page-hero {
+    background:
+      linear-gradient(180deg, rgba(24, 30, 42, 0.38) 0%, rgba(24, 30, 42, 0.48) 55%, rgba(24, 30, 42, 0.62) 100%),
+      var(--pas-hero) var(--pas-pos) / cover no-repeat,
+      #eaf2ff !important;
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+  }
+}
+
+/* ---------- 6. Contact: professional "communication" environment ---------- */
+:root body section.contact-section.section {
+  background:
+    linear-gradient(180deg, rgba(4, 8, 19, 0.74) 0%, rgba(4, 8, 19, 0.5) 38%, rgba(4, 8, 19, 0.8) 100%),
+    url("images/bg-contact.webp") 70% center / cover no-repeat,
+    #060d22 !important;
+}
+:root body section.contact-section .section-heading h2 {
+  color: #fff !important;
+  text-shadow: 0 2px 24px rgba(3, 8, 24, 0.6);
+}
+:root body section.contact-section .section-heading h2 span {
+  background: linear-gradient(90deg, #8fb4ff, #dbe7ff) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+}
+:root body section.contact-section .section-heading p {
+  color: rgba(231, 239, 255, 0.88) !important;
+}
+:root body section.contact-section .section-heading .section-tag {
+  background: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(143, 180, 255, 0.45) !important;
+  color: #c9dcff !important;
+  -webkit-text-fill-color: #c9dcff !important;
+}
+:root body section.contact-section button[type="submit"],
+:root body section.contact-section .submit-btn {
+  background: linear-gradient(135deg, #4b82f4 0%, #2557c8 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 10px 28px rgba(37, 87, 200, 0.4) !important;
+}
+/* scroll-progress bar: brand blue instead of teal/purple */
+#scrollProgress {
+  background: linear-gradient(90deg, #2f66e0, #8fb4ff) !important;
+}
+/* headings inside the dark contact info card must be light (were navy on near-black) */
+:root body section.contact-section .contact-info h2 {
+  color: #fff !important;
+}
+:root body section.contact-section .contact-info h2 span {
+  background: linear-gradient(90deg, #8fb4ff, #dbe7ff) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  color: transparent !important;
+}
+
+/* ---------- 7. brand palette: royal blue replaces teal/violet site-wide ---------- */
+body.site-theme {
+  --cyan: #5b8def;
+  --cyan-bright: #8fb4ff;
+  --violet: #2f66e0;
+  --blue: #2f66e0;
+  --grad: linear-gradient(100deg, #8fb4ff 0%, #2f66e0 55%, #1b3fa0 100%);
+  --grad-text: linear-gradient(90deg, #2f66e0 0%, #2557c8 50%, #1b3fa0 100%);
+}
+/* About page: plum/pink accents -> brand blue */
+:root body.about-page .about-tag,
+:root body.about-page .founder-role,
+:root body.about-page .industries-grid article span,
+:root body.about-page .future-grid article span,
+:root body.about-page .innovation-content h2 { color: #2557c8 !important; }
+:root body.about-page .about-hero .about-tag {
+  color: #c9dcff !important;
+  border-radius: 999px;
+  padding: 8px 18px;
+}
+:root body.about-page .about-hero h1 span {
+  color: transparent !important;
+}
+
+
+/* ---------- 8. responsive, colourful hero treatment ---------- */
+:root body.home-page:not(.about-page) .hero,
+:root body.about-page .about-hero,
+:root body.site-theme .page-hero {
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-position: center center !important;
+  isolation: isolate;
+}
+:root body.home-page .hero h1,
+:root body.about-page .about-hero h1,
+:root body.site-theme .page-hero h1,
+:root body.home-page .hero p,
+:root body.about-page .about-hero p,
+:root body.site-theme .page-hero p,
+:root body.site-theme .page-hero .hero-subtitle {
+  position: relative;
+  z-index: 1;
+  color: #fff !important;
+  text-shadow: 0 2px 5px rgba(15, 22, 34, .9), 0 8px 24px rgba(15, 22, 34, .55) !important;
+}
+:root body.home-page .hero h1 span,
+:root body.about-page .about-hero h1 span,
+:root body.site-theme .page-hero h1 span {
+  background: linear-gradient(90deg, #fff2a8, #ffffff 55%, #d8f4ff) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  filter: drop-shadow(0 2px 5px rgba(15,22,34,.55));
+}
+@media (max-width: 768px) {
+  :root body.home-page:not(.about-page) .hero,
+  :root body.about-page .about-hero,
+  :root body.site-theme .page-hero {
+    min-height: clamp(560px, 82svh, 760px);
+    background-position: center center !important;
+  }
+  :root body.home-page .hero .hero-content,
+  :root body.about-page .about-hero .about-hero-content,
+  :root body.site-theme .page-hero .page-hero-container,
+  :root body.site-theme .page-hero .page-hero-content {
+    width: min(100% - 32px, 680px) !important;
+    max-width: 100% !important;
+    margin-inline: auto !important;
+    padding-inline: 0 !important;
+  }
+  :root body.home-page .hero h1,
+  :root body.about-page .about-hero h1,
+  :root body.site-theme .page-hero h1 {
+    font-size: clamp(2rem, 8vw, 3.3rem) !important;
+    line-height: 1.12 !important;
+    overflow-wrap: anywhere;
+  }
+  :root body.home-page .hero p,
+  :root body.about-page .about-hero p,
+  :root body.site-theme .page-hero p {
+    font-size: clamp(.96rem, 3.8vw, 1.1rem) !important;
+    line-height: 1.65 !important;
+  }
+  :root body.home-page .hero .hero-actions,
+  :root body.site-theme .page-hero .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  :root body.home-page .hero .hero-actions a,
+  :root body.site-theme .page-hero .hero-actions a {
+    max-width: 100%;
+  }
+}
+@media (max-width: 420px) {
+  :root body.home-page:not(.about-page) .hero,
+  :root body.about-page .about-hero,
+  :root body.site-theme .page-hero {
+    min-height: 600px;
+    background-position: 52% center !important;
+  }
+}
