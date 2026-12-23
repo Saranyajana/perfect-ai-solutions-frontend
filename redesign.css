@@ -18,24 +18,53 @@
 }
 
 /* ---------- 1. one cinematic background per page ---------- */
-body.home-page:not(.about-page) { --pas-hero: url("images/home-tech-background.png"); }
-body.about-page                 { --pas-hero: url("images/about-background.png"); }
-body.services-page              { --pas-hero: url("images/services-bg.jpg"); }
-body.web-page                   { --pas-hero: url("images/web-hero.png"); }
-body.software-page              { --pas-hero: url("images/Software-bg1.png"); }
-body.ai-page                    { --pas-hero: url("images/ai-bg1.png"); }
-body.dm-page                    { --pas-hero: url("images/digital-marketing-bg1.png"); }
-body.ux-page                    { --pas-hero: url("images/web-hero1.png"); }
-body.civil-page                 { --pas-hero: url("images/about-background1.png"); }
-body.portfolio-page             { --pas-hero: url("images/home-tech-background1.png"); }
-body.project-details-page       { --pas-hero: url("images/Software-bg.png"); }
-body { --pas-pos: center center; }
+body.home-page:not(.about-page) {
+  --pas-hero: url("./images/hero-background.jpg");
+}
+body.about-page {
+  --pas-hero: url("images/about-background.png");
+}
+body.services-page {
+  --pas-hero: url("images/services-bg.jpg");
+}
+body.web-page {
+  --pas-hero: url("images/web-hero.png");
+}
+body.software-page {
+  --pas-hero: url("images/Software-bg1.png");
+}
+body.ai-page {
+  --pas-hero: url("images/ai-bg1.png");
+}
+body.dm-page {
+  --pas-hero: url("images/digital-marketing-bg1.png");
+}
+body.ux-page {
+  --pas-hero: url("images/web-hero1.png");
+}
+body.civil-page {
+  --pas-hero: url("images/about-background1.png");
+}
+body.portfolio-page {
+  --pas-hero: url("images/home-tech-background1.png");
+}
+body.project-details-page {
+  --pas-hero: url("images/Software-bg.png");
+}
+body {
+  --pas-pos: center center;
+}
 
 :root body.home-page:not(.about-page) .hero,
 :root body.about-page .about-hero,
 :root body.site-theme .page-hero {
   background:
-    linear-gradient(180deg, rgba(24, 30, 42, 0.38) 0%, rgba(24, 30, 42, 0.48) 55%, rgba(24, 30, 42, 0.62) 100%),
+    linear-gradient(
+      180deg,
+      rgba(24, 30, 42, 0.38) 0%,
+      rgba(24, 30, 42, 0.48) 55%,
+      rgba(24, 30, 42, 0.62) 100%
+    ),
     var(--pas-hero) var(--pas-pos) / cover no-repeat,
     #eaf2ff !important;
   color: var(--pas-ice);
@@ -44,8 +73,18 @@ body { --pas-pos: center center; }
 /* centered heroes (Services, Project Details): calm the scene behind the headline */
 :root body.site-theme .page-hero.page-hero-centered {
   background:
-    radial-gradient(ellipse 70% 78% at 50% 52%, rgba(24, 30, 42, 0.48) 0%, rgba(24, 30, 42, 0.25) 65%, rgba(24, 30, 42, 0.12) 100%),
-    linear-gradient(180deg, rgba(24, 30, 42, 0.38) 0%, rgba(24, 30, 42, 0.48) 55%, rgba(24, 30, 42, 0.62) 100%),
+    radial-gradient(
+      ellipse 70% 78% at 50% 52%,
+      rgba(24, 30, 42, 0.48) 0%,
+      rgba(24, 30, 42, 0.25) 65%,
+      rgba(24, 30, 42, 0.12) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(24, 30, 42, 0.38) 0%,
+      rgba(24, 30, 42, 0.48) 55%,
+      rgba(24, 30, 42, 0.62) 100%
+    ),
     var(--pas-hero) var(--pas-pos) / cover no-repeat,
     #eaf2ff !important;
 }
@@ -53,7 +92,11 @@ body { --pas-pos: center center; }
 /* Portfolio spotlight card: its old photo had text baked into it, which
    clashed with the live text. Glass panel instead. */
 :root body.portfolio-page .portfolio-hero-spotlight {
-  background: linear-gradient(145deg, rgba(14, 32, 92, 0.8), rgba(6, 14, 38, 0.92)) !important;
+  background: linear-gradient(
+    145deg,
+    rgba(14, 32, 92, 0.8),
+    rgba(6, 14, 38, 0.92)
+  ) !important;
   border-color: rgba(143, 180, 255, 0.35) !important;
   backdrop-filter: blur(10px);
 }
@@ -74,13 +117,18 @@ body { --pas-pos: center center; }
 :root body.home-page .hero h1,
 :root body.about-page .about-hero h1,
 :root body.site-theme .page-hero h1 {
-  color: #fff !important;
+  color: #1d0d85 !important;
   text-shadow: 0 2px 28px rgba(3, 8, 24, 0.65);
 }
 :root body.home-page .hero h1 span,
 :root body.about-page .about-hero h1 span,
 :root body.site-theme .page-hero h1 span {
-  background: linear-gradient(90deg, #8fb4ff 0%, #c9dcff 55%, #ffffff 100%) !important;
+  background: linear-gradient(
+    90deg,
+    #8fb4ff 0%,
+    #c9dcff 55%,
+    #ffffff 100%
+  ) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -152,12 +200,19 @@ body { --pas-pos: center center; }
 
 /* ---------- 5. small screens: frame the visual mass, keep text clear ---------- */
 @media (max-width: 768px) {
-  body { --pas-pos: 68% center; }
+  body {
+    --pas-pos: 68% center;
+  }
   :root body.home-page:not(.about-page) .hero,
   :root body.about-page .about-hero,
   :root body.site-theme .page-hero {
     background:
-      linear-gradient(180deg, rgba(24, 30, 42, 0.38) 0%, rgba(24, 30, 42, 0.48) 55%, rgba(24, 30, 42, 0.62) 100%),
+      linear-gradient(
+        180deg,
+        rgba(24, 30, 42, 0.38) 0%,
+        rgba(24, 30, 42, 0.48) 55%,
+        rgba(24, 30, 42, 0.62) 100%
+      ),
       var(--pas-hero) var(--pas-pos) / cover no-repeat,
       #eaf2ff !important;
     background-size: cover !important;
@@ -166,18 +221,14 @@ body { --pas-pos: center center; }
 }
 
 /* ---------- 6. Contact: professional "communication" environment ---------- */
-:root body section.contact-section.section {
-  background:
-    linear-gradient(180deg, rgba(4, 8, 19, 0.74) 0%, rgba(4, 8, 19, 0.5) 38%, rgba(4, 8, 19, 0.8) 100%),
-    url("images/bg-contact.webp") 70% center / cover no-repeat,
-    #060d22 !important;
-}
+/* CONTACT SECTION — RESTORE ORIGINAL BACKGROUND */
+
 :root body section.contact-section .section-heading h2 {
-  color: #fff !important;
+  color: #4e1389 !important;
   text-shadow: 0 2px 24px rgba(3, 8, 24, 0.6);
 }
 :root body section.contact-section .section-heading h2 span {
-  background: linear-gradient(90deg, #8fb4ff, #dbe7ff) !important;
+  background: linear-gradient(90deg, #093283, #5e0e74) !important;
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
@@ -187,10 +238,10 @@ body { --pas-pos: center center; }
   color: rgba(231, 239, 255, 0.88) !important;
 }
 :root body section.contact-section .section-heading .section-tag {
-  background: rgba(255, 255, 255, 0.07) !important;
-  border: 1px solid rgba(143, 180, 255, 0.45) !important;
-  color: #c9dcff !important;
-  -webkit-text-fill-color: #c9dcff !important;
+  background: rgba(44, 19, 157, 0.07) !important;
+  border: 1px solid rgba(16, 58, 144, 0.45) !important;
+  color: #211991 !important;
+  -webkit-text-fill-color: #0f3271 !important;
 }
 :root body section.contact-section button[type="submit"],
 :root body section.contact-section .submit-btn {
@@ -228,7 +279,9 @@ body.site-theme {
 :root body.about-page .founder-role,
 :root body.about-page .industries-grid article span,
 :root body.about-page .future-grid article span,
-:root body.about-page .innovation-content h2 { color: #2557c8 !important; }
+:root body.about-page .innovation-content h2 {
+  color: #2557c8 !important;
+}
 :root body.about-page .about-hero .about-tag {
   color: #c9dcff !important;
   border-radius: 999px;
@@ -237,7 +290,6 @@ body.site-theme {
 :root body.about-page .about-hero h1 span {
   color: transparent !important;
 }
-
 
 /* ---------- 8. responsive, colourful hero treatment ---------- */
 :root body.home-page:not(.about-page) .hero,
@@ -258,7 +310,9 @@ body.site-theme {
   position: relative;
   z-index: 1;
   color: #fff !important;
-  text-shadow: 0 2px 5px rgba(15, 22, 34, .9), 0 8px 24px rgba(15, 22, 34, .55) !important;
+  text-shadow:
+    0 2px 5px rgba(15, 22, 34, 0.9),
+    0 8px 24px rgba(15, 22, 34, 0.55) !important;
 }
 :root body.home-page .hero h1 span,
 :root body.about-page .about-hero h1 span,
@@ -267,7 +321,7 @@ body.site-theme {
   -webkit-background-clip: text !important;
   background-clip: text !important;
   -webkit-text-fill-color: transparent !important;
-  filter: drop-shadow(0 2px 5px rgba(15,22,34,.55));
+  filter: drop-shadow(0 2px 5px rgba(15, 22, 34, 0.55));
 }
 @media (max-width: 768px) {
   :root body.home-page:not(.about-page) .hero,
@@ -295,7 +349,7 @@ body.site-theme {
   :root body.home-page .hero p,
   :root body.about-page .about-hero p,
   :root body.site-theme .page-hero p {
-    font-size: clamp(.96rem, 3.8vw, 1.1rem) !important;
+    font-size: clamp(0.96rem, 3.8vw, 1.1rem) !important;
     line-height: 1.65 !important;
   }
   :root body.home-page .hero .hero-actions,
@@ -316,4 +370,926 @@ body.site-theme {
     min-height: 600px;
     background-position: 52% center !important;
   }
+}
+/* HOME HERO — PREMIUM TECHNOLOGY DESIGN */
+
+:root body.home-page:not(.about-page) .hero {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(4, 8, 19, 0.82) 0%,
+      rgba(4, 8, 19, 0.58) 48%,
+      rgba(4, 8, 19, 0.18) 100%
+    ),
+    var(--pas-hero) center center / cover no-repeat !important;
+  isolation: isolate;
+}
+
+body.home-page .hero .hero-container {
+  position: relative;
+  z-index: 2;
+}
+
+body.home-page .hero .hero-image {
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.3);
+}
+
+body.home-page .hero .hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+/* BRIGHT PREMIUM HERO BACKGROUND */
+
+:root body.home-page:not(.about-page) .hero {
+  background:
+    linear-gradient(
+      90deg,
+      rgba(5, 16, 45, 0.48) 0%,
+      rgba(5, 16, 45, 0.2) 55%,
+      rgba(5, 16, 45, 0.04) 100%
+    ),
+    var(--pas-hero) center center / cover no-repeat !important;
+
+  isolation: isolate;
+}
+/* WEB SERVICE CARDS — IMAGE DESIGN */
+
+.web-service-card {
+  overflow: hidden;
+}
+
+.web-service-card .service-card-image {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  margin: 12px 0 20px;
+  transition: transform 0.45s ease;
+}
+
+.web-service-card:hover .service-card-image {
+  transform: scale(1.04);
+}
+
+@media (max-width: 600px) {
+  .web-service-card .service-card-image {
+    height: 190px;
+  }
+}
+/* WEB SERVICE CARD HEADING COLOR */
+
+.web-service-card h3 {
+  color: #1769d2 !important;
+  font-weight: 700;
+  transition: color 0.3s ease;
+}
+
+.web-service-card:hover h3 {
+  color: #6941c6 !important;
+}
+/* FORCE SERVICE CARD H3 BLUE */
+
+html body .web-services-section .web-service-grid .web-service-card h3 {
+  color: #2a0664 !important;
+  -webkit-text-fill-color: darkblue !important;
+  font-weight: 700 !important;
+}
+
+html body .web-services-section .web-service-grid .web-service-card:hover h3 {
+  color: #6941c6 !important;
+  -webkit-text-fill-color: #6941c6 !important;
+}
+/* FULL IMAGE BACKGROUND FOR AI SERVICE CARDS */
+
+#services .cards-grid-3 .glass-card {
+  position: relative !important;
+  min-height: 380px !important;
+  padding: 25px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  background-color: #07152d !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  border-radius: 18px !important;
+}
+
+/* Hide separate image element */
+#services .cards-grid-3 .glass-card .service-card-image {
+  display: none !important;
+}
+
+/* Dark overlay */
+#services .cards-grid-3 .glass-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(4, 12, 30, 0.12) 0%,
+    rgba(4, 12, 30, 0.45) 45%,
+    rgba(4, 12, 30, 0.92) 100%
+  );
+  z-index: 0;
+}
+
+/* Text above image */
+#services .cards-grid-3 .glass-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+#services .cards-grid-3 .glass-card h3 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+#services .cards-grid-3 .glass-card p,
+#services .cards-grid-3 .glass-card .service-types span,
+#services .cards-grid-3 .glass-card .card-num {
+  color: #ffffff !important;
+}
+
+/* Individual card images */
+#services .cards-grid-3 .glass-card:nth-child(1) {
+  background-image: url("./images/ai-chatbot.jpg") !important;
+}
+
+#services .cards-grid-3 .glass-card:nth-child(2) {
+  background-image: url("./images/whatsapp-automation.jpg") !important;
+}
+
+#services .cards-grid-3 .glass-card:nth-child(3) {
+  background-image: url("./images/business-automation.jpg") !important;
+}
+
+#services .cards-grid-3 .glass-card:nth-child(4) {
+  background-image: url("./images/ai-lead-management.jpg") !important;
+}
+
+#services .cards-grid-3 .glass-card:nth-child(5) {
+  background-image: url("./images/ai-data-processing.jpg") !important;
+}
+
+#services .cards-grid-3 .glass-card:nth-child(6) {
+  background-image: url("./images/ai-business-assistant.jpg") !important;
+}
+
+#services .cards-grid-3 .glass-card:hover {
+  background-size: cover !important;
+}
+
+@media (max-width: 600px) {
+  #services .cards-grid-3 .glass-card {
+    min-height: 350px !important;
+  }
+}
+/* FIX CARD NUMBER CUTTING */
+
+#services .cards-grid-3 .glass-card {
+  box-sizing: border-box !important;
+  padding: 28px 24px !important;
+  overflow: hidden !important;
+}
+
+#services .cards-grid-3 .glass-card .card-num {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: fit-content !important;
+  min-width: 38px;
+  height: 32px;
+  margin: 0 0 15px !important;
+  padding: 5px 10px !important;
+  box-sizing: border-box !important;
+  z-index: 2 !important;
+  color: #ffffff !important;
+}
+/* AI AUTOMATION CARD HEADING COLOR */
+
+#services .cards-grid-3 .glass-card h3 {
+  color: darkorchid !important;
+  -webkit-text-fill-color: skyblue !important;
+  font-weight: 700 !important;
+}
+
+#services .cards-grid-3 .glass-card:hover h3 {
+  color: #190750 !important;
+  -webkit-text-fill-color: #2395a0 !important;
+}
+/* SOFTWARE SERVICE FULL CARD BACKGROUND */
+
+#software-services .software-service-card {
+  position: relative !important;
+  min-height: 380px !important;
+  box-sizing: border-box !important;
+  padding: 25px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  border-radius: 18px !important;
+}
+
+#software-services .software-service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(4, 12, 30, 0.15),
+    rgba(4, 12, 30, 0.88)
+  );
+  z-index: 0;
+}
+
+#software-services .software-service-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+#software-services .software-card-content h3 {
+  color: #65d8ff !important;
+  -webkit-text-fill-color: #65d8ff !important;
+}
+
+#software-services .software-card-number {
+  color: #ffffff !important;
+}
+
+#software-services .software-card-topics span {
+  color: #ffffff !important;
+}
+
+@media (max-width: 600px) {
+  #software-services .software-service-card {
+    min-height: 350px !important;
+  }
+}
+/* DIGITAL MARKETING - FULL CARD BACKGROUND */
+
+#services .dm-service-card {
+  position: relative !important;
+  min-height: 390px !important;
+  padding: 25px !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  background-image: none !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  border-radius: 18px !important;
+}
+
+#services .dm-service-card .dm-card-image {
+  position: absolute !important;
+  inset: 0 !important;
+  background-image: var(--card-image) !important;
+  background-size: cover !important;
+  background-position: center !important;
+  transition: transform 0.5s ease;
+  z-index: 0 !important;
+}
+
+#services .dm-service-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(4, 12, 30, 0.12) 0%,
+    rgba(4, 12, 30, 0.4) 45%,
+    rgba(4, 12, 30, 0.92) 100%
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+#services .dm-service-card .media-card-content {
+  position: relative !important;
+  z-index: 2 !important;
+  width: 100%;
+}
+
+#services .dm-service-card h3 {
+  color: #65d8ff !important;
+  -webkit-text-fill-color: #65d8ff !important;
+}
+
+#services .dm-service-card .card-num-light,
+#services .dm-service-card .dm-card-tags li {
+  color: white !important;
+}
+#services .dm-service-card .media-card-link {
+  color: #1c25c5 !important;
+}
+#services .dm-service-card:hover .dm-card-image {
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  #services .dm-service-card {
+    min-height: 350px !important;
+  }
+}
+/* ABOUT PAGE NAVBAR - FIX WHITE TEXT ON WHITE HEADER */
+
+@media (min-width: 901px) {
+  :root body.about-page .header .navbar > a:not(.nav-cta),
+  :root body.about-page .header:not(.scrolled) .navbar > a:not(.nav-cta),
+  :root body.about-page .header .navbar > a:not(.nav-cta):visited {
+    color: #12345b !important;
+    -webkit-text-fill-color: #12345b !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    text-shadow: none !important;
+  }
+
+  :root body.about-page .header .navbar > a:not(.nav-cta):hover,
+  :root body.about-page .header .navbar > a.active:not(.nav-cta) {
+    color: #008fc9 !important;
+    -webkit-text-fill-color: #008fc9 !important;
+  }
+}
+
+/* =========================================
+   AI AUTOMATION PAGE - HERO TEXT COLORS
+========================================= */
+
+body.ai-page .page-hero-content .hero-eyebrow {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #2214a1 !important;
+  text-shadow: none !important;
+}
+
+body.ai-page .page-hero-content h1 {
+  color: #1661b7 !important;
+  -webkit-text-fill-color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.ai-page .page-hero-content h1 span {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  background: none !important;
+}
+
+body.ai-page .page-hero-content p {
+  color: #0d5aad !important;
+  -webkit-text-fill-color: white !important;
+  text-shadow: none !important;
+}
+
+body.ai-page .page-hero-content .hero-trust span {
+  color: #315675 !important;
+  -webkit-text-fill-color: #371490 !important;
+  text-shadow: none !important;
+}
+
+body.ai-page .page-hero-content .hero-actions .primary-btn {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+/* =========================================
+   ALL PAGES - HERO TEXT COLOR FIX
+========================================= */
+
+/* HOME PAGE */
+body.home-page .hero-content .hero-eyebrow {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+body.home-page .hero-content h1 {
+  color: #19659b !important;
+  -webkit-text-fill-color: #124e93 !important;
+  text-shadow: none !important;
+}
+
+body.home-page .hero-content h1 span {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  background: none !important;
+}
+
+body.home-page .hero-content p {
+  color: #260e86 !important;
+  -webkit-text-fill-color: #341379 !important;
+  text-shadow: none !important;
+}
+
+body.home-page .hero-content .hero-trust span {
+  color: #4d1080 !important;
+  -webkit-text-fill-color: #093283 !important;
+}
+
+/* SERVICE PAGES */
+body .page-hero-content .hero-eyebrow {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+body .page-hero-content h1 {
+  color: #12345b !important;
+  -webkit-text-fill-color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body .page-hero-content h1 span {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  background: none !important;
+}
+
+body .page-hero-content p {
+  color: #52677d !important;
+  -webkit-text-fill-color: #52677d !important;
+  text-shadow: none !important;
+}
+
+body .page-hero-content .hero-trust span {
+  color: #315675 !important;
+  -webkit-text-fill-color: #315675 !important;
+}
+
+/* HERO BUTTONS */
+body .hero-content .hero-actions .primary-btn,
+body .hero-content .hero-actions .secondary-btn,
+body .page-hero-content .hero-actions .primary-btn {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+/* SOFTWARE PAGE - HERO TEXT COLOUR */
+
+body.software-page .page-hero-content .hero-eyebrow {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+body.software-page .page-hero-content h1 {
+  color: #421783 !important;
+  -webkit-text-fill-color: #7916c9 !important;
+  text-shadow: none !important;
+}
+
+body.software-page .page-hero-content h1 span {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  background: none !important;
+}
+
+body.software-page .page-hero-content .hero-subtitle {
+  color: #315675 !important;
+  -webkit-text-fill-color: white !important;
+}
+
+body.software-page .page-hero-content p {
+  color: #190d9c !important;
+  -webkit-text-fill-color: darkcyan !important;
+  text-shadow: none !important;
+}
+
+body.software-page .page-hero-content .hero-trust span {
+  color: #380d8d !important;
+  -webkit-text-fill-color: darkblue !important;
+}
+
+body.software-page .page-hero-content .hero-actions a {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+/* =========================================
+   WEB PAGE - REMOVE TEXT SHADOW & SET COLORS
+========================================= */
+
+/* HERO EYEBROW */
+body.web-page .page-hero-content .hero-eyebrow {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+/* HERO MAIN HEADING */
+body.web-page .page-hero-content h1 {
+  color: #12345b !important;
+  -webkit-text-fill-color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.web-page .page-hero-content h1 span {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  background: none !important;
+  text-shadow: none !important;
+}
+
+/* HERO SUBTITLE */
+body.web-page .page-hero-content .hero-subtitle {
+  color: #315675 !important;
+  -webkit-text-fill-color: #315675 !important;
+  text-shadow: none !important;
+}
+
+/* HERO DESCRIPTION */
+body.web-page .page-hero-content p {
+  color: #52677d !important;
+  -webkit-text-fill-color: #52677d !important;
+  text-shadow: none !important;
+}
+
+/* HERO TRUST TEXT */
+body.web-page .page-hero-content .hero-trust span {
+  color: #315675 !important;
+  -webkit-text-fill-color: #315675 !important;
+  text-shadow: none !important;
+}
+
+/* ALL SECTION HEADINGS */
+body.web-page .section-heading h2 {
+  color: #12345b !important;
+  -webkit-text-fill-color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.web-page .section-heading h2 span {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+body.web-page .section-heading p {
+  color: #52677d !important;
+  -webkit-text-fill-color: #52677d !important;
+  text-shadow: none !important;
+}
+
+body.web-page .section-heading .section-tag {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+/* SERVICE CARDS */
+body.web-page .web-service-card h3 {
+  color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.web-page .web-service-card p,
+body.web-page .web-service-card li {
+  color: #52677d !important;
+  text-shadow: none !important;
+}
+
+body.web-page .web-service-card .card-num {
+  color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+/* TECHNOLOGY CARDS */
+body.web-page .tech-stack-card h3 {
+  color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.web-page .tech-stack-card small {
+  color: #52677d !important;
+  text-shadow: none !important;
+}
+
+/* PROCESS CARDS */
+body.web-page .web-process-card h3 {
+  color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.web-page .web-process-card p {
+  color: #52677d !important;
+  text-shadow: none !important;
+}
+
+body.web-page .web-process-card .step-badge {
+  color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+/* FAQ */
+body.web-page .faq-item summary {
+  color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.web-page .faq-item p {
+  color: #1e0b66 !important;
+  text-shadow: none !important;
+}
+
+/* CONTACT SECTION */
+body.web-page .contact-section h2 {
+  color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.web-page .contact-section h2 span {
+  color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+body.web-page .contact-section p {
+  color: #113b67 !important;
+  text-shadow: none !important;
+}
+
+/* FINAL CTA */
+body.web-page .final-cta-box h2 {
+  color: #12345b !important;
+  text-shadow: none !important;
+}
+
+body.web-page .final-cta-box h2 span {
+  color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+body.web-page .final-cta-box p {
+  color: #0c3a6b !important;
+  text-shadow: none !important;
+}
+
+/* REMOVE TEXT SHADOW FROM WEB PAGE */
+body.web-page .page-hero-content *,
+body.web-page .section-heading *,
+body.web-page .web-service-card *,
+body.web-page .tech-stack-card *,
+body.web-page .web-process-card *,
+body.web-page .faq-item *,
+body.web-page .final-cta-box *,
+body.web-page .contact-section * {
+  text-shadow: none !important;
+}
+
+/* KEEP BUTTON TEXT WHITE */
+body.web-page .hero-actions a,
+body.web-page .final-cta-box .primary-btn {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+/* WEB DEVELOPMENT PAGE - HERO TEXT COLOR FIX */
+
+body.web-page .page-hero-content .hero-eyebrow {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+body.web-page .page-hero-content h1 {
+  color: #12345b !important;
+  -webkit-text-fill-color: #12345b !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+body.web-page .page-hero-content h1 span {
+  color: darkblue !important;
+  -webkit-text-fill-color: darkblue !important;
+  background: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+body.web-page .page-hero-content .hero-subtitle {
+  color: darkblue !important;
+  -webkit-text-fill-color: darkblue !important;
+  text-shadow: none !important;
+}
+
+body.web-page .page-hero-content p {
+  color: #1760ae !important;
+  -webkit-text-fill-color: #6928c3 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+body.web-page .page-hero-content .hero-trust span {
+  color: darkblue !important;
+  -webkit-text-fill-color: darkblue !important;
+  text-shadow: none !important;
+}
+
+/* Keep button text white */
+body.web-page .page-hero-content .hero-actions a {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+/* REMOVE ALL HERO TEXT SHADOWS */
+body.web-page .page-hero-content,
+body.web-page .page-hero-content *,
+body.web-page .page-hero-content *::before,
+body.web-page .page-hero-content *::after {
+  text-shadow: none !important;
+  filter: none !important;
+  -webkit-text-stroke: 0 !important;
+}
+/* =====================================================
+   ALL PAGES - CLEAN HERO TEXT DESIGN
+   No black shadow | No glow | Clear readable colours
+===================================================== */
+
+/* COMMON HERO TEXT */
+body .page-hero-content,
+body .about-hero-content,
+body .hero-content,
+body .hero-title-content {
+  text-shadow: none !important;
+}
+
+/* PAGE HERO - SMALL TOP TEXT */
+body .page-hero-content .hero-eyebrow,
+body .about-hero-content .about-tag {
+  color: #078bb8 !important;
+  -webkit-text-fill-color: #078bb8 !important;
+  text-shadow: none !important;
+}
+
+/* PAGE HERO - MAIN HEADING */
+body .page-hero-content h1,
+body .about-hero-content h1,
+body.home-page:not(.about-page) .hero-content h1,
+body.pas-home-alt .hero-title-content h1 {
+  color: darkblue !important;
+  -webkit-text-fill-color: darkblue !important;
+  text-shadow: none !important;
+  filter: none !important;
+  -webkit-text-stroke: 0 !important;
+}
+
+/* HEADING HIGHLIGHT */
+body .page-hero-content h1 span,
+body .about-hero-content h1 span,
+body.home-page:not(.about-page) .hero-content h1 span,
+body.pas-home-alt .hero-title-content h1 span {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  background: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* HERO PARAGRAPH */
+body .page-hero-content p,
+body .about-hero-content p,
+body.home-page:not(.about-page) .hero-content p,
+body.pas-home-alt .hero-description {
+  color: skyblue !important;
+  -webkit-text-fill-color: skyblue !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* HERO SUBTITLE */
+body .page-hero-content .hero-subtitle {
+  color: var(--violet) !important;
+  -webkit-text-fill-color: var(--violet) !important;
+  text-shadow: none !important;
+}
+
+/* HERO TRUST TEXT */
+body .page-hero-content .hero-trust span,
+body.home-page:not(.about-page) .hero-content .hero-trust span {
+  color: #315675 !important;
+  -webkit-text-fill-color: #315675 !important;
+  text-shadow: none !important;
+}
+
+/* ALTERNATE HOME PAGE TAGLINE */
+body.pas-home-alt .hero-content .tagline,
+body.pas-home-alt .hero-content .hero-location {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+/* REMOVE SHADOW FROM ALL HERO TEXT ELEMENTS */
+body .page-hero-content *,
+body .about-hero-content *,
+body.home-page:not(.about-page) .hero-content *,
+body.pas-home-alt .hero-content * {
+  text-shadow: none !important;
+  -webkit-text-stroke: 0 !important;
+}
+
+/* KEEP BUTTON TEXT WHITE */
+body .page-hero-content .hero-actions a,
+body .about-hero-content .about-button,
+body .hero-content .hero-actions a {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: none !important;
+}
+/* RESTORE PORTFOLIO HERO IMAGE */
+body.portfolio-page .portfolio-hero-spotlight {
+  background:
+    linear-gradient(145deg, rgba(11, 26, 79, 0.35), rgba(7, 24, 39, 0.45)),
+    url("assets/portfolio-bg.png") center / cover no-repeat !important;
+
+  min-height: 290px;
+  background-position: center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+/* PORTFOLIO - RESTORE ORIGINAL HERO BACKGROUND IMAGE */
+:root body.site-theme.portfolio-page .portfolio-hero-spotlight {
+  background-image:
+    linear-gradient(145deg, rgba(11, 26, 79, 0.35), rgba(7, 24, 39, 0.45)),
+    url("./assets/portfolio-bg.png") !important;
+
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+  background-color: #071827 !important;
+}
+
+/* WEB DEVELOPMENT HERO - TEXT COLOUR */
+body.web-page .page-hero-content .hero-eyebrow {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  text-shadow: none !important;
+}
+
+body.web-page .page-hero-content h1 {
+  color: #173b5e !important;
+  -webkit-text-fill-color: #173b5e !important;
+  text-shadow: none !important;
+}
+
+body.web-page .page-hero-content h1 span {
+  color: #008fc9 !important;
+  -webkit-text-fill-color: #008fc9 !important;
+  background: none !important;
+  text-shadow: none !important;
+}
+
+body.web-page .page-hero-content .hero-subtitle {
+  color: darkblue !important;
+  -webkit-text-fill-color: darkblue !important;
+  text-shadow: none !important;
+}
+
+body.web-page .page-hero-content p {
+  color: white !important;
+  -webkit-text-fill-color: white !important;
+  text-shadow: none !important;
+}
+
+body.web-page .page-hero-content .hero-trust span {
+  color: #173b5e !important;
+  -webkit-text-fill-color: #173b5e !important;
+  text-shadow: none !important;
+}
+
+/* HERO BUTTON TEXT */
+body.web-page .page-hero-content .hero-actions a {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: none !important;
+}
+
+/* WEB DEVELOPMENT - SERVICE CARD DESCRIPTION */
+body.web-page .web-service-card p {
+  color: white !important;
+  -webkit-text-fill-color: white !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+/* SERVICE CARD LIST TEXT */
+body.web-page .web-service-card .service-sub-list li {
+  color: white !important;
+  -webkit-text-fill-color: white !important;
+  text-shadow: none !important;
 }

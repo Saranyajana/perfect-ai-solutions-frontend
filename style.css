@@ -613,21 +613,19 @@ section {
 }
 
 .service-image-web {
-  background-image: url("https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1100&q=85");
+  background-image: url("./images/web-development.jpg");
 }
 
 .service-image-ai {
-  background-image: url("https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1100&q=85");
+  background-image: url("./images/ai-automation.jpg");
 }
 
 .service-image-marketing {
-  background-image: url("https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1100&q=85");
+  background-image: url("./images/digital-marketing.jpg");
 }
 
 .service-image-software {
-  background-image:
-    linear-gradient(180deg, rgba(5, 19, 35, 0.08), rgba(5, 19, 35, 0.82)),
-    url("./images/software-development.png");
+  background-image: url("./images/software-development.jpg");
 
   background-size: cover;
   background-position: center;
@@ -732,7 +730,7 @@ section {
 }
 
 .why-card h3 {
-  color: var(--navy);
+  color: darkcyan;
   font-family: "Manrope", sans-serif;
   font-size: 17px;
   font-weight: 800;
@@ -2689,12 +2687,12 @@ body {
 }
 
 .technology-category h3 {
-  color: #75eaff;
+  color: #1813a1;
   font-size: 21px;
   font-weight: 700;
   margin-bottom: 22px;
   padding-left: 15px;
-  border-left: 3px solid #75eaff;
+  border-left: 3px solid #1f0a72;
 }
 
 .technology-grid {
@@ -2780,7 +2778,7 @@ body {
 /* TECHNOLOGY TEXT VISIBILITY FIX */
 
 .technology-category h3 {
-  color: #75eaff !important;
+  color: #271486 !important;
   opacity: 1 !important;
   visibility: visible !important;
 }
@@ -3214,4 +3212,516 @@ body.home-page .technology-category:nth-child(5) .technology-card span {
 .header .logo img:hover {
   transform: scale(1.12);
   filter: drop-shadow(0 0 8px rgba(0, 200, 255, 0.7));
+}
+/* TECHNOLOGY SECTION — PREMIUM BACKGROUND */
+
+body .technology-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 10% 15%,
+      rgba(91, 141, 239, 0.13),
+      transparent 32%
+    ),
+    radial-gradient(
+      circle at 90% 80%,
+      rgba(139, 125, 255, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(135deg, #edf4ff 0%, #f7f9ff 50%, #eef2ff 100%) !important;
+}
+
+body .technology-section .section-heading,
+body .technology-section .technology-category {
+  position: relative;
+  z-index: 1;
+}
+
+body .technology-section .technology-card {
+  background: rgba(255, 255, 255, 0.88) !important;
+  border: 1px solid #dce7fa !important;
+  box-shadow: 0 5px 18px rgba(44, 85, 150, 0.06) !important;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+body .technology-section .technology-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(44, 85, 150, 0.13) !important;
+  border-color: #9bbcff !important;
+}
+/* TECHNOLOGY SECTION — VISIBLE BLUE BACKGROUND */
+
+html body section.technology-section.section {
+  background-color: #dceaff !important;
+  background-image:
+    radial-gradient(
+      ellipse at 15% 20%,
+      rgba(74, 130, 244, 0.22),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 80%,
+      rgba(117, 105, 230, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #dceaff, #edf3ff, #e1eaff) !important;
+  background-image:
+    radial-gradient(
+      ellipse at 15% 20%,
+      rgba(74, 130, 244, 0.22),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 85% 80%,
+      rgba(117, 105, 230, 0.18),
+      transparent 45%
+    ),
+    linear-gradient(135deg, #dceaff, #edf3ff, #e1eaff) !important;
+}
+
+html body section.technology-section .technology-card {
+  background: #ffffff !important;
+  border: 1px solid #c7d9f5 !important;
+}
+.tech-stack-card .tech-logo img {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+  display: block;
+}
+/* TECHNOLOGY SECTION BACKGROUND */
+#technology {
+  background: linear-gradient(135deg, #eef8ff, #e4f3ff, #f5faff);
+  padding: 80px 20px;
+}
+
+/* TECHNOLOGY OUTER BOX */
+#technology .tech-panel-wrap {
+  background: #ffffff;
+  border: 1px solid #d5e9f8;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 8px 25px rgba(25, 100, 160, 0.07);
+}
+
+/* TECHNOLOGY CARDS */
+#technology .tech-stack-card {
+  background: linear-gradient(145deg, #ffffff, #eaf6ff);
+  border: 1px solid #d4e8f8;
+  border-radius: 16px;
+  padding: 24px 15px;
+  box-shadow: 0 4px 12px rgba(25, 100, 160, 0.06);
+  transition: all 0.3s ease;
+}
+
+/* CARD HOVER */
+#technology .tech-stack-card:hover {
+  background: linear-gradient(135deg, #dff2ff, #cceaff);
+  border-color: #65b9ed;
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(25, 100, 160, 0.12);
+}
+
+/* CARD TEXT */
+#technology .tech-stack-card strong {
+  color: #123b63;
+}
+
+/* =================================
+   TECHNOLOGY TOOLKIT - PREMIUM
+================================= */
+
+#technology {
+  background: linear-gradient(135deg, #eff8ff, #e8f3ff);
+  padding: 85px 20px;
+}
+
+#technology .tech-panel-wrap {
+  max-width: 1150px;
+  margin: 35px auto 0;
+  padding: 28px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #d8e9f8;
+  border-radius: 24px;
+  box-shadow: 0 10px 35px rgba(28, 91, 145, 0.07);
+}
+
+#technology .tech-stack-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+#technology .tech-stack-card {
+  min-height: 175px;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  background: #ffffff;
+  border: 1px solid #dfebf6;
+  border-radius: 18px;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+#technology .tech-stack-card:hover {
+  transform: translateY(-6px);
+  border-color: #8bc9ed;
+  box-shadow: 0 12px 25px rgba(30, 100, 160, 0.11);
+}
+
+#technology .tech-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 17px;
+  font-size: 27px;
+  background: #eaf5ff;
+  color: #087fc1;
+}
+
+#technology .whatsapp-icon {
+  color: #20a85a;
+  background: #e8f8ee;
+}
+
+#technology .java-icon {
+  color: #e76f00;
+  background: #fff3e8;
+}
+
+#technology .java-icon i {
+  background: linear-gradient(135deg, #e76f00 50%, #5382a1 50%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+#technology .chatbot-icon {
+  color: #7655cf;
+  background: #f1edff;
+}
+
+#technology .workflow-icon {
+  color: #078f9f;
+  background: #e7f8fa;
+}
+
+#technology .cloud-icon {
+  color: #247ac5;
+  background: #eaf4ff;
+}
+
+#technology .api-icon {
+  color: #4263a5;
+  background: #edf1fb;
+}
+
+#technology .database-icon {
+  color: #168a9b;
+  background: #e8f7f8;
+}
+
+#technology .ai-icon {
+  color: #7754c8;
+  background: #f1edff;
+}
+
+#technology .tech-stack-card strong {
+  color: #173c60;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+#technology .tech-stack-card small {
+  color: #71849a;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  #technology .tech-stack-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  #technology {
+    padding: 60px 15px;
+  }
+
+  #technology .tech-panel-wrap {
+    padding: 14px;
+  }
+
+  #technology .tech-stack-grid {
+    gap: 12px;
+  }
+
+  #technology .tech-stack-card {
+    min-height: 155px;
+    padding: 18px 8px;
+  }
+
+  #technology .tech-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 23px;
+  }
+
+  #technology .tech-stack-card strong {
+    font-size: 13px;
+  }
+}
+/* TECHNOLOGY CARDS - CLEAN DESIGN */
+
+#technology .tech-panel-wrap {
+  box-shadow: none !important;
+  background: #ffffff;
+  border: 1px solid #dce8f3;
+}
+
+#technology .tech-stack-card {
+  background: #ffffff;
+  border: 1px solid #dce8f3;
+  box-shadow: none !important;
+  transform: none;
+}
+
+#technology .tech-stack-card:hover {
+  background: #f3f8fd;
+  border-color: #9bc9e8;
+  box-shadow: none !important;
+  transform: translateY(-3px);
+}
+
+#technology .java-logo {
+  width: 65px;
+  height: 55px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+}
+
+#technology .java-logo img {
+  width: 65px;
+  height: 55px;
+  object-fit: contain;
+  filter: none;
+}
+#technology .java-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  background: transparent;
+  box-shadow: none;
+}
+
+#technology .java-logo svg {
+  display: block;
+  filter: none;
+}
+#technology .python-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 65px;
+  height: 65px;
+  background: transparent;
+}
+
+#technology .python-logo svg {
+  display: block;
+  filter: none;
+}
+/* TECHNOLOGY - REMOVE ALL GLOW */
+
+#technology .tech-stack-card,
+#technology .tech-stack-card:hover {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+#technology .tech-stack-card span {
+  text-shadow: none !important;
+  filter: none !important;
+  box-shadow: none !important;
+  opacity: 1 !important;
+}
+
+/* Keep Java and Python logos clear */
+#technology .java-logo svg,
+#technology .python-logo svg {
+  filter: none !important;
+  opacity: 1 !important;
+}
+
+/* Clean card hover */
+#technology .tech-stack-card:hover {
+  transform: translateY(-3px);
+  border-color: #9bc9e8;
+  background: #f3f8fd;
+}
+#technology .tech-stack-card h3 {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  color: #173c60 !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+  margin: 8px 0 4px;
+  position: relative;
+  z-index: 2;
+}
+
+/* WHY CHOOSE US - TEXT COLORS ONLY */
+
+.why-heading .section-tag {
+  color: #087fc5 !important;
+}
+
+.why-heading h2 {
+  color: darkcyan !important;
+}
+
+.why-heading h2 span {
+  color: #087fc5 !important;
+  background: none !important;
+  -webkit-text-fill-color: #087fc5 !important;
+}
+
+.why-heading p {
+  color: #52677f !important;
+}
+
+/* Card Titles */
+.why-card h3 {
+  color: darkcyan !important;
+}
+
+/* Card Description */
+.why-card p {
+  color: white !important;
+}
+
+/* Number */
+.why-num {
+  color: #087fc5 !important;
+}
+
+/* Small Pill Text */
+.why-pill {
+  color: #087fc5 !important;
+}
+
+/* Icon */
+.why-icon {
+  color: #087fc5 !important;
+}
+/* FORCE WHY CHOOSE US TEXT COLORS */
+
+.why-section .why-heading .section-tag {
+  color: #087fc5 !important;
+}
+
+.why-section .why-heading h2 {
+  color: #17365f !important;
+}
+
+.why-section .why-heading h2 span {
+  color: #087fc5 !important;
+  background: none !important;
+  background-image: none !important;
+  -webkit-text-fill-color: #087fc5 !important;
+}
+
+.why-section .why-heading p {
+  color: white !important;
+}
+
+.why-section .why-card .why-pill {
+  color: #087fc5 !important;
+}
+
+.why-section .why-card h3 {
+  color: darkcyan !important;
+  -webkit-text-fill-color: darkcyan !important;
+}
+
+.why-section .why-card p {
+  color: white !important;
+  -webkit-text-fill-color: white !important;
+}
+
+.why-section .why-card .why-num {
+  color: #087fc5 !important;
+}
+
+.why-section .why-card .why-icon {
+  color: #087fc5 !important;
+}
+
+.why-section .why-card .why-icon svg {
+  color: #087fc5 !important;
+  stroke: #087fc5 !important;
+}
+/* WHY CHOOSE US - BRIGHT TEXT */
+
+.why-section .why-heading .section-tag {
+  color: #00cfff !important;
+  font-weight: 800 !important;
+}
+
+.why-section .why-heading h2 {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+}
+
+.why-section .why-heading h2 span {
+  color: #35cfff !important;
+  -webkit-text-fill-color: #35cfff !important;
+}
+
+.why-section .why-heading p {
+  color: #e2efff !important;
+  font-weight: 500 !important;
+}
+
+.why-section .why-card .why-pill {
+  color: #55dcff !important;
+  font-weight: 700 !important;
+}
+
+.why-section .why-card h3 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-weight: 800 !important;
+}
+
+.why-section .why-card p {
+  color: royalblue !important;
+  -webkit-text-fill-color: darkblue !important;
+  font-weight: 500 !important;
+  line-height: 1.8 !important;
+}
+
+.why-section .why-card .why-num {
+  color: #55dcff !important;
+  font-weight: 800 !important;
 }

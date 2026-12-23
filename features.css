@@ -556,7 +556,7 @@ summary:focus-visible {
 
 .dm-page .dm-service-card .media-card-link {
   margin-top: 8px;
-  color: #75eaff;
+  color: #1a1fab;
   font-size: 13.5px;
   font-weight: 800;
   letter-spacing: 0.3px;
@@ -567,7 +567,7 @@ summary:focus-visible {
 
 .dm-page .dm-service-card:hover .media-card-link,
 .dm-page .dm-service-card:focus-visible .media-card-link {
-  color: #fff;
+  color: #5926bd;
   letter-spacing: 0.8px;
 }
 

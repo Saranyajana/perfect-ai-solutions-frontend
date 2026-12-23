@@ -62,7 +62,7 @@
     />
     <link rel="stylesheet" href="mobile-backgrounds.css" />
     <link rel="stylesheet" href="redesign.css" />
-      <script src="intro.js"></script>
+    <script src="intro.js"></script>
   </head>
 
   <body class="home-page">
@@ -72,7 +72,18 @@
     <!-- HEADER -->
     <header class="header">
       <div class="nav-container">
-        <a href="#home" class="logo" aria-label="PERFECT AI SOLUTIONS Home"><img src="images/perfect-ai-solutions-logo.png" alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow" style="display:block;width:190px;max-width:42vw;height:auto;object-fit:contain;"></a>
+        <a href="#home" class="logo" aria-label="PERFECT AI SOLUTIONS Home"
+          ><img
+            src="images/perfect-ai-solutions-logo.png"
+            alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
+            style="
+              display: block;
+              width: 190px;
+              max-width: 42vw;
+              height: auto;
+              object-fit: contain;
+            "
+        /></a>
 
         <button
           class="nav-toggle"
@@ -110,283 +121,57 @@
     </header>
 
     <main>
-      <!-- HERO -->
-      <section class="hero" id="home">
-        <!-- Animated background: soft glows + flowing waves -->
-        <div class="hero-bg" aria-hidden="true">
-          <span class="hero-blob blob-a"></span>
-          <span class="hero-blob blob-b"></span>
-          <span class="hero-blob blob-c"></span>
+    
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg" aria-hidden="true">
+    <span class="hero-shape shape-one"></span>
+    <span class="hero-shape shape-two"></span>
+    <span class="hero-shape shape-three"></span>
+  </div>
 
-          <svg
-            class="hero-waves wave-back"
-            viewBox="0 0 2880 420"
-            preserveAspectRatio="none"
-            focusable="false"
-          >
-            <defs>
-              <linearGradient
-                id="waveGradBack"
-                gradientUnits="userSpaceOnUse"
-                x1="0"
-                y1="0"
-                x2="1440"
-                y2="0"
-                spreadMethod="reflect"
-              >
-                <stop offset="0" stop-color="#17dcd8" stop-opacity="0.55" />
-                <stop offset="0.55" stop-color="#4f8dff" stop-opacity="0.45" />
-                <stop offset="1" stop-color="#9b4dff" stop-opacity="0.5" />
-              </linearGradient>
-            </defs>
-            <path
-              fill="url(#waveGradBack)"
-              d="M0 210 C262 90 458 90 720 210 S1178 330 1440 210 C1702 90 1898 90 2160 210 S2618 330 2880 210 V420 H0 Z"
-            />
-          </svg>
+  <div class="hero-container">
 
-          <svg
-            class="hero-waves wave-mid"
-            viewBox="0 0 2880 420"
-            preserveAspectRatio="none"
-            focusable="false"
-          >
-            <defs>
-              <linearGradient
-                id="waveGradMid"
-                gradientUnits="userSpaceOnUse"
-                x1="0"
-                y1="0"
-                x2="1440"
-                y2="0"
-                spreadMethod="reflect"
-              >
-                <stop offset="0" stop-color="#12d4d6" stop-opacity="0.8" />
-                <stop offset="0.5" stop-color="#3b82ff" stop-opacity="0.72" />
-                <stop offset="1" stop-color="#8a3ffc" stop-opacity="0.78" />
-              </linearGradient>
-            </defs>
-            <path
-              fill="url(#waveGradMid)"
-              d="M0 250 C262 170 458 170 720 250 S1178 330 1440 250 C1702 170 1898 170 2160 250 S2618 330 2880 250 V420 H0 Z"
-            />
-            <path
-              fill="none"
-              stroke="#fff"
-              stroke-opacity="0.65"
-              stroke-width="2"
-              d="M0 250 C262 170 458 170 720 250 S1178 330 1440 250 C1702 170 1898 170 2160 250 S2618 330 2880 250"
-            />
-          </svg>
+    <div class="hero-content">
+      <span class="hero-eyebrow">
+        INNOVATION · TECHNOLOGY · CREATIVITY
+      </span>
 
-          <svg
-            class="hero-waves wave-front"
-            viewBox="0 0 2880 420"
-            preserveAspectRatio="none"
-            focusable="false"
-          >
-            <path
-              fill="rgba(255,255,255,0.28)"
-              d="M0 300 C262 240 458 240 720 300 S1178 360 1440 300 C1702 240 1898 240 2160 300 S2618 360 2880 300 V420 H0 Z"
-            />
-          </svg>
-        </div>
+      <h1>
+        YOUR VISION,
+        <span>OUR INNOVATION</span>
+      </h1>
 
-        <!-- Shared icon set (used by the floating tiles and service cards) -->
-        <svg
-          class="icon-sprite"
-          width="0"
-          height="0"
-          aria-hidden="true"
-          focusable="false"
-        >
-          <defs>
-            <linearGradient
-              id="iconGrad"
-              gradientUnits="userSpaceOnUse"
-              x1="2"
-              y1="3"
-              x2="22"
-              y2="21"
-            >
-              <stop offset="0" stop-color="#12c9dc" />
-              <stop offset="0.5" stop-color="#2f7dff" />
-              <stop offset="1" stop-color="#8a3ffc" />
-            </linearGradient>
-          </defs>
+      <p>
+        We create modern websites, intelligent software and digital
+        experiences that help businesses move forward.
+      </p>
 
-          <symbol
-            id="i-code"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />
-          </symbol>
+      <div class="hero-actions">
+        <a href="services.html" class="primary-btn">Explore Services</a>
+        <a href="#contact" class="secondary-btn">Start a Project</a>
+      </div>
 
-          <symbol
-            id="i-robot"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <rect x="5" y="8.5" width="14" height="10.5" rx="3.5" />
-            <path d="M12 8.5V5.5M3 12.5v3M21 12.5v3M9.5 16.2h5" />
-            <circle cx="12" cy="4.4" r="1.1" />
-            <circle cx="9.3" cy="12.6" r="1" />
-            <circle cx="14.7" cy="12.6" r="1" />
-          </symbol>
+      <div class="hero-trust">
+        <span>Creative Solutions</span>
+        <span>Smart Technology</span>
+        <span>Business Growth</span>
+      </div>
+    </div>
 
-          <symbol
-            id="i-chart"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M3 21h18M5 17v-4M10 17V9M15 17v-6M20 17v-9" />
-            <path d="M4 8l5-4 4 3 7-5M16 2h4v4" />
-          </symbol>
+    <div class="hero-visual">
+      <div class="hero-image">
+        <img
+          src="./images/hero-technology.jpg"
+          alt="Modern Digital Technology"
+        />
+      </div>
+    </div>
 
-          <symbol
-            id="i-terminal"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <rect x="3" y="4" width="18" height="16" rx="3" />
-            <path d="M7.5 9.5l3 2.5-3 2.5M13 15h4" />
-          </symbol>
-        </svg>
+  </div>
+</section>
 
-        <div class="hero-container">
-          <div class="hero-content">
-            <span class="hero-eyebrow">
-              INNOVATION · TECHNOLOGY · CREATIVITY
-            </span>
-
-            <h1>
-              YOUR VISION,
-              <span>OUR INNOVATION</span>
-            </h1>
-
-            <p>
-              We create modern websites, intelligent software and digital
-              experiences that help businesses move forward.
-            </p>
-
-            <div class="hero-actions">
-              <a href="services.html" class="primary-btn"> Explore Services </a>
-              <a href="#contact" class="secondary-btn"> Start a Project </a>
-            </div>
-
-            <div class="hero-trust">
-              <span>Creative Solutions</span>
-              <span>Smart Technology</span>
-              <span>Business Growth</span>
-            </div>
-          </div>
-
-          <div class="hero-visual">
-            <div class="scene">
-              <!-- glowing orbit rings -->
-              <div class="ring-wrap ring-a" aria-hidden="true">
-                <i class="ring"></i><i class="orb"></i>
-              </div>
-              <div class="ring-wrap ring-b" aria-hidden="true">
-                <i class="ring"></i><i class="orb"></i>
-              </div>
-
-              <!-- laptop -->
-              <div class="laptop" aria-hidden="true">
-                <div class="laptop-glow"></div>
-                <div class="laptop-lid">
-                  <div class="laptop-screen">
-                    <svg
-                      class="circuit"
-                      viewBox="0 0 400 250"
-                      preserveAspectRatio="xMidYMid slice"
-                      focusable="false"
-                    >
-                      <g
-                        fill="none"
-                        stroke="#9fe7ff"
-                        stroke-width="1.6"
-                        stroke-linecap="round"
-                      >
-                        <path d="M20 60H80L105 85H150" />
-                        <path d="M10 110H60L85 135H130" />
-                        <path d="M30 175H90L112 153H150" />
-                        <path d="M60 215H120L140 195" />
-                        <path d="M380 60H320L295 85H250" />
-                        <path d="M390 110H340L315 135H270" />
-                        <path d="M370 175H310L288 153H250" />
-                        <path d="M340 215H280L260 195" />
-                        <path d="M200 10V40M160 14V44M240 14V44" />
-                      </g>
-                      <g fill="#c9f3ff">
-                        <circle cx="20" cy="60" r="3" />
-                        <circle cx="10" cy="110" r="3" />
-                        <circle cx="30" cy="175" r="3" />
-                        <circle cx="60" cy="215" r="3" />
-                        <circle cx="380" cy="60" r="3" />
-                        <circle cx="390" cy="110" r="3" />
-                        <circle cx="370" cy="175" r="3" />
-                        <circle cx="340" cy="215" r="3" />
-                      </g>
-                    </svg>
-                    <div class="screen-ai">AI</div>
-                  </div>
-                </div>
-                <div class="laptop-base">
-                  <div class="keys"></div>
-                  <div class="trackpad"></div>
-                </div>
-              </div>
-
-              <!-- floating service tiles -->
-              <div class="glass-tile tile-web">
-                <svg class="tile-icon" aria-hidden="true">
-                  <use href="#i-code" />
-                </svg>
-                <strong>Web Development</strong>
-              </div>
-
-              <div class="glass-tile tile-marketing">
-                <svg class="tile-icon" aria-hidden="true">
-                  <use href="#i-chart" />
-                </svg>
-                <strong>Digital Marketing</strong>
-              </div>
-
-              <div class="glass-tile tile-ai">
-                <svg class="tile-icon" aria-hidden="true">
-                  <use href="#i-robot" />
-                </svg>
-                <strong>AI &amp; Automation</strong>
-              </div>
-
-              <div class="glass-tile tile-software">
-                <svg class="tile-icon" aria-hidden="true">
-                  <use href="#i-terminal" />
-                </svg>
-                <strong>Software Development</strong>
-              </div>
-
-              <!-- decorative glass cubes (faces are added by home.js) -->
-              <span class="cube cube-1" aria-hidden="true"></span>
-              <span class="cube cube-2" aria-hidden="true"></span>
-              <span class="cube cube-3" aria-hidden="true"></span>
-              <span class="cube cube-4" aria-hidden="true"></span>
-              <span class="cube cube-5" aria-hidden="true"></span>
-              <span class="cube cube-6" aria-hidden="true"></span>
-            </div>
-          </div>
-        </div>
-      </section>
+          
 
       <!-- SERVICES -->
       <section class="services-section section" id="services">
@@ -649,8 +434,8 @@
             <div class="technology-grid">
               <div class="technology-card">
                 <img
-                  class="technology-icon"
-                  src="https://cdn.simpleicons.org/googleads/4285F4"
+                  class="technology-icon google-ads-logo"
+                  src="https://www.gstatic.com/images/branding/product/2x/ads_48dp.png"
                   alt="Google Ads"
                 />
                 <span>Google Ads</span>
@@ -660,16 +445,16 @@
                 <img
                   class="technology-icon"
                   src="https://cdn.simpleicons.org/meta/0866FF"
-                  alt="Meta Ads"
+                  alt="Meta"
                 />
-                <span>Social Media Marketing</span>
+                <span>Meta Ads</span>
               </div>
 
               <div class="technology-card">
                 <img
                   class="technology-icon"
-                  src="https://cdn.simpleicons.org/googleanalytics/E37400"
-                  alt="SEO Analytics"
+                  src="https://www.gstatic.com/images/branding/productlogos/search_console/v1/192px.svg"
+                  alt="Google Search Console"
                 />
                 <span>SEO</span>
               </div>
@@ -681,7 +466,7 @@
                   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg"
                   alt="Canva"
                 />
-                <span>Content Marketing</span>
+                <span>Canva</span>
               </div>
 
               <!-- VIDEO EDITING -->
@@ -701,7 +486,7 @@
                   src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg"
                   alt="Photoshop"
                 />
-                <span>Branding & Creative Design</span>
+                <span>Adobe Photoshop</span>
               </div>
 
               <div class="technology-card">
@@ -754,7 +539,12 @@
             <h3>03. Backend Development</h3>
             <div class="technology-grid">
               <div class="technology-card">
-                <i class="devicon-java-plain colored"></i><span>Java</span>
+                <img
+                  class="technology-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
+                  alt="Java"
+                />
+                <span>Java</span>
               </div>
               <div class="technology-card">
                 <i class="devicon-spring-original colored"></i
@@ -764,14 +554,24 @@
                 <i class="devicon-nodejs-plain colored"></i><span>Node.js</span>
               </div>
               <div class="technology-card">
-                <i class="devicon-python-plain colored"></i><span>Python</span>
+                <img
+                  class="technology-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                  alt="Python"
+                />
+                <span>Python</span>
               </div>
               <div class="technology-card">
                 <i class="devicon-php-plain colored"></i><span>PHP</span>
               </div>
-              <div class="technology-card">
-                <i class="devicon-express-original"></i><span>Express.js</span>
-              </div>
+             <div class="technology-card">
+  <img
+    class="technology-icon"
+    src="https://cdn.simpleicons.org/express/000000"
+    alt="Express.js"
+  />
+  <span>Express.js</span>
+</div>
             </div>
           </div>
 
@@ -805,7 +605,12 @@
             <h3>05. AI & Machine Learning</h3>
             <div class="technology-grid">
               <div class="technology-card">
-                <i class="devicon-python-plain colored"></i><span>Python</span>
+                <img
+                  class="technology-icon"
+                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                  alt="Python"
+                />
+                <span>Python</span>
               </div>
               <div class="technology-card">
                 <i class="devicon-tensorflow-original colored"></i
@@ -820,28 +625,46 @@
                   class="technology-icon"
                   viewBox="0 0 48 48"
                   xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  stroke="#111827"
+                  stroke-width="2.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
                 >
-                  <circle cx="24" cy="24" r="22" fill="#ffffff" />
                   <path
-                    d="M24 9 L34 15 L34 27 L24 33 L14 27 L14 15 Z"
-                    fill="none"
-                    stroke="#101e38"
-                    stroke-width="3"
-                    stroke-linejoin="round"
+                    d="M24 7.5a8 8 0 0 1 7.9 6.8 8 8 0 0 1 6.3 11.5 8 8 0 0 1-3.9 10.9 8 8 0 0 1-12.2 3.1 8 8 0 0 1-12.1-3.1A8 8 0 0 1 6.1 25a8 8 0 0 1 6.3-10.7A8 8 0 0 1 24 7.5Z"
                   />
                   <path
-                    d="M24 9 V21 L34 27 M14 15 L24 21 L24 33"
-                    fill="none"
-                    stroke="#101e38"
-                    stroke-width="3"
-                    stroke-linecap="round"
+                    d="m16 13 16 9M10 25l16 9m-4-19-1 18m-9-8 16-9m-5 20 1-18"
                   />
                 </svg>
                 <span>OpenAI API</span>
               </div>
               <div class="technology-card">
-                <i class="devicon-google-plain colored"></i
-                ><span>Gemini API</span>
+                <svg
+                  class="technology-icon"
+                  viewBox="0 0 48 48"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <defs>
+                    <linearGradient
+                      id="geminiGradient"
+                      x1="0"
+                      y1="0"
+                      x2="1"
+                      y2="1"
+                    >
+                      <stop offset="0%" stop-color="#4285F4" />
+                      <stop offset="50%" stop-color="#9B72CB" />
+                      <stop offset="100%" stop-color="#D96570" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    d="M24 2C27 14 34 21 46 24C34 27 27 34 24 46C21 34 14 27 2 24C14 21 21 14 24 2Z"
+                    fill="url(#geminiGradient)"
+                  />
+                </svg>
+                <span>Gemini API</span>
               </div>
             </div>
           </div>
@@ -901,30 +724,44 @@
             </div>
           </div>
 
-          <!-- TOOLS -->
-          <div class="technology-category reveal">
-            <h3>08. Tools & Version Control</h3>
-            <div class="technology-grid">
-              <div class="technology-card">
-                <i class="devicon-git-plain colored"></i><span>Git</span>
-              </div>
-              <div class="technology-card">
-                <i class="devicon-github-original"></i><span>GitHub</span>
-              </div>
-              <div class="technology-card">
-                <i class="devicon-postman-plain colored"></i
-                ><span>Postman</span>
-              </div>
-              <div class="technology-card">
-                <i class="devicon-vscode-plain colored"></i><span>VS Code</span>
-              </div>
-              <div class="technology-card">
-                <i class="devicon-intellij-plain colored"></i
-                ><span>IntelliJ IDEA</span>
-              </div>
-            </div>
-          </div>
-        </div>
+         <!-- TOOLS -->
+<div class="technology-category reveal">
+  <h3>08. Tools & Version Control</h3>
+
+  <div class="technology-grid">
+    <div class="technology-card">
+      <i class="devicon-git-plain colored"></i>
+      <span>Git</span>
+    </div>
+
+    <div class="technology-card">
+      <i class="devicon-github-original"></i>
+      <span>GitHub</span>
+    </div>
+
+    <div class="technology-card">
+      <i class="devicon-postman-plain colored"></i>
+      <span>Postman</span>
+    </div>
+
+    <div class="technology-card">
+      <i class="devicon-vscode-plain colored"></i>
+      <span>VS Code</span>
+    </div>
+
+    <div class="technology-card">
+      <i class="devicon-intellij-plain colored"></i>
+      <span>IntelliJ IDEA</span>
+    </div>
+
+    <div class="technology-card">
+      <i class="devicon-eclipse-plain colored"></i>
+      <span>Eclipse IDE</span>
+    </div>
+  </div>
+</div>
+          
+        
       </section>
 
       <!-- ABOUT -->
@@ -951,63 +788,19 @@
             <a href="#contact" class="primary-btn"> Work With Us </a>
           </div>
 
-          <div class="about-visual reveal">
-            <div class="innovation-card">
-              <div class="innovation-card-top">
-                <span class="innovation-status">
-                  <i></i> DIGITAL INNOVATION
-                </span>
-                <span class="innovation-index">AI / 001</span>
-              </div>
-
-              <div class="innovation-orb-scene">
-                <div class="innovation-orbit orbit-one"></div>
-                <div class="innovation-orbit orbit-two"></div>
-                <div class="innovation-orbit orbit-three"></div>
-
-                <div class="innovation-core">
-                  <div class="innovation-core-inner">
-                    <span>AI</span>
-                    <small>INNOVATION</small>
-                  </div>
-                </div>
-
-                <span class="innovation-node node-one"></span>
-                <span class="innovation-node node-two"></span>
-                <span class="innovation-node node-three"></span>
-
-                <div class="innovation-float float-one">
-                  <span>01</span>
-                  WEB
-                </div>
-
-                <div class="innovation-float float-two">
-                  <span>02</span>
-                  AI
-                </div>
-
-                <div class="innovation-float float-three">
-                  <span>03</span>
-                  DIGITAL
-                </div>
-              </div>
-
-              <div class="innovation-card-bottom">
-                <div>
-                  <span>IDEAS INTO</span>
-                  <h3>INNOVATION<span>.</span></h3>
-                </div>
-
-                <div class="innovation-card-symbol">↗</div>
-              </div>
-
-              <div class="innovation-card-glow"></div>
+                    <div class="about-visual reveal">
+            <div class="about-image">
+              <img
+                src="./images/about-innovation.jpg"
+                alt="Digital Innovation and Technology"
+              />
             </div>
           </div>
         </div>
       </section>
 
       <!-- FAQ -->
+     
       <section class="faq-section section" id="faq">
         <div class="section-heading reveal">
           <span class="section-tag">NEED TO KNOW?</span>
@@ -1264,7 +1057,18 @@
     <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-column footer-brand">
-          <a href="#home" class="logo" aria-label="PERFECT AI SOLUTIONS"><img src="images/perfect-ai-solutions-logo.png" alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow" style="display:block;width:190px;max-width:42vw;height:auto;object-fit:contain;"></a>
+          <a href="#home" class="logo" aria-label="PERFECT AI SOLUTIONS"
+            ><img
+              src="images/perfect-ai-solutions-logo.png"
+              alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
+              style="
+                display: block;
+                width: 190px;
+                max-width: 42vw;
+                height: auto;
+                object-fit: contain;
+              "
+          /></a>
 
           <p>
             Building digital experiences through innovation, technology and

@@ -357,12 +357,14 @@ body.home-page .hero {
   justify-content: center;
   gap: 30px;
   overflow: hidden;
-  background: linear-gradient(
-    180deg,
-    #f8faff 0%,
-    #eef4ff 52%,
-    #f4eeff 100%
-  ) !important;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(248, 250, 255, 0.65) 0%,
+      rgba(238, 244, 255, 0.65) 52%,
+      rgba(244, 238, 255, 0.65) 100%
+    ),
+    url("./images/hero-background.jpg") center / cover no-repeat !important;
   color: var(--ink) !important;
 }
 
@@ -1410,7 +1412,7 @@ body.home-page .why-pill {
   border: 1px solid rgba(117, 234, 255, 0.25);
   border-radius: 999px;
   background: rgba(117, 234, 255, 0.08);
-  color: #75eaff;
+  color: #0a1a70;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.1em;
@@ -1830,11 +1832,11 @@ body.home-page .why-section::before {
 
 /* Heading */
 body.home-page .why-heading h2 {
-  color: #0b1a4f !important;
+  color: darkcyan !important;
 }
 
 body.home-page .why-heading p {
-  color: #5d6b92 !important;
+  color: white !important;
 }
 
 /* Cards */
@@ -1845,15 +1847,15 @@ body.home-page .why-card {
 }
 
 body.home-page .why-card h3 {
-  color: #10243b !important;
+  color: darkcyan !important;
 }
 
 body.home-page .why-card p {
-  color: #64748b !important;
+  color: #969ca5 !important;
 }
 
 body.home-page .why-pill {
-  color: #167eaa !important;
+  color: #c410be !important;
 }
 
 body.home-page .why-num {
@@ -1865,7 +1867,7 @@ body.home-page .why-icon {
   color: #ffffff !important;
 }
 body.home-page .why-heading h2 {
-  color: #0b1a4f !important;
+  color: darkcyan !important;
   opacity: 1 !important;
   visibility: visible !important;
   font-weight: 800 !important;
@@ -2333,28 +2335,37 @@ body.home-page #services::before {
 }
 
 /* SERVICE CARD IMAGES */
+/* SERVICE CARD IMAGES */
 body.home-page .service-image-web {
-  background-image: url("https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85");
+  background-image: url("./images/web-development.jpg");
   background-size: cover;
   background-position: center;
 }
 
 body.home-page .service-image-ai {
-  background-image: url("https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85");
+  background-image: url("./images/ai-automation.jpg");
   background-size: cover;
   background-position: center;
 }
 
 body.home-page .service-image-marketing {
-  background-image: url("https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=85");
+  background-image: url("./images/digital-marketing.jpg");
   background-size: cover;
   background-position: center;
 }
 
 body.home-page .service-image-software {
-  background-image: url("https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=85");
+  background-image: url("./images/software-development.jpg");
   background-size: cover;
   background-position: center;
+}
+
+/* SERVICE CARD PARAGRAPH - BRIGHT TEXT */
+.service-card p {
+  color: grey !important;
+  opacity: 1 !important;
+  font-weight: 500;
+  text-shadow: 0 1px 5px rgba(0, 0, 0, 0.45);
 }
 
 /* CONTACT BACKGROUND */
@@ -2364,7 +2375,6 @@ body.home-page .contact-section {
     url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1800&q=85")
       center / cover no-repeat;
 }
-
 /* PROJECT DETAILS */
 body.home-page #projectDetails {
   background-image:
@@ -2393,8 +2403,10 @@ body.home-page .why-card:nth-child(1) {
 
 body.home-page .why-card:nth-child(2) {
   background-image:
-    linear-gradient(rgba(255, 255, 255, 0.38), rgba(255, 255, 255, 0.38)),
-    url("https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=85") !important;
+    linear-gradient(rgba(3, 15, 28, 0.25), rgba(3, 15, 28, 0.25)),
+    url("./images/Modern-Technology.jpg") !important;
+  background-size: cover !important;
+  background-position: center !important;
 }
 
 body.home-page .why-card:nth-child(3) {
@@ -2432,13 +2444,13 @@ body.home-page .why-card svg {
 /* WHY CHOOSE US - BRIGHT TEXT COLORS */
 
 body.home-page .why-card h3 {
-  color: #0756c9 !important;
+  color: darkblue !important;
   font-weight: 800 !important;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.6);
 }
 
 body.home-page .why-card p {
-  color: #172f59 !important;
+  color: white !important;
   font-weight: 600 !important;
   text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
 }
@@ -2590,4 +2602,340 @@ body.home-page .contact-layout {
 
 body.home-page form.feature-enquiry-form {
   background: #ffffff !important;
+}
+/* WHY CHOOSE US - CARD VISIBILITY FIX */
+
+/* Remove icons */
+.why-card .why-icon {
+  display: none !important;
+}
+
+/* Card image visibility */
+.why-card {
+  background-color: #071827 !important;
+  background-blend-mode: multiply !important;
+}
+
+/* Bright card headings */
+.why-card h3 {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  font-weight: 700 !important;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Bright paragraph text */
+.why-card p {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  font-weight: 500 !important;
+  line-height: 1.7;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.65);
+}
+
+/* Pill text */
+.why-card .why-pill {
+  color: #ffffff !important;
+  opacity: 1 !important;
+}
+
+/* Number visibility */
+.why-card .why-num {
+  color: #75eaff !important;
+  opacity: 1 !important;
+}
+/* WHY CHOOSE US - CLEAR TEXT FIX */
+
+.why-card h3,
+.why-card p,
+.why-card .why-pill {
+  color: #ffffff !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+.why-card h3 {
+  font-weight: 800 !important;
+}
+
+.why-card p {
+  font-weight: 600 !important;
+  line-height: 1.7 !important;
+}
+
+/* Dark overlay for readable text */
+.why-card {
+  position: relative;
+}
+
+.why-card::before {
+  background: rgba(3, 15, 28, 0.55) !important;
+}
+/* WHY CHOOSE US - TEXT COLORS */
+
+.why-card h3 {
+  color: #75eaff !important;
+  text-shadow: none !important;
+  font-weight: 800 !important;
+}
+
+.why-card p {
+  color: blue !important;
+  text-shadow: none !important;
+  opacity: 1 !important;
+  font-weight: 600 !important;
+}
+
+.why-card .why-pill {
+  color: #75eaff !important;
+  background: rgba(0, 210, 255, 0.15) !important;
+  border-color: rgba(0, 210, 255, 0.4) !important;
+}
+
+.why-card .why-num {
+  color: #75eaff !important;
+}
+/* TECHNOLOGY CARDS - WHITE PREMIUM DESIGN */
+
+.technology-card {
+  background: #ffffff !important;
+  border: 1px solid #dceaf3 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 5px 18px rgba(20, 55, 85, 0.07) !important;
+  transition: all 0.3s ease !important;
+}
+
+/* Technology names */
+.technology-card span {
+  color: #102d43 !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+/* Original brand logo colours */
+.technology-card img,
+.technology-card svg,
+.technology-card i {
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+/* Logo size */
+.technology-card .technology-icon,
+.technology-card img,
+.technology-card svg {
+  width: 38px;
+  height: 38px;
+  object-fit: contain;
+}
+
+/* Hover effect */
+.technology-card:hover {
+  background: #f0fbff !important;
+  border-color: #62d9f5 !important;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 180, 230, 0.15) !important;
+}
+.technology-card .google-ads-logo {
+  width: 38px !important;
+  height: 38px !important;
+  filter: none !important;
+  opacity: 1 !important;
+  object-fit: contain;
+}
+.technology-card .google-ads-logo {
+  width: 38px !important;
+  height: 38px !important;
+  object-fit: contain !important;
+  filter: none !important;
+}
+.technology-card .devicon-java-plain {
+  color: initial !important;
+  filter: none !important;
+  opacity: 1 !important;
+}
+.technology-card img {
+  filter: none !important;
+  opacity: 1 !important;
+}
+/* ABOUT SECTION IMAGE */
+.about-image {
+  width: 100%;
+  height: 480px;
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(100, 210, 240, 0.25);
+  box-shadow: 0 15px 40px rgba(10, 50, 80, 0.12);
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.about-image:hover img {
+  transform: scale(1.04);
+}
+
+@media (max-width: 768px) {
+  .about-image {
+    height: 320px;
+  }
+}
+/* HERO REALISTIC IMAGE */
+.hero-image {
+  width: 100%;
+  max-width: 600px;
+  height: 480px;
+  overflow: hidden;
+  border-radius: 24px;
+  border: 1px solid rgba(80, 190, 230, 0.25);
+  box-shadow: 0 18px 45px rgba(20, 65, 100, 0.15);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.hero-image:hover img {
+  transform: scale(1.04);
+}
+
+@media (max-width: 768px) {
+  .hero-image {
+    height: 320px;
+  }
+}
+
+/* =================================
+   PERFECT AI - HERO REDESIGN
+================================= */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(120deg, #ffffff 0%, #f2fbff 55%, #eef5ff 100%);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-shape {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  filter: blur(1px);
+  opacity: 0.45;
+  animation: heroFloat 12s ease-in-out infinite alternate;
+}
+
+.shape-one {
+  width: 280px;
+  height: 280px;
+  background: #d9f6fa;
+  top: -100px;
+  right: 10%;
+}
+
+.shape-two {
+  width: 220px;
+  height: 220px;
+  background: #e3eaff;
+  bottom: -100px;
+  left: 35%;
+  animation-delay: 2s;
+}
+
+.shape-three {
+  width: 150px;
+  height: 150px;
+  background: #eee5ff;
+  top: 20%;
+  left: -70px;
+  animation-delay: 4s;
+}
+
+@keyframes heroFloat {
+  from {
+    transform: translate(0, 0);
+  }
+  to {
+    transform: translate(25px, 35px);
+  }
+}
+
+.hero-container {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+}
+
+.hero-visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 550px;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 22px;
+  border: 1px solid #e0edf4;
+  box-shadow: 0 8px 24px rgba(20, 55, 85, 0.08);
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.hero-image:hover img {
+  transform: scale(1.035);
+}
+
+@media (max-width: 768px) {
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hero-image {
+    height: 300px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-shape {
+    animation: none;
+  }
+
+  .hero-image img {
+    transition: none;
+  }
+}
+
+body.home-page .hero {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.45), rgba(240, 250, 255, 0.45)),
+    url("./images/hero-background.jpg") center center / cover no-repeat !important;
 }

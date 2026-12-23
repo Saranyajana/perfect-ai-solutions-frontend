@@ -86,6 +86,7 @@
           var(--card-image);
         background-size: cover;
         background-position: center;
+        background-repeat: no-repeat;
         border: 1px solid rgba(255, 255, 255, 0.13);
         transition: 0.3s ease;
       }
@@ -133,6 +134,7 @@
         }
       }
     </style>
+
     <link rel="stylesheet" href="mobile-backgrounds.css" />
     <link rel="stylesheet" href="redesign.css" />
     <script src="intro.js"></script>
@@ -144,7 +146,23 @@
     <!-- HEADER -->
     <header class="header">
       <div class="nav-container">
-        <a href="index.html" class="logo" aria-label="PERFECT AI SOLUTIONS Home"><img src="images/perfect-ai-solutions-logo.png" alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow" style="display:block;width:190px;max-width:42vw;height:auto;object-fit:contain;"></a>
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="PERFECT AI SOLUTIONS Home"
+        >
+          <img
+            src="images/perfect-ai-solutions-logo.png"
+            alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
+            style="
+              display: block;
+              width: 190px;
+              max-width: 42vw;
+              height: auto;
+              object-fit: contain;
+            "
+          />
+        </a>
 
         <button
           class="nav-toggle"
@@ -161,7 +179,7 @@
 
         <nav class="navbar" id="mainNavbar" aria-label="Main navigation">
           <a href="index.html#home">Home</a>
-          <a href="index.html#about">About Us</a>
+          <a href="about.html">About Us</a>
           <a href="services.html" class="active">Services</a>
           <a href="portfolio.html">Portfolio</a>
           <a href="index.html#contact">Contact</a>
@@ -248,7 +266,9 @@
 
         <div class="page-hero-container">
           <div class="page-hero-content">
-            <span class="hero-eyebrow"> PERFECT AI SOLUTIONS · WHAT WE DO </span>
+            <span class="hero-eyebrow">
+              PERFECT AI SOLUTIONS · WHAT WE DO
+            </span>
 
             <h1>OUR DIGITAL <span>SOLUTIONS.</span></h1>
 
@@ -267,6 +287,7 @@
         </div>
       </section>
 
+      <!-- SERVICES -->
       <section class="section" id="services">
         <div class="section-heading reveal">
           <span class="section-tag">OUR EXPERTISE</span>
@@ -285,27 +306,21 @@
             <div class="sub-services-grid">
               <div
                 class="sub-service-card"
-                style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=700&quot;);
-                "
+                style="--card-image: url(&quot;./images/digital-seo.jpg&quot;)"
               >
                 <h3>SEO</h3>
               </div>
 
               <div
                 class="sub-service-card"
-                style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1557838923-2985c318be48?w=700&quot;);
-                "
+                style="--card-image: url(&quot;./images/google-ads.jpg&quot;)"
               >
                 <h3>Google Ads</h3>
               </div>
 
               <div
                 class="sub-service-card"
-                style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=700&quot;);
-                "
+                style="--card-image: url(&quot;./images/meta-ads.jpg&quot;)"
               >
                 <h3>Meta Ads</h3>
               </div>
@@ -313,7 +328,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=700&quot;);
+                  --card-image: url(&quot;./images/digital-social-media.jpg&quot;);
                 "
               >
                 <h3>Social Media Marketing</h3>
@@ -322,7 +337,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1533750349088-cd871a92f312?w=700&quot;);
+                  --card-image: url(&quot;./images/digital-content-marketing.jpg&quot;);
                 "
               >
                 <h3>Content Marketing</h3>
@@ -331,7 +346,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=700&quot;);
+                  --card-image: url(&quot;./images/digital-video-editing.jpg&quot;);
                 "
               >
                 <h3>Video Editing</h3>
@@ -340,7 +355,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1611162616475-46b635cb6868?w=700&quot;);
+                  --card-image: url(&quot;./images/digital-reels-shorts.jpg&quot;);
                 "
               >
                 <h3>Reels & Shorts Creation</h3>
@@ -349,7 +364,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&quot;);
+                  --card-image: url(&quot;./images/digital-brand-promotion.jpg&quot;);
                 "
               >
                 <h3>Brand Promotion</h3>
@@ -372,7 +387,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=700&quot;);
+                  --card-image: url(&quot;./images/web-business-website.jpg&quot;);
                 "
               >
                 <h3>Business Website</h3>
@@ -381,7 +396,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=700&quot;);
+                  --card-image: url(&quot;./images/web-ecommerce-website.jpg&quot;);
                 "
               >
                 <h3>E-commerce Website</h3>
@@ -390,7 +405,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=700&quot;);
+                  --card-image: url(&quot;./images/web-portfolio-website.jpg&quot;);
                 "
               >
                 <h3>Portfolio Website</h3>
@@ -399,7 +414,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1559028012-481c04fa702d?w=700&quot;);
+                  --card-image: url(&quot;./images/web-landing-page.jpg&quot;);
                 "
               >
                 <h3>Landing Page Development</h3>
@@ -408,7 +423,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=700&quot;);
+                  --card-image: url(&quot;./images/web-applications.jpg&quot;);
                 "
               >
                 <h3>Custom Web Applications</h3>
@@ -429,7 +444,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1535378620166-273708d44e4c?w=700&quot;);
+                  --card-image: url(&quot;./images/ai-whatsapp-automation.jpg&quot;);
                 "
               >
                 <h3>WhatsApp Automation</h3>
@@ -437,9 +452,7 @@
 
               <div
                 class="sub-service-card"
-                style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1677442136019-21780ecad995?w=700&quot;);
-                "
+                style="--card-image: url(&quot;./images/ai-chatbots.jpg&quot;)"
               >
                 <h3>AI Chatbots</h3>
               </div>
@@ -447,7 +460,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=700&quot;);
+                  --card-image: url(&quot;./images/ai-integration.jpg&quot;);
                 "
               >
                 <h3>AI Integration</h3>
@@ -456,7 +469,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&quot;);
+                  --card-image: url(&quot;./images/ai-workflow-automation.jpg&quot;);
                 "
               >
                 <h3>Workflow Automation</h3>
@@ -465,7 +478,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=700&quot;);
+                  --card-image: url(&quot;./images/ai-business-process.jpg&quot;);
                 "
               >
                 <h3>Business Process Automation</h3>
@@ -474,7 +487,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1556761175-b413da4baf72?w=700&quot;);
+                  --card-image: url(&quot;./images/ai-lead-capture.jpg&quot;);
                 "
               >
                 <h3>Lead Capture Automation</h3>
@@ -483,7 +496,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=700&quot;);
+                  --card-image: url(&quot;./images/ai-reports-analytics.jpg&quot;);
                 "
               >
                 <h3>Automated Reports & Analytics</h3>
@@ -492,7 +505,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=700&quot;);
+                  --card-image: url(&quot;./images/ai-appointment-booking.jpg&quot;);
                 "
               >
                 <h3>Appointment & Booking Automation</h3>
@@ -501,7 +514,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=700&quot;);
+                  --card-image: url(&quot;./images/ai-crm-email-automation.jpg&quot;);
                 "
               >
                 <h3>CRM & Email Automation</h3>
@@ -522,7 +535,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1518770660439-4636190af475?w=700&quot;);
+                  --card-image: url(&quot;./images/software-custom-development.jpg&quot;);
                 "
               >
                 <h3>Custom Software Development</h3>
@@ -530,18 +543,14 @@
 
               <div
                 class="sub-service-card"
-                style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=700&quot;);
-                "
+                style="--card-image: url(&quot;./images/software-erp.jpg&quot;)"
               >
                 <h3>ERP Development</h3>
               </div>
 
               <div
                 class="sub-service-card"
-                style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1552664730-d307ca884978?w=700&quot;);
-                "
+                style="--card-image: url(&quot;./images/software-crm.jpg&quot;)"
               >
                 <h3>CRM Development</h3>
               </div>
@@ -549,7 +558,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=700&quot;);
+                  --card-image: url(&quot;./images/software-inventory.jpg&quot;);
                 "
               >
                 <h3>Inventory Management</h3>
@@ -558,7 +567,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=700&quot;);
+                  --card-image: url(&quot;./images/software-billing-invoice.jpg&quot;);
                 "
               >
                 <h3>Billing & Invoice Software</h3>
@@ -567,7 +576,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=700&quot;);
+                  --card-image: url(&quot;./images/software-hr-management.jpg&quot;);
                 "
               >
                 <h3>HR & Employee Management</h3>
@@ -576,7 +585,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=700&quot;);
+                  --card-image: url(&quot;./images/software-backend-database.jpg&quot;);
                 "
               >
                 <h3>Backend & Database Solutions</h3>
@@ -585,7 +594,7 @@
               <div
                 class="sub-service-card"
                 style="
-                  --card-image: url(&quot;https://images.unsplash.com/photo-1509062522246-3755977927d7?w=700&quot;);
+                  --card-image: url(&quot;./images/software-school-college.jpg&quot;);
                 "
               >
                 <h3>School & College Management</h3>
@@ -622,7 +631,19 @@
     <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-column footer-brand">
-          <a href="index.html" class="logo" aria-label="PERFECT AI SOLUTIONS"><img src="images/perfect-ai-solutions-logo.png" alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow" style="display:block;width:190px;max-width:42vw;height:auto;object-fit:contain;"></a>
+          <a href="index.html" class="logo" aria-label="PERFECT AI SOLUTIONS">
+            <img
+              src="images/perfect-ai-solutions-logo.png"
+              alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
+              style="
+                display: block;
+                width: 190px;
+                max-width: 42vw;
+                height: auto;
+                object-fit: contain;
+              "
+            />
+          </a>
           <p>
             Building digital experiences through innovation, technology and
             creativity.
