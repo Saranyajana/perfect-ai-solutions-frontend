@@ -1,6 +1,6 @@
 "use strict";
 
-const API = "https://YOUR-PERFECT-AI-SOLUTIONS-BACKEND.onrender.com";
+const API = "https://perfect-ai-solutions-backend.onrender.com";
 
 // =====================================
 // MOBILE NAVIGATION
