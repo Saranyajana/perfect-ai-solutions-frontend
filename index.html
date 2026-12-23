@@ -63,7 +63,33 @@
     <link rel="stylesheet" href="mobile-backgrounds.css" />
     <link rel="stylesheet" href="redesign.css" />
     <script src="intro.js"></script>
-  </head>
+    <link rel="stylesheet" href="navbar-scroll-fix.css" />
+
+<style>
+  body.home-page .hero-eyebrow {
+    color: #00eaff !important;
+    text-shadow: 0 0 15px #00eaff !important;
+  }
+
+  body.home-page .hero-content h1 {
+    color: #ffffff !important;
+  }
+
+  body.home-page .hero-content h1 span {
+    color: #00eaff !important;
+    text-shadow: 0 0 18px rgba(0, 234, 255, 0.8) !important;
+  }
+
+  body.home-page .hero-content p {
+    color: #ffffff !important;
+  }
+
+  body.home-page .hero-trust span {
+    color: #b8f7ff !important;
+  }
+</style>
+
+</head>
 
   <body class="home-page">
     <!-- SCROLL PROGRESS -->
@@ -159,91 +185,188 @@
       </div>
     </div>
 
-    <div class="hero-visual">
-      <div class="hero-image">
-        <img
-          src="./images/hero-technology.jpg"
-          alt="Modern Digital Technology"
-        />
-      </div>
-    </div>
+     <div class="hero-visual">
+            <div class="scene">
+              <!-- glowing orbit rings -->
+              <div class="ring-wrap ring-a" aria-hidden="true">
+                <i class="ring"></i><i class="orb"></i>
+              </div>
+              <div class="ring-wrap ring-b" aria-hidden="true">
+                <i class="ring"></i><i class="orb"></i>
+              </div>
+
+              <!-- laptop -->
+              <div class="laptop" aria-hidden="true">
+                <div class="laptop-glow"></div>
+                <div class="laptop-lid">
+                  <div class="laptop-screen">
+                    <svg
+                      class="circuit"
+                      viewBox="0 0 400 250"
+                      preserveAspectRatio="xMidYMid slice"
+                      focusable="false"
+                    >
+                      <g
+                        fill="none"
+                        stroke="#9fe7ff"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                      >
+                        <path d="M20 60H80L105 85H150" />
+                        <path d="M10 110H60L85 135H130" />
+                        <path d="M30 175H90L112 153H150" />
+                        <path d="M60 215H120L140 195" />
+                        <path d="M380 60H320L295 85H250" />
+                        <path d="M390 110H340L315 135H270" />
+                        <path d="M370 175H310L288 153H250" />
+                        <path d="M340 215H280L260 195" />
+                        <path d="M200 10V40M160 14V44M240 14V44" />
+                      </g>
+                      <g fill="#c9f3ff">
+                        <circle cx="20" cy="60" r="3" />
+                        <circle cx="10" cy="110" r="3" />
+                        <circle cx="30" cy="175" r="3" />
+                        <circle cx="60" cy="215" r="3" />
+                        <circle cx="380" cy="60" r="3" />
+                        <circle cx="390" cy="110" r="3" />
+                        <circle cx="370" cy="175" r="3" />
+                        <circle cx="340" cy="215" r="3" />
+                      </g>
+                    </svg>
+                    <div class="screen-ai">AI</div>
+                  </div>
+                </div>
+                <div class="laptop-base">
+                  <div class="keys"></div>
+                  <div class="trackpad"></div>
+                </div>
+              </div>
+
+              <!-- floating service tiles -->
+              <div class="glass-tile tile-web">
+                <svg class="tile-icon" aria-hidden="true">
+                  <use href="#i-code" />
+                </svg>
+                <strong>Web Development</strong>
+              </div>
+
+              <div class="glass-tile tile-marketing">
+                <svg class="tile-icon" aria-hidden="true">
+                  <use href="#i-chart" />
+                </svg>
+                <strong>Digital Marketing</strong>
+              </div>
+
+              <div class="glass-tile tile-ai">
+                <svg class="tile-icon" aria-hidden="true">
+                  <use href="#i-robot" />
+                </svg>
+                <strong>AI &amp; Automation</strong>
+              </div>
+
+              <div class="glass-tile tile-software">
+                <svg class="tile-icon" aria-hidden="true">
+                  <use href="#i-terminal" />
+                </svg>
+                <strong>Software Development</strong>
+              </div>
+
+              <!-- decorative glass cubes (faces are added by home.js) -->
+              <span class="cube cube-1" aria-hidden="true"></span>
+              <span class="cube cube-2" aria-hidden="true"></span>
+              <span class="cube cube-3" aria-hidden="true"></span>
+              <span class="cube cube-4" aria-hidden="true"></span>
+              <span class="cube cube-5" aria-hidden="true"></span>
+              <span class="cube cube-6" aria-hidden="true"></span>
+            </div>
+          </div>
+      
 
   </div>
 </section>
 
-          
 
-      <!-- SERVICES -->
-      <section class="services-section section" id="services">
-        <div class="section-heading reveal">
-          <span class="section-tag">WHAT WE DO</span>
-          <h2>Our Digital Services</h2>
-          <p>
-            Powerful digital solutions designed to build, improve and grow your
-            business.
-          </p>
-        </div>
+<!-- SERVICES -->
+<section class="services-section section" id="services">
+  <div class="section-heading reveal">
+    <span class="section-tag">WHAT WE DO</span>
+    <h2>Our Digital Services</h2>
+    <p>
+      Powerful digital solutions designed to build, improve and grow your
+      business.
+    </p>
+  </div>
 
-        <div class="services-grid">
-          <a href="web-development.html" class="service-card service-web">
-            <div class="service-image service-image-web"></div>
-            <div class="service-content">
-              <span class="service-number">01</span>
-              <h3>Web Development</h3>
-              <p>
-                Modern, responsive and professional websites designed to
-                strengthen your online presence.
-              </p>
-              <span class="service-link">Explore Service ↗</span>
-            </div>
-          </a>
+  <div class="services-grid">
 
-          <a href="ai-automation.html" class="service-card service-ai">
-            <div class="service-image service-image-ai"></div>
-            <div class="service-content">
-              <span class="service-number">02</span>
-              <h3>AI & Automation</h3>
-              <p>
-                Intelligent automation solutions that simplify business
-                processes and save time.
-              </p>
-              <span class="service-link">Explore Service ↗</span>
-            </div>
-          </a>
+    <a href="fashion-modeling.html" class="service-card service-modeling">
+      <div class="service-image service-image-modeling"></div>
+      <div class="service-content">
+        <span class="service-number">01</span>
+        <h3>Modeling</h3>
+        <p>
+          Professional fashion, jewellery and product advertisement
+          photoshoots, promotional reels and videos.
+        </p>
+        <span class="service-link">Explore Service ↗</span>
+      </div>
+    </a>
 
-          <a
-            href="digital-marketing.html"
-            class="service-card service-marketing"
-          >
-            <div class="service-image service-image-marketing"></div>
-            <div class="service-content">
-              <span class="service-number">03</span>
-              <h3>Digital Marketing</h3>
-              <p>
-                Strategic digital campaigns that improve visibility and connect
-                your business with customers.
-              </p>
-              <span class="service-link">Explore Service ↗</span>
-            </div>
-          </a>
+    <a href="digital-marketing.html" class="service-card service-marketing">
+      <div class="service-image service-image-marketing"></div>
+      <div class="service-content">
+        <span class="service-number">02</span>
+        <h3>Digital Marketing</h3>
+        <p>
+          Strategic digital campaigns that improve visibility and connect
+          your business with customers.
+        </p>
+        <span class="service-link">Explore Service ↗</span>
+      </div>
+    </a>
 
-          <a
-            href="software-development.html"
-            class="service-card service-software"
-          >
-            <div class="service-image service-image-software"></div>
-            <div class="service-content">
-              <span class="service-number">04</span>
-              <h3>Software Development</h3>
-              <p>
-                Custom software solutions developed around your business
-                requirements.
-              </p>
-              <span class="service-link">Explore Service ↗</span>
-            </div>
-          </a>
-        </div>
-      </section>
+    <a href="web-development.html" class="service-card service-web">
+      <div class="service-image service-image-web"></div>
+      <div class="service-content">
+        <span class="service-number">03</span>
+        <h3>Web Development</h3>
+        <p>
+          Modern, responsive and professional websites designed to
+          strengthen your online presence.
+        </p>
+        <span class="service-link">Explore Service ↗</span>
+      </div>
+    </a>
+
+    <a href="software-development.html" class="service-card service-software">
+      <div class="service-image service-image-software"></div>
+      <div class="service-content">
+        <span class="service-number">04</span>
+        <h3>Software Development</h3>
+        <p>
+          Custom software solutions developed around your business
+          requirements.
+        </p>
+        <span class="service-link">Explore Service ↗</span>
+      </div>
+    </a>
+
+    <a href="ai-automation.html" class="service-card service-ai">
+      <div class="service-image service-image-ai"></div>
+      <div class="service-content">
+        <span class="service-number">05</span>
+        <h3>AI & Automation</h3>
+        <p>
+          Intelligent automation solutions that simplify business
+          processes and save time.
+        </p>
+        <span class="service-link">Explore Service ↗</span>
+      </div>
+    </a>
+
+  </div>
+</section>
+
 
       <!-- WHY CHOOSE US -->
       <section class="why-section section" id="why-us">
@@ -366,19 +489,9 @@
 
           <article class="why-card reveal">
             <div class="why-card-top">
-              <div class="why-icon" aria-hidden="true">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                  <path d="M9.5 12l1.8 1.8 3.7-3.8" />
-                </svg>
-              </div>
+<div class="why-icon" aria-hidden="true">
+  <img src="./images/reliable-support.jpg" alt="Reliable Support">
+</div>
               <span class="why-num">05</span>
             </div>
             <span class="why-pill">Dedicated Guidance</span>
@@ -460,24 +573,17 @@
               </div>
 
               <!-- CONTENT MARKETING -->
-              <div class="technology-card">
-                <img
-                  class="technology-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg"
-                  alt="Canva"
-                />
-                <span>Canva</span>
-              </div>
+             <!-- CANVA -->
+<div class="technology-card">
+ <img class="technology-icon" src="./images/canva.png" alt="Canva" />
+  <span>Canva</span>
+</div>
 
-              <!-- VIDEO EDITING -->
-              <div class="technology-card">
-                <img
-                  class="technology-icon"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/aftereffects/aftereffects-original.svg"
-                  alt="After Effects"
-                />
-                <span>Video Editing</span>
-              </div>
+<!-- VIDEO EDITING -->
+<div class="technology-card">
+ <img class="technology-icon" src="./images/premiere-pro.png" alt="Adobe Premiere Pro" />
+  <span>Video Editing</span>
+</div>
 
               <!-- BRANDING & CREATIVE DESIGN -->
               <div class="technology-card">
@@ -489,14 +595,14 @@
                 <span>Adobe Photoshop</span>
               </div>
 
-              <div class="technology-card">
-                <img
-                  class="technology-icon"
-                  src="https://cdn.simpleicons.org/youtube/FF0033"
-                  alt="Promotional Videos"
-                />
-                <span>Reels & Promotional Videos</span>
-              </div>
+           <div class="technology-card">
+  <img
+    class="technology-icon"
+    src="images/reels.png"
+    alt="Promotional Videos"
+  />
+  <span>Reels & Promotional Videos</span>
+</div>
             </div>
           </div>
           <!-- FRONTEND -->
@@ -993,7 +1099,9 @@
                   <span id="selectedServiceText">Choose a service</span>
                   <span class="service-arrow">⌄</span>
                 </button>
-
+<button type="button" data-value="Fashion & Product Modeling">
+  Fashion & Product Modeling
+</button>
                 <div class="service-dropdown-menu">
                   <button type="button" data-value="Digital Marketing">
                     Digital Marketing
@@ -1001,13 +1109,14 @@
                   <button type="button" data-value="Web Development">
                     Web Development
                   </button>
+                  <button type="button" data-value="Software Development">
+                    Software Development
+                  </button>
                   <button type="button" data-value="AI & Automation">
                     AI & Automation
                   </button>
 
-                  <button type="button" data-value="Software Development">
-                    Software Development
-                  </button>
+                  
                   <button type="button" data-value="Other">Other</button>
                 </div>
 
@@ -1056,25 +1165,41 @@
     <!-- FOOTER -->
     <footer class="site-footer">
       <div class="footer-grid">
-        <div class="footer-column footer-brand">
-          <a href="#home" class="logo" aria-label="PERFECT AI SOLUTIONS"
-            ><img
-              src="images/perfect-ai-solutions-logo.png"
-              alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
-              style="
-                display: block;
-                width: 190px;
-                max-width: 42vw;
-                height: auto;
-                object-fit: contain;
-              "
-          /></a>
+      <div class="footer-column footer-brand">
 
-          <p>
-            Building digital experiences through innovation, technology and
-            creativity.
-          </p>
-        </div>
+  <div class="footer-brand-row">
+
+    <!-- COMPANY LOGO -->
+    <a href="#home" class="logo" aria-label="PERFECT AI SOLUTIONS">
+      <img
+        src="images/perfect-ai-solutions-logo.png"
+        alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
+      />
+    </a>
+
+    <!-- FOUNDER DETAILS -->
+    <div class="footer-founder">
+      <img
+        src="images/founder.jpg"
+        alt="R. Ranjith"
+        class="founder-photo"
+      />
+
+      <div class="founder-details">
+        <h3>R. Ranjith</h3>
+        <p>Founder & CEO</p>
+        <span>PERFECT AI SOLUTIONS</span>
+      </div>
+    </div>
+
+  </div>
+
+  <p>
+    Building digital experiences through innovation, technology and
+    creativity.
+  </p>
+
+</div>
 
         <div class="footer-column">
           <h3>Quick Links</h3>
@@ -1087,11 +1212,13 @@
 
         <div class="footer-column">
           <h3>Our Services</h3>
-          <a href="web-development.html">Web Development</a>
-          <a href="ai-automation.html">AI & Automation</a>
+          <a href="fashion-modeling.html">Fashion & Product Modeling</a>
           <a href="digital-marketing.html">Digital Marketing</a>
-          <a href="software-development.html">Software Development</a>
-          <a href="ui-ux-design.html">UI/UX Design</a>
+           <a href="web-development.html">Web Development</a>
+            <a href="software-development.html">Software Development</a>
+          <a href="ai-automation.html">AI & Automation</a>
+         
+         
         </div>
 
         <div class="footer-column">

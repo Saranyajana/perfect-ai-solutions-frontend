@@ -21,11 +21,12 @@
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="features.css" />
     <link rel="stylesheet" href="home.css" />
-    <link rel="stylesheet" href="about.css" />
     <link rel="stylesheet" href="mobile-backgrounds.css" />
     <link rel="stylesheet" href="redesign.css" />
+    <link rel="stylesheet" href="about.css" />
     <script src="intro.js"></script>
-  </head>
+    <link rel="stylesheet" href="navbar-scroll-fix.css" />
+</head>
 
   <body class="home-page about-page">
     <!-- NAVBAR -->
@@ -100,7 +101,44 @@
           <a href="#our-story" class="about-button"> Discover Our Story ↗ </a>
         </div>
       </section>
+      <!-- FOUNDER SECTION -->
+      <section class="founder-section" id="founder">
+        <div class="about-section-heading">
+          <span class="about-tag">MEET OUR FOUNDER</span>
+          <h2>The Vision Behind Our Innovation</h2>
+          <p>
+            Meet the person leading our journey of innovation, technology and
+            digital excellence.
+          </p>
+        </div>
 
+        <div class="founder-card">
+          <div class="founder-visual">
+            <img
+              src="./images/founder.jpg"
+              alt="R. Ranjith - Founder and CEO of PERFECT AI SOLUTIONS"
+              class="founder-photo"
+            />
+          </div>
+
+          <div class="founder-details">
+            <span class="founder-role">FOUNDER & CEO</span>
+
+            <h3>R. Ranjith</h3>
+
+            <p>
+              Leading PERFECT AI SOLUTIONS with a vision to create meaningful
+              digital experiences through innovation, technology and creativity.
+            </p>
+
+            <div class="founder-specialties">
+              <span>Innovation</span>
+              <span>Technology</span>
+              <span>Digital Growth</span>
+            </div>
+          </div>
+        </div>
+      </section>
       <!-- OUR STORY -->
       <section class="about-story" id="our-story">
         <div class="about-section-heading">
@@ -167,24 +205,46 @@
         </div>
 
         <div class="about-service-grid">
-          <article>
-            <h3>Web Development</h3>
-            <p>Modern and responsive websites for businesses.</p>
+          <article class="about-service-card">
+            <img src="./images/fashion-modeling.jpg" alt="Modelling" />
+            <div class="about-service-content">
+              <h3>Modelling</h3>
+              <p>
+                Creative modelling solutions with professional presentation.
+              </p>
+            </div>
+          </article>
+          <article class="about-service-card">
+            <img src="./images/digital-marketing.jpg" alt="Digital Marketing" />
+            <div class="about-service-content">
+              <h3>Digital Marketing</h3>
+              <p>Digital marketing strategies to improve online reach.</p>
+            </div>
+          </article>
+          <article class="about-service-card">
+            <img src="./images/web-development.jpg" alt="Web Development" />
+            <div class="about-service-content">
+              <h3>Web Development</h3>
+              <p>Modern and responsive websites for businesses.</p>
+            </div>
+          </article>
+          <article class="about-service-card">
+            <img
+              src="./images/software-development.jpg"
+              alt="Software Development"
+            />
+            <div class="about-service-content">
+              <h3>Software Development</h3>
+              <p>Custom software solutions for business needs.</p>
+            </div>
           </article>
 
-          <article>
-            <h3>Software Development</h3>
-            <p>Custom software solutions for business needs.</p>
-          </article>
-
-          <article>
-            <h3>AI & Automation</h3>
-            <p>Smart automation to simplify everyday workflows.</p>
-          </article>
-
-          <article>
-            <h3>Digital Marketing</h3>
-            <p>Digital marketing strategies to improve online reach.</p>
+          <article class="about-service-card">
+            <img src="./images/ai-automation.jpg" alt="AI and Automation" />
+            <div class="about-service-content">
+              <h3>AI & Automation</h3>
+              <p>Smart automation to simplify everyday workflows.</p>
+            </div>
           </article>
         </div>
       </section>
@@ -243,25 +303,40 @@
         </div>
 
         <div class="workflow-grid">
-          <article>
-            <span>01</span>
-            <h3>Understand</h3>
-            <p>We learn about your goals and requirements.</p>
+          <article class="workflow-card">
+            <img src="./images/workflow-understand.jpg" alt="Understand" />
+            <div class="workflow-content">
+              <span>01</span>
+              <h3>Understand</h3>
+              <p>We learn about your goals and requirements.</p>
+            </div>
           </article>
-          <article>
-            <span>02</span>
-            <h3>Plan</h3>
-            <p>We define the right approach for your project.</p>
+
+          <article class="workflow-card">
+            <img src="./images/workflow-plan.jpg" alt="Plan" />
+            <div class="workflow-content">
+              <span>02</span>
+              <h3>Plan</h3>
+              <p>We define the right approach for your project.</p>
+            </div>
           </article>
-          <article>
-            <span>03</span>
-            <h3>Create</h3>
-            <p>We design and develop your digital solution.</p>
+
+          <article class="workflow-card">
+            <img src="./images/workflow-create.jpg" alt="Create" />
+            <div class="workflow-content">
+              <span>03</span>
+              <h3>Create</h3>
+              <p>We design and develop your digital solution.</p>
+            </div>
           </article>
-          <article>
-            <span>04</span>
-            <h3>Deliver</h3>
-            <p>We test and deliver the completed solution.</p>
+
+          <article class="workflow-card">
+            <img src="./images/workflow-deliver.jpg" alt="Deliver" />
+            <div class="workflow-content">
+              <span>04</span>
+              <h3>Deliver</h3>
+              <p>We test and deliver the completed solution.</p>
+            </div>
           </article>
         </div>
       </section>
@@ -290,29 +365,52 @@
         </div>
 
         <div class="industries-grid">
-          <article>
-            <span>01</span>
-            <h3>Startups & Entrepreneurs</h3>
-            <p>Digital foundations for new business ideas.</p>
+          <article class="image-info-card">
+            <img
+              src="./images/industry-startups.jpg"
+              alt="Startups and Entrepreneurs"
+            />
+            <div class="image-info-content">
+              <span>01</span>
+              <h3>Startups & Entrepreneurs</h3>
+              <p>Digital foundations for new business ideas.</p>
+            </div>
           </article>
-          <article>
-            <span>02</span>
-            <h3>Retail & E-Commerce</h3>
-            <p>Websites and software to support online business.</p>
+
+          <article class="image-info-card">
+            <img
+              src="./images/industry-ecommerce.jpg"
+              alt="Retail and E-Commerce"
+            />
+            <div class="image-info-content">
+              <span>02</span>
+              <h3>Retail & E-Commerce</h3>
+              <p>Websites and software to support online business.</p>
+            </div>
           </article>
-          <article>
-            <span>03</span>
-            <h3>Education</h3>
-            <p>Digital platforms and management solutions.</p>
+
+          <article class="image-info-card">
+            <img src="./images/industry-education.jpg" alt="Education" />
+            <div class="image-info-content">
+              <span>03</span>
+              <h3>Education</h3>
+              <p>Digital platforms and management solutions.</p>
+            </div>
           </article>
-          <article>
-            <span>04</span>
-            <h3>Professional Services</h3>
-            <p>Digital presence and workflow automation.</p>
+
+          <article class="image-info-card">
+            <img
+              src="./images/industry-professional.jpg"
+              alt="Professional Services"
+            />
+            <div class="image-info-content">
+              <span>04</span>
+              <h3>Professional Services</h3>
+              <p>Digital presence and workflow automation.</p>
+            </div>
           </article>
         </div>
       </section>
-
       <section class="future-section">
         <div class="about-section-heading">
           <span class="about-tag">OUR FUTURE</span>
@@ -323,76 +421,106 @@
         </div>
 
         <div class="future-grid">
-          <article>
-            <span>01</span>
-            <h3>AI-Powered Innovation</h3>
-            <p>
-              Explore intelligent solutions that simplify business operations
-              and create new digital possibilities.
-            </p>
+          <article class="image-info-card">
+            <img src="./images/future-ai.jpg" alt="AI-Powered Innovation" />
+            <div class="image-info-content">
+              <span>01</span>
+              <h3>AI-Powered Innovation</h3>
+              <p>
+                Explore intelligent solutions that simplify business operations
+                and create new digital possibilities.
+              </p>
+            </div>
           </article>
 
-          <article>
-            <span>02</span>
-            <h3>Build Digital Products</h3>
-            <p>
-              Create useful, scalable and user-friendly digital products that
-              solve real-world problems.
-            </p>
+          <article class="image-info-card">
+            <img
+              src="./images/future-products.jpg"
+              alt="Build Digital Products"
+            />
+            <div class="image-info-content">
+              <span>02</span>
+              <h3>Build Digital Products</h3>
+              <p>
+                Create useful, scalable and user-friendly digital products that
+                solve real-world problems.
+              </p>
+            </div>
           </article>
 
-          <article>
-            <span>03</span>
-            <h3>Expand Our Reach</h3>
-            <p>
-              Connect with more businesses and entrepreneurs while expanding our
-              services to new markets.
-            </p>
+          <article class="image-info-card">
+            <img src="./images/future-expansion.jpg" alt="Expand Our Reach" />
+            <div class="image-info-content">
+              <span>03</span>
+              <h3>Expand Our Reach</h3>
+              <p>
+                Connect with more businesses and entrepreneurs while expanding
+                our services to new markets.
+              </p>
+            </div>
           </article>
 
-          <article>
-            <span>04</span>
-            <h3>Customer Success</h3>
-            <p>
-              Build long-term relationships by delivering meaningful digital
-              solutions and reliable support.
-            </p>
+          <article class="image-info-card">
+            <img src="./images/future-customer.jpg" alt="Customer Success" />
+            <div class="image-info-content">
+              <span>04</span>
+              <h3>Customer Success</h3>
+              <p>
+                Build long-term relationships by delivering meaningful digital
+                solutions and reliable support.
+              </p>
+            </div>
           </article>
 
-          <article>
-            <span>05</span>
-            <h3>Continuous Innovation</h3>
-            <p>
-              Keep exploring new ideas, creative approaches and emerging
-              opportunities in the digital world.
-            </p>
+          <article class="image-info-card">
+            <img
+              src="./images/future-innovation.jpg"
+              alt="Continuous Innovation"
+            />
+            <div class="image-info-content">
+              <span>05</span>
+              <h3>Continuous Innovation</h3>
+              <p>
+                Keep exploring new ideas, creative approaches and emerging
+                opportunities in the digital world.
+              </p>
+            </div>
           </article>
 
-          <article>
-            <span>06</span>
-            <h3>Business Growth</h3>
-            <p>
-              Build a strong digital innovation company through quality,
-              consistency and customer trust.
-            </p>
+          <article class="image-info-card">
+            <img src="./images/future-growth.jpg" alt="Business Growth" />
+            <div class="image-info-content">
+              <span>06</span>
+              <h3>Business Growth</h3>
+              <p>
+                Build a strong digital innovation company through quality,
+                consistency and customer trust.
+              </p>
+            </div>
           </article>
 
-          <article>
-            <span>07</span>
-            <h3>Global Opportunities</h3>
-            <p>
-              Work towards serving clients beyond our local markets and building
-              meaningful global connections.
-            </p>
+          <article class="image-info-card">
+            <img src="./images/future-global.jpg" alt="Global Opportunities" />
+            <div class="image-info-content">
+              <span>07</span>
+              <h3>Global Opportunities</h3>
+              <p>
+                Work towards serving clients beyond our local markets and
+                building meaningful global connections.
+              </p>
+            </div>
           </article>
 
-          <article>
-            <span>08</span>
-            <h3>Creative Excellence</h3>
-            <p>
-              Combine creativity and technology to deliver digital experiences
-              that make a lasting impression.
-            </p>
+          <article class="image-info-card">
+            <img src="./images/future-creative.jpg" alt="Creative Excellence" />
+            <div class="image-info-content">
+              <span>08</span>
+              <h3>Creative Excellence</h3>
+              <p>
+                Combine creativity and technology to deliver digital experiences
+                that make a lasting impression.
+              </p>
+            </div>
           </article>
         </div>
       </section>

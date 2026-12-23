@@ -107,10 +107,17 @@
         font-weight: 700;
         font-size: 14px;
       }
+      /* DESKTOP - TWO COLUMNS */
+      #services .services-overview {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        align-items: stretch !important;
+      }
 
+      /* MOBILE - ONE COLUMN */
       @media (max-width: 850px) {
-        .services-overview {
-          grid-template-columns: 1fr;
+        #services .services-overview {
+          grid-template-columns: 1fr !important;
         }
       }
 
@@ -133,12 +140,63 @@
           overflow-wrap: anywhere;
         }
       }
+
+      /* DIGITAL MARKETING INNER CARDS */
+      #services
+        .services-overview
+        > .service-category:nth-child(2)
+        .sub-services-grid {
+        grid-template-rows: repeat(4, minmax(110px, 1fr)) !important;
+      }
     </style>
 
     <link rel="stylesheet" href="mobile-backgrounds.css" />
     <link rel="stylesheet" href="redesign.css" />
+
+    <style>
+      /* BOTH OUTER CARDS - EQUAL HEIGHT */
+      #services .services-overview {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        align-items: stretch !important;
+        gap: 28px;
+      }
+
+      #services .service-category {
+        display: flex !important;
+        flex-direction: column !important;
+        height: 100% !important;
+        min-width: 0 !important;
+        box-sizing: border-box;
+      }
+
+      /* MODELLING - INNER CARDS FILL EMPTY SPACE */
+      #services .service-category:first-child .sub-services-grid {
+        flex: 1 1 auto !important;
+        grid-template-rows: repeat(2, minmax(150px, 1fr)) !important;
+        align-content: stretch !important;
+      }
+
+      #services .service-category:first-child .sub-service-card {
+        height: 100%;
+        box-sizing: border-box;
+      }
+
+      /* FOOTER ALIGNMENT */
+      #services .service-category-footer {
+        margin-top: 22px;
+      }
+
+      @media (max-width: 600px) {
+        #services .services-overview {
+          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        }
+      }
+    </style>
+
     <script src="intro.js"></script>
-  </head>
+    <link rel="stylesheet" href="navbar-scroll-fix.css" />
+</head>
 
   <body class="site-theme services-page">
     <div id="scrollProgress"></div>
@@ -294,12 +352,60 @@
           <h2>Our Digital <span>Services</span></h2>
           <p>Explore our complete range of technology and digital solutions.</p>
         </div>
-
         <div class="services-overview">
+          <!-- MODELLING -->
+          <a href="fashion-modeling.html" class="service-category reveal">
+            <div class="service-category-header">
+              <h2>01. <span>Modelling</span></h2>
+              <p>
+                Creative modelling solutions with professional design and
+                presentation.
+              </p>
+            </div>
+
+            <div class="sub-services-grid">
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/modelling-fashion.jpg&quot;);
+                "
+              >
+                <h3>Fashion Modelling</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="--card-image: url(&quot;./images/modelling-3d.jpg&quot;)"
+              >
+                <h3>3D Modelling</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/modelling-product.jpg&quot;);
+                "
+              >
+                <h3>Product Modelling</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/modelling-architecture.jpg&quot;);
+                "
+              >
+                <h3>Architectural Modelling</h3>
+              </div>
+            </div>
+
+            <div class="service-category-footer">Explore Modelling →</div>
+          </a>
+
           <!-- DIGITAL MARKETING -->
           <a href="digital-marketing.html" class="service-category reveal">
             <div class="service-category-header">
-              <h2>01. Digital <span>Marketing</span></h2>
+              <h2>02. Digital <span>Marketing</span></h2>
               <p>Grow your brand and reach more customers online.</p>
             </div>
 
@@ -379,7 +485,7 @@
           <!-- WEB DEVELOPMENT -->
           <a href="web-development.html" class="service-category reveal">
             <div class="service-category-header">
-              <h2>02. Web <span>Development</span></h2>
+              <h2>03. Web <span>Development</span></h2>
               <p>Build a powerful and professional online presence.</p>
             </div>
 
@@ -433,10 +539,92 @@
             <div class="service-category-footer">Explore Web Development →</div>
           </a>
 
+          <!-- SOFTWARE DEVELOPMENT -->
+          <a href="software-development.html" class="service-category reveal">
+            <div class="service-category-header">
+              <h2>04. Software <span>Development</span></h2>
+              <p>Powerful software solutions designed for your business.</p>
+            </div>
+
+            <div class="sub-services-grid">
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/software-custom-development.jpg&quot;);
+                "
+              >
+                <h3>Custom Software Development</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="--card-image: url(&quot;./images/software-erp.jpg&quot;)"
+              >
+                <h3>ERP Development</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="--card-image: url(&quot;./images/software-crm.jpg&quot;)"
+              >
+                <h3>CRM Development</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/software-inventory.jpg&quot;);
+                "
+              >
+                <h3>Inventory Management</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/software-billing-invoice.jpg&quot;);
+                "
+              >
+                <h3>Billing & Invoice Software</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/software-hr-management.jpg&quot;);
+                "
+              >
+                <h3>HR & Employee Management</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/software-backend-database.jpg&quot;);
+                "
+              >
+                <h3>Backend & Database Solutions</h3>
+              </div>
+
+              <div
+                class="sub-service-card"
+                style="
+                  --card-image: url(&quot;./images/software-school-college.jpg&quot;);
+                "
+              >
+                <h3>School & College Management</h3>
+              </div>
+            </div>
+
+            <div class="service-category-footer">
+              Explore Software Development →
+            </div>
+          </a>
+
           <!-- AI & AUTOMATION -->
           <a href="ai-automation.html" class="service-category reveal">
             <div class="service-category-header">
-              <h2>03. AI &amp; <span>Automation</span></h2>
+              <h2>05. AI &amp; <span>Automation</span></h2>
               <p>Make your business smarter with intelligent automation.</p>
             </div>
 
@@ -522,88 +710,6 @@
             </div>
 
             <div class="service-category-footer">Explore AI & Automation →</div>
-          </a>
-
-          <!-- SOFTWARE DEVELOPMENT -->
-          <a href="software-development.html" class="service-category reveal">
-            <div class="service-category-header">
-              <h2>04. Software <span>Development</span></h2>
-              <p>Powerful software solutions designed for your business.</p>
-            </div>
-
-            <div class="sub-services-grid">
-              <div
-                class="sub-service-card"
-                style="
-                  --card-image: url(&quot;./images/software-custom-development.jpg&quot;);
-                "
-              >
-                <h3>Custom Software Development</h3>
-              </div>
-
-              <div
-                class="sub-service-card"
-                style="--card-image: url(&quot;./images/software-erp.jpg&quot;)"
-              >
-                <h3>ERP Development</h3>
-              </div>
-
-              <div
-                class="sub-service-card"
-                style="--card-image: url(&quot;./images/software-crm.jpg&quot;)"
-              >
-                <h3>CRM Development</h3>
-              </div>
-
-              <div
-                class="sub-service-card"
-                style="
-                  --card-image: url(&quot;./images/software-inventory.jpg&quot;);
-                "
-              >
-                <h3>Inventory Management</h3>
-              </div>
-
-              <div
-                class="sub-service-card"
-                style="
-                  --card-image: url(&quot;./images/software-billing-invoice.jpg&quot;);
-                "
-              >
-                <h3>Billing & Invoice Software</h3>
-              </div>
-
-              <div
-                class="sub-service-card"
-                style="
-                  --card-image: url(&quot;./images/software-hr-management.jpg&quot;);
-                "
-              >
-                <h3>HR & Employee Management</h3>
-              </div>
-
-              <div
-                class="sub-service-card"
-                style="
-                  --card-image: url(&quot;./images/software-backend-database.jpg&quot;);
-                "
-              >
-                <h3>Backend & Database Solutions</h3>
-              </div>
-
-              <div
-                class="sub-service-card"
-                style="
-                  --card-image: url(&quot;./images/software-school-college.jpg&quot;);
-                "
-              >
-                <h3>School & College Management</h3>
-              </div>
-            </div>
-
-            <div class="service-category-footer">
-              Explore Software Development →
-            </div>
           </a>
         </div>
       </section>

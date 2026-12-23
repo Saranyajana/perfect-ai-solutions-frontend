@@ -3725,3 +3725,21 @@ html body section.technology-section .technology-card {
   color: #55dcff !important;
   font-weight: 800 !important;
 }
+/* GLOBAL SCROLL FIX */
+html,
+body {
+  height: auto !important;
+  min-height: 100% !important;
+  overflow-y: scroll !important;
+  overflow-x: hidden !important;
+  position: static !important;
+}
+
+body {
+  touch-action: pan-y !important;
+}
+
+main {
+  height: auto !important;
+  overflow: visible !important;
+}
