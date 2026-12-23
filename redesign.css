@@ -1293,3 +1293,140 @@ body.web-page .web-service-card .service-sub-list li {
   -webkit-text-fill-color: white !important;
   text-shadow: none !important;
 }
+
+/* FINAL CTA - PREMIUM LIGHT BLUE THEME */
+
+body.web-page .final-cta-section {
+  background: #f0f8ff !important;
+}
+
+body.web-page .final-cta-box {
+  background: linear-gradient(135deg, #ffffff, #e5f5ff) !important;
+  border: 1px solid #c6e6f7 !important;
+  box-shadow: 0 8px 28px rgba(35, 105, 150, 0.1) !important;
+}
+
+/* Heading */
+body.web-page .final-cta-box h2 {
+  color: #173b5e !important;
+  -webkit-text-fill-color: #173b5e !important;
+  text-shadow: none !important;
+}
+
+body.web-page .final-cta-box h2 span {
+  color: #008fc9 !important;
+  -webkit-text-fill-color: #008fc9 !important;
+  background: none !important;
+  text-shadow: none !important;
+}
+
+/* Description */
+body.web-page .final-cta-box p {
+  color: #263746 !important;
+  -webkit-text-fill-color: #263746 !important;
+  text-shadow: none !important;
+}
+
+/* Button */
+body.web-page .final-cta-box .primary-btn {
+  background: linear-gradient(135deg, #078fc9, #2878d0) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  border: none !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+
+/* SOFTWARE PAGE - HERO TRUST TEXT */
+
+body.software-page .page-hero-content .hero-trust span {
+  color: skyblue !important;
+  -webkit-text-fill-color: skyblue !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* HOME PAGE - HERO DESCRIPTION TEXT */
+
+body.home-page:not(.about-page) .hero-content p {
+  color: #263746 !important;
+  -webkit-text-fill-color: #263746 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* WHY CHOOSE US - DESCRIPTION TEXT */
+
+body.home-page .why-section .why-heading p {
+  color: #263746 !important;
+  -webkit-text-fill-color: #263746 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+  filter: none !important;
+}
+
+/* WHY CHOOSE US - CARD TEXT READABILITY */
+
+body.home-page .why-section .why-card h3 {
+  color: white !important;
+  -webkit-text-fill-color: rgb(193, 22, 159) !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+body.home-page .why-section .why-card p {
+  color: whitesmoke !important;
+  -webkit-text-fill-color: whitesmoke !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+body.home-page .why-section .why-card span {
+  color: #087fc1 !important;
+  -webkit-text-fill-color: #087fc1 !important;
+  opacity: 1 !important;
+  text-shadow: none !important;
+}
+
+/* WHY CHOOSE US - SOFT IMAGE EFFECT */
+
+body.home-page .why-section .why-card {
+  position: relative;
+  overflow: hidden;
+}
+
+body.home-page .why-section .why-card img {
+  filter: brightness(0.72) saturate(0.75) !important;
+  transition: filter 0.3s ease;
+}
+
+body.home-page .why-section .why-card:hover img {
+  filter: brightness(0.82) saturate(0.85) !important;
+}
+
+/* SERVICES PAGE - FOUR MAIN CARD BACKGROUNDS */
+
+body.services-page .service-category {
+  background: linear-gradient(
+    145deg,
+    rgb(28, 14, 130) 0%,
+    rgb(28, 14, 130) 55%,
+    rgb(28, 14, 130) 100%
+  ) !important;
+
+  border: 1px solid lightgrey !important;
+  box-shadow: 0 5px 18px rgba(30, 100, 150, 0.08) !important;
+}
+
+body.services-page .service-category:hover {
+  background: linear-gradient(
+    145deg,
+    rgb(16, 106, 123) 0%,
+    rgb(23, 114, 153) 100%
+  ) !important;
+
+  border-color: #70c9ee !important;
+  box-shadow: 0 10px 25px rgba(30, 120, 180, 0.12) !important;
+}
