@@ -154,42 +154,74 @@
     <link rel="stylesheet" href="redesign.css" />
 
     <style>
-      /* BOTH OUTER CARDS - EQUAL HEIGHT */
-      #services .services-overview {
+      /* =========================================
+   SERVICES PAGE — TWO CARDS PER ROW
+========================================= */
+
+      body.services-page #services .services-overview {
         display: grid !important;
         grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
         align-items: stretch !important;
-        gap: 28px;
+        gap: 28px !important;
+        max-width: 1200px !important;
+        margin: 0 auto !important;
       }
 
-      #services .service-category {
+      body.services-page #services .service-category {
         display: flex !important;
         flex-direction: column !important;
-        height: 100% !important;
+        width: 100% !important;
         min-width: 0 !important;
-        box-sizing: border-box;
+        height: 100% !important;
+        box-sizing: border-box !important;
       }
 
-      /* MODELLING - INNER CARDS FILL EMPTY SPACE */
-      #services .service-category:first-child .sub-services-grid {
+      body.services-page
+        #services
+        .service-category:first-child
+        .sub-services-grid {
         flex: 1 1 auto !important;
         grid-template-rows: repeat(2, minmax(150px, 1fr)) !important;
-        align-content: stretch !important;
       }
 
-      #services .service-category:first-child .sub-service-card {
-        height: 100%;
-        box-sizing: border-box;
+      body.services-page #services .service-category-footer {
+        margin-top: 22px !important;
       }
 
-      /* FOOTER ALIGNMENT */
-      #services .service-category-footer {
-        margin-top: 22px;
-      }
-
+      /* MOBILE */
       @media (max-width: 600px) {
-        #services .services-overview {
-          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        body.services-page #services .services-overview {
+          grid-template-columns: 1fr !important;
+        }
+      }
+      /* SERVICES — TWO EQUAL CARDS PER ROW */
+      body.services-page #services .services-overview {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 24px !important;
+        align-items: stretch !important;
+      }
+
+      body.services-page #services .service-category {
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: none !important;
+        height: 100% !important;
+        box-sizing: border-box !important;
+      }
+
+      /* MODELLING INNER CARDS */
+      body.services-page
+        #services
+        .service-category:first-child
+        .sub-services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+
+      /* MOBILE */
+      @media (max-width: 600px) {
+        body.services-page #services .services-overview {
+          grid-template-columns: 1fr !important;
         }
       }
     </style>

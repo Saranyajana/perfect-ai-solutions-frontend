@@ -2162,57 +2162,29 @@ body.about-page .founder-card .founder-specialties span {
     max-width: 360px;
   }
 }
-.services-overview > a.service-category:first-child {
-  grid-column: 1 / -1;
+/* ALL SERVICE CARDS — EQUAL TWO-COLUMN LAYOUT */
+body.services-page #services .services-overview > a.service-category {
+  grid-column: auto !important;
+  width: 100% !important;
+  min-width: 0 !important;
 }
-@media (max-width: 850px) {
-  .services-overview {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
+
 body.services-page #services .services-overview {
   display: grid !important;
   grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   gap: 28px !important;
 }
 
+@media (max-width: 600px) {
+  body.services-page #services .services-overview {
+    grid-template-columns: 1fr !important;
+  }
+}
+
 body.services-page #services .service-category {
   width: 100% !important;
   max-width: none !important;
   margin: 0 !important;
-}
-/* MODELLING HERO BACKGROUND IMAGE */
-.dm-page .page-hero {
-  background:
-    linear-gradient(90deg, rgba(5, 15, 35, 0.82), rgba(5, 15, 35, 0.35)),
-    url("./images/modelling-hero.jpg") center center / cover no-repeat !important;
-}
-/* MODELLING HERO IMAGE FIX */
-body.dm-page section.page-hero {
-  position: relative !important;
-  background: url("./images/modelling-hero.jpg") center center / cover no-repeat !important;
-}
-
-body.dm-page section.page-hero .hero-bg {
-  background: transparent !important;
-  opacity: 0 !important;
-}
-/* MODELLING PAGE - HERO BACKGROUND IMAGE */
-body.dm-page section.page-hero {
-  position: relative !important;
-  overflow: hidden !important;
-  background: transparent !important;
-}
-
-body.dm-page section.page-hero .hero-bg {
-  position: absolute !important;
-  inset: 0 !important;
-  z-index: 0 !important;
-  opacity: 1 !important;
-
-  background:
-    linear-gradient(90deg, rgba(5, 15, 35, 0.82), rgba(5, 15, 35, 0.3)),
-    url("./images/modelling-hero.jpg") center center / cover no-repeat !important;
 }
 
 /* Hide old animated waves */
@@ -2225,12 +2197,6 @@ body.dm-page section.page-hero .hero-blob {
 body.dm-page section.page-hero .page-hero-container {
   position: relative !important;
   z-index: 2 !important;
-}
-/* MODELLING PAGE - FINAL HERO BACKGROUND */
-body.modelling-page section.page-hero {
-  background:
-    linear-gradient(90deg, rgba(5, 15, 35, 0.65), rgba(5, 15, 35, 0.2)),
-    url("./images/modelling-hero.jpg") center / cover no-repeat !important;
 }
 
 /* Remove old animated background */
@@ -2449,5 +2415,217 @@ body.home-page .hero-content p {
   .site-footer .footer-column a {
     font-size: 12px !important;
     overflow-wrap: anywhere !important;
+  }
+}
+/* FASHION & PRODUCT MODELING HERO BACKGROUND */
+body.modelling-page .page-hero {
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(235, 248, 255, 0.35),
+      rgba(235, 248, 255, 0.15)
+    ),
+    url("./images/modelling-hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+body.modelling-page .page-hero .hero-bg {
+  background: transparent;
+}
+/* =================================
+   FASHION & PRODUCT MODELING HERO
+================================= */
+
+body.modelling-page .page-hero {
+  position: relative;
+  background-image: url("./images/modelling-hero.jpg") !important;
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+}
+
+body.modelling-page .page-hero .hero-bg {
+  background: transparent !important;
+}
+
+body.modelling-page .page-hero .hero-blob,
+body.modelling-page .page-hero .hero-waves {
+  display: none !important;
+}
+
+body.modelling-page .page-hero-content {
+  position: relative;
+  z-index: 2;
+}
+/* =========================================
+   MODELING PAGE — UNIQUE HERO BACKGROUND
+========================================= */
+
+body.modelling-page section.page-hero {
+  position: relative !important;
+  overflow: hidden !important;
+
+  background:
+    linear-gradient(90deg, rgba(5, 15, 35, 0.55), rgba(5, 15, 35, 0.15)),
+    url("./images/modelling-hero.jpg") center center / cover no-repeat !important;
+}
+
+/* Remove old animated background */
+body.modelling-page section.page-hero .hero-bg {
+  display: none !important;
+}
+
+body.modelling-page section.page-hero::before,
+body.modelling-page section.page-hero::after {
+  background-image: none !important;
+}
+
+/* Keep content visible */
+body.modelling-page section.page-hero .page-hero-container,
+body.modelling-page section.page-hero .page-hero-content {
+  position: relative !important;
+  z-index: 2 !important;
+}
+/* MODELLING PAGE HERO BACKGROUND */
+
+body.modelling-page .page-hero {
+  background-image:
+    linear-gradient(90deg, rgba(5, 15, 35, 0.45), rgba(5, 15, 35, 0.1)),
+    url("./images/modelling-hero.jpg") !important;
+
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+
+body.modelling-page .page-hero .hero-bg {
+  display: none !important;
+}
+/* =========================================
+   PERFECT AI SOLUTIONS - MODELLING HERO
+========================================= */
+
+body.modelling-page section.page-hero {
+  position: relative !important;
+  min-height: 650px !important;
+  overflow: hidden !important;
+
+  background-image:
+    linear-gradient(90deg, rgba(5, 15, 35, 0.5), rgba(5, 15, 35, 0.15)),
+    url("./images/modelling-hero.jpg") !important;
+
+  background-position: center center !important;
+  background-size: cover !important;
+  background-repeat: no-repeat !important;
+}
+
+/* Hide animated waves */
+body.modelling-page section.page-hero > .hero-bg {
+  display: none !important;
+}
+
+/* Hero content visibility */
+body.modelling-page .page-hero-container {
+  position: relative !important;
+  z-index: 5 !important;
+}
+
+body.modelling-page .page-hero-content {
+  position: relative !important;
+  z-index: 6 !important;
+}
+/* =========================================
+   MODELLING PAGE — DEFINITIVE HERO FIX
+========================================= */
+
+:root body.site-theme.modelling-page section.page-hero {
+  background:
+    linear-gradient(90deg, rgba(5, 15, 35, 0.3), rgba(5, 15, 35, 0.05)),
+    url("/images/modelling-hero.jpg") center center / cover no-repeat !important;
+
+  min-height: 650px !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+:root body.site-theme.modelling-page section.page-hero .hero-bg {
+  display: none !important;
+}
+
+:root body.site-theme.modelling-page section.page-hero .page-hero-container {
+  position: relative !important;
+  z-index: 10 !important;
+}
+/* SERVICE CARDS — TWO PER ROW */
+.services-grid,
+.service-grid,
+.services-container {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+  width: 100%;
+}
+
+/* MOBILE — ONE CARD PER ROW */
+@media (max-width: 600px) {
+  .services-grid,
+  .service-grid,
+  .services-container {
+    grid-template-columns: 1fr !important;
+  }
+}
+/* =========================================
+   MODELLING SERVICES — TWO CARDS PER ROW
+========================================= */
+
+body.modelling-page .dm-services-grid {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 25px !important;
+  width: 100% !important;
+  max-width: 1200px !important;
+  margin: 0 auto !important;
+}
+
+body.modelling-page .dm-services-grid .dm-service-card {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  body.modelling-page .dm-services-grid {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+}
+/* MODELLING CONTACT — EQUAL WIDTH */
+body.modelling-page .contact-layout {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 30px !important;
+  align-items: stretch !important;
+  width: 100% !important;
+}
+
+body.modelling-page .contact-info,
+body.modelling-page .contact-form-stage {
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+
+body.modelling-page .feature-enquiry-form {
+  width: 100% !important;
+  max-width: none !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 768px) {
+  body.modelling-page .contact-layout {
+    grid-template-columns: 1fr !important;
   }
 }
