@@ -3894,3 +3894,56 @@ body.web-page .web-service-card h3 {
   filter: none !important;
   text-shadow: 0 0 5px rgba(0, 190, 255, 0.3) !important;
 }
+/* AI AUTOMATION - REDUCE PROCESS CARD HEIGHT ONLY */
+body.ai-page #process .process-card {
+  width: 100% !important;
+  max-width: none !important;
+  min-height: 0 !important;
+  height: 145px !important;
+  padding: 8px 12px !important;
+  margin: 0 !important;
+  justify-content: center !important;
+  gap: 3px !important;
+}
+
+body.ai-page #process .process-card .step-badge {
+  width: 22px !important;
+  height: 22px !important;
+  min-width: 22px !important;
+  font-size: 10px !important;
+  margin: 0 auto 3px !important;
+}
+
+body.ai-page #process .process-card .step-icon {
+  width: 27px !important;
+  height: 27px !important;
+  font-size: 14px !important;
+  margin: 2px auto !important;
+}
+
+body.ai-page #process .process-card h3 {
+  font-size: 13px !important;
+  line-height: 1.2 !important;
+  margin: 2px 0 !important;
+}
+
+body.ai-page #process .process-card p {
+  font-size: 11px !important;
+  line-height: 1.25 !important;
+  margin: 0 !important;
+}
+body.ai-page #process .process-card {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+}
+
+body.ai-page #process .process-card .step-badge {
+  margin: 0 0 4px 0 !important;
+  align-self: flex-start !important;
+}
+
+body.ai-page #process .process-card .step-icon {
+  margin: 2px 0 !important;
+  align-self: flex-start !important;
+}
