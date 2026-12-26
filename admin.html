@@ -3726,6 +3726,48 @@
           grid-template-columns: 1fr;
         }
       }
+
+      /* PORTFOLIO MANAGEMENT: keep this section visible during normal page scrolling.
+         Sidebar click remains available as a shortcut to scroll directly to it. */
+      #portfolioManagement.portfolio-management,
+      #portfolioManagement.portfolio-management.active {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        position: relative !important;
+        scroll-margin-top: 24px !important;
+      }
+
+      /* FIX: keep the admin menu independently scrollable */
+      @media (min-width: 901px) {
+        .dashboard-sidebar {
+          position: sticky !important;
+          top: 20px !important;
+          height: calc(100vh - 40px) !important;
+          min-height: 0 !important;
+          max-height: calc(100vh - 40px) !important;
+          overflow-y: auto !important;
+          overflow-x: hidden !important;
+          align-self: start !important;
+          overscroll-behavior: contain;
+          scrollbar-width: thin;
+          scrollbar-color: #00bcd4 #0b2035;
+        }
+
+        .dashboard-sidebar::-webkit-scrollbar {
+          width: 6px;
+        }
+
+        .dashboard-sidebar::-webkit-scrollbar-track {
+          background: #0b2035;
+          border-radius: 10px;
+        }
+
+        .dashboard-sidebar::-webkit-scrollbar-thumb {
+          background: #00bcd4;
+          border-radius: 10px;
+        }
+      }
     </style>
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     <link rel="stylesheet" href="mobile-backgrounds.css" />
@@ -3912,17 +3954,20 @@
 
           <div class="enquiry-filters">
             <button onclick="filterEnquiries('All')">All</button>
-            <button onclick="filterEnquiries('Web Development')">
-              Web Development
+            <button onclick="filterEnquiries('Fashion Modelling')">
+              Fashion Modelling
             </button>
             <button onclick="filterEnquiries('Digital Marketing')">
               Digital Marketing
             </button>
+            <button onclick="filterEnquiries('Web Development')">
+              Web Development
+            </button>
+            <button onclick="filterEnquiries(' Software Development')">
+              Software Development
+            </button>
             <button onclick="filterEnquiries('AI & Automation')">
               AI & Automation
-            </button>
-            <button onclick="filterEnquiries('UI/UX Design')">
-              UI/UX Design
             </button>
           </div>
           <input
@@ -3936,25 +3981,27 @@
               <h3>Total Enquiries</h3>
               <p id="enquiryCount">Total Enquiries: 0</p>
             </div>
-
+            <div class="summary-card">
+              <h3>Fashion Modelling</h3>
+              <p id="fashionModellingCount">0</p>
+            </div>
+            <div class="summary-card">
+              <h3>Digital Marketing</h3>
+              <p id="digitalMarketingCount">0</p>
+            </div>
             <div class="summary-card">
               <h3>Web Development</h3>
               <p id="webDevelopmentCount">0</p>
             </div>
 
             <div class="summary-card">
-              <h3>Digital Marketing</h3>
-              <p id="digitalMarketingCount">0</p>
+              <h3>Software Development</h3>
+              <p id="softwareDevelopmentCount">0</p>
             </div>
 
             <div class="summary-card">
               <h3>AI & Automation</h3>
               <p id="aiAutomationCount">0</p>
-            </div>
-
-            <div class="summary-card">
-              <h3>UI/UX Design</h3>
-              <p id="uiuxDesignCount">0</p>
             </div>
           </div>
           <section id="analyticsDashboard">
@@ -4027,10 +4074,13 @@
                 <label>Project Category</label>
                 <select id="projectCategory" required>
                   <option value="">Select Category</option>
-                  <option value="Web Development">Web Development</option>
+                  <option value="Fashion Modelling">Fashion Modelling</option>
                   <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="Software Development">
+                    Software Development
+                  </option>
                   <option value="AI & Automation">AI & Automation</option>
-                  <option value="UI/UX Design">UI/UX Design</option>
                 </select>
 
                 <label>Project Description</label>
@@ -4076,10 +4126,13 @@
 
                 <label>Project Category</label>
                 <select id="editProjectCategory" required>
-                  <option value="Web Development">Web Development</option>
+                  <option value="Fashion Modelling">Fashion Modelling</option>
                   <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="Software Development">
+                    Software Development
+                  </option>
                   <option value="AI & Automation">AI & Automation</option>
-                  <option value="UI/UX Design">UI/UX Design</option>
                 </select>
 
                 <label>Project Description</label>
@@ -4140,10 +4193,13 @@
 
                 <select id="portfolioCategoryFilter">
                   <option value="">All Categories</option>
-                  <option value="Web Development">Web Development</option>
+                  <option value="Fashion Modelling">Fashion Modelling</option>
                   <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Web Development">Web Development</option>
+                  <option value="Software Development">
+                    Software Development
+                  </option>
                   <option value="AI & Automation">AI & Automation</option>
-                  <option value="UI/UX Design">UI/UX Design</option>
                 </select>
 
                 <select id="portfolioStatusFilter">

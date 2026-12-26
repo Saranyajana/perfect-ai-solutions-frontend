@@ -73,6 +73,245 @@
           grid-template-columns: 1fr;
         }
       }
+      .tech-stack-card img {
+        width: 48px;
+        height: 48px;
+        object-fit: contain;
+        display: block;
+        margin: 0 auto 12px;
+      }
+
+      .tech-stack-card strong {
+        display: block;
+        color: #24517b;
+      }
+      /* DIGITAL MARKETING PROCESS - NO AUTO SCROLL */
+      body.dm-page #dmProcessCarousel {
+        overflow: visible !important;
+      }
+
+      body.dm-page #dmProcessTrack {
+        display: grid !important;
+        grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+        gap: 20px !important;
+        transform: none !important;
+        animation: none !important;
+        transition: none !important;
+        width: 100% !important;
+      }
+
+      body.dm-page #dmProcessTrack .process-card {
+        width: 100% !important;
+        flex: none !important;
+      }
+
+      body.dm-page #dmProcessPagination {
+        display: none !important;
+      }
+
+      @media (max-width: 900px) {
+        body.dm-page #dmProcessTrack {
+          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        }
+      }
+
+      @media (max-width: 600px) {
+        body.dm-page #dmProcessTrack {
+          grid-template-columns: 1fr !important;
+        }
+      }
+      /* PREMIUM DIGITAL MARKETING PROCESS CARDS */
+      body.dm-page #dmProcessTrack .process-card {
+        position: relative !important;
+        min-height: 340px !important;
+        padding: 28px !important;
+        border-radius: 22px !important;
+        overflow: hidden !important;
+        background: linear-gradient(145deg, #e9f5ff, #dceaff) !important;
+        border: 1px solid #c5def5 !important;
+        box-shadow: 0 12px 30px rgba(26, 91, 160, 0.12) !important;
+        transition:
+          transform 0.3s ease,
+          box-shadow 0.3s ease !important;
+      }
+
+      /* Decorative top accent */
+      body.dm-page #dmProcessTrack .process-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(90deg, #08c9d0, #287cff, #7952e8);
+      }
+
+      /* Step badge */
+      body.dm-page #dmProcessTrack .step-badge {
+        display: inline-block;
+        padding: 8px 14px !important;
+        border-radius: 30px !important;
+        background: #ffffff !important;
+        color: #1676bd !important;
+        font-size: 12px !important;
+        font-weight: 800 !important;
+      }
+
+      /* Icon container */
+      body.dm-page #dmProcessTrack .step-icon {
+        width: 68px !important;
+        height: 68px !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        margin: 25px 0 20px !important;
+        border-radius: 20px !important;
+        background: linear-gradient(135deg, #ffffff, #d6edff) !important;
+        font-size: 32px !important;
+        box-shadow: 0 7px 18px rgba(30, 100, 170, 0.1);
+      }
+
+      /* Card heading */
+      body.dm-page #dmProcessTrack .process-card h3 {
+        color: #123e68 !important;
+        font-size: 21px !important;
+        font-weight: 800 !important;
+        margin-bottom: 12px !important;
+      }
+
+      /* Description */
+      body.dm-page #dmProcessTrack .process-card p {
+        color: #4d6882 !important;
+        font-size: 14px !important;
+        line-height: 1.8 !important;
+      }
+
+      /* Hover effect */
+      body.dm-page #dmProcessTrack .process-card:hover {
+        transform: translateY(-8px) !important;
+        box-shadow: 0 20px 38px rgba(26, 91, 160, 0.19) !important;
+        border-color: #69bfff !important;
+      }
+      /* DIGITAL MARKETING PROCESS IMAGE BACKGROUNDS */
+      body.dm-page #dmProcessTrack .process-card {
+        background-size: cover !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+        position: relative !important;
+        overflow: hidden !important;
+        border-radius: 22px !important;
+        min-height: 340px !important;
+      }
+
+      /* Discovery */
+      body.dm-page #dmProcessTrack .process-card:nth-child(1) {
+        background-image: url("./images/discovery.jpg") !important;
+      }
+
+      /* Strategy */
+      body.dm-page #dmProcessTrack .process-card:nth-child(2) {
+        background-image: url("./images/dm-strategy.jpg") !important;
+      }
+
+      /* Execution */
+      body.dm-page #dmProcessTrack .process-card:nth-child(3) {
+        background-image: url("./images/dm-execution.jpg") !important;
+      }
+
+      /* Optimization */
+      body.dm-page #dmProcessTrack .process-card:nth-child(4) {
+        background-image: url("./images/dm-optimization.jpg") !important;
+      }
+
+      /* Dark transparent text panel */
+      body.dm-page #dmProcessTrack .process-card > * {
+        position: relative !important;
+        z-index: 2 !important;
+      }
+
+      body.dm-page #dmProcessTrack .process-card {
+        color: darkblue !important;
+      }
+
+      body.dm-page #dmProcessTrack .process-card::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(5, 25, 45, 0.15),
+          rgba(5, 25, 45, 0.78)
+        );
+        z-index: 1;
+      }
+      body.dm-page #dmProcessTrack .process-card h3 {
+        color: #ff4ddb !important;
+        -webkit-text-fill-color: #ff4ddb !important;
+        text-shadow: 0 0 8px rgba(255, 77, 219, 0.35) !important;
+      }
+      body.dm-page #dmProcessTrack .process-card p {
+        color: white !important;
+      }
+      body.dm-page #dmProcessTrack .step-badge {
+        background: rgba(255, 255, 255, 0.95) !important;
+        color: #1765a8 !important;
+      }
+      /* CONTACT VISUAL – CENTER ALIGNMENT */
+      body.dm-page .contact-visual {
+        width: 100% !important;
+        min-height: 340px !important;
+        height: auto !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        overflow: visible !important;
+      }
+
+      body.dm-page .contact-visual figcaption {
+        width: 100% !important;
+        max-width: 100% !important;
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+        text-align: center !important;
+        padding: 25px 20px !important;
+        box-sizing: border-box !important;
+      }
+
+      body.dm-page .contact-visual-tag {
+        text-align: center !important;
+      }
+
+      body.dm-page .contact-visual figcaption strong {
+        display: block !important;
+        width: 100% !important;
+        max-width: 480px !important;
+        text-align: center !important;
+        white-space: normal !important;
+        overflow-wrap: break-word !important;
+        word-break: normal !important;
+        line-height: 1.5 !important;
+        font-size: clamp(18px, 2vw, 24px) !important;
+      }
+
+      body.dm-page .contact-visual-chips {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+        width: 100% !important;
+        padding: 0 !important;
+        margin: 20px 0 0 !important;
+        list-style: none !important;
+      }
+
+      body.dm-page .contact-visual-chips li {
+        white-space: normal !important;
+        text-align: center !important;
+      }
     </style>
 
     <script type="application/ld+json">
@@ -555,7 +794,7 @@
         <div class="tech-panel-wrap reveal">
           <div class="tech-stack-grid">
             <div class="tech-stack-card">
-              <span>🔍</span>
+              <img src="./images/google-ads-logo.jpg" alt="Google Ads" />
               <strong>Google Ads</strong>
             </div>
 
@@ -646,7 +885,7 @@
           <div class="process-track" id="dmProcessTrack">
             <article class="process-card">
               <div class="step-badge">STEP 01</div>
-              <div class="step-icon">🔍</div>
+
               <h3>Discovery</h3>
               <p>
                 We understand your business, target audience, industry and
@@ -656,7 +895,7 @@
 
             <article class="process-card">
               <div class="step-badge">STEP 02</div>
-              <div class="step-icon">🧭</div>
+
               <h3>Strategy</h3>
               <p>
                 We create a marketing strategy based on your requirements,
@@ -666,7 +905,7 @@
 
             <article class="process-card">
               <div class="step-badge">STEP 03</div>
-              <div class="step-icon">🚀</div>
+
               <h3>Execution</h3>
               <p>
                 We launch and manage campaigns across relevant digital platforms
@@ -676,7 +915,7 @@
 
             <article class="process-card">
               <div class="step-badge">STEP 04</div>
-              <div class="step-icon">📈</div>
+
               <h3>Optimization</h3>
               <p>
                 We review campaign performance, identify improvements and refine
@@ -1023,34 +1262,43 @@
     <footer class="site-footer">
       <div class="footer-grid">
         <div class="footer-column footer-brand">
-          <a href="index.html" class="logo" aria-label="PERFECT AI SOLUTIONS">
-            <img
-              src="images/perfect-ai-solutions-logo.png"
-              alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
-              style="
-                display: block;
-                width: 190px;
-                max-width: 42vw;
-                height: auto;
-                object-fit: contain;
-              "
-            />
-          </a>
+          <div class="footer-brand-row">
+            <!-- COMPANY LOGO -->
+            <a href="#home" class="logo" aria-label="PERFECT AI SOLUTIONS">
+              <img
+                src="images/perfect-ai-solutions-logo.png"
+                alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
+              />
+            </a>
+
+            <!-- FOUNDER DETAILS -->
+            <div class="footer-founder">
+              <img
+                src="images/founder.jpg"
+                alt="R. Ranjith"
+                class="founder-photo"
+              />
+
+              <div class="founder-details">
+                <h3>R. Ranjith</h3>
+                <p>Founder & CEO</p>
+                <span>PERFECT AI SOLUTIONS</span>
+              </div>
+            </div>
+          </div>
 
           <p>
-            Building meaningful digital experiences through technology,
-            creativity and smart digital solutions. Helping businesses move
-            forward in the digital world.
+            Building digital experiences through innovation, technology and
+            creativity.
           </p>
         </div>
 
         <div class="footer-column">
           <h3>Quick Links</h3>
-          <a href="index.html#home">Home</a>
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#technology">Technology</a>
-          <a href="#process">Process</a>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
           <a href="#contact">Contact</a>
         </div>
 
@@ -1079,10 +1327,7 @@
       </div>
 
       <div class="footer-bottom">
-        <p>
-          © <span id="dmCurrentYear"></span> PERFECT AI SOLUTIONS. All Rights
-          Reserved.
-        </p>
+        <p>© 2026 PERFECT AI SOLUTIONS. All Rights Reserved.</p>
       </div>
     </footer>
 

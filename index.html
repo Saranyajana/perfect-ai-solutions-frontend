@@ -185,7 +185,7 @@
       </div>
     </div>
 
-     <div class="hero-visual">
+         <div class="hero-visual">
             <div class="scene">
               <!-- glowing orbit rings -->
               <div class="ring-wrap ring-a" aria-hidden="true">
@@ -242,34 +242,74 @@
                 </div>
               </div>
 
-              <!-- floating service tiles -->
-              <div class="glass-tile tile-web">
-                <svg class="tile-icon" aria-hidden="true">
-                  <use href="#i-code" />
-                </svg>
-                <strong>Web Development</strong>
-              </div>
+   
+<!-- WEB DEVELOPMENT -->
+<div class="glass-tile tile-web">
+  <svg class="tile-icon" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="webGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#08C9E8"/>
+        <stop offset="1" stop-color="#3159E9"/>
+      </linearGradient>
+    </defs>
+    <rect x="7" y="10" width="50" height="42" rx="10" fill="url(#webGrad)"/>
+    <path d="M18 25L27 32L18 39M36 39L45 25" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <strong>Web Development</strong>
+</div>
 
-              <div class="glass-tile tile-marketing">
-                <svg class="tile-icon" aria-hidden="true">
-                  <use href="#i-chart" />
-                </svg>
-                <strong>Digital Marketing</strong>
-              </div>
+<!-- DIGITAL MARKETING -->
+<div class="glass-tile tile-marketing">
+  <svg class="tile-icon" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="marketingGrad" x1="0" y1="1" x2="1" y2="0">
+        <stop stop-color="#398BFF"/>
+        <stop offset="1" stop-color="#9B42E8"/>
+      </linearGradient>
+    </defs>
+    <rect x="9" y="34" width="10" height="20" rx="3" fill="url(#marketingGrad)"/>
+    <rect x="26" y="23" width="10" height="31" rx="3" fill="url(#marketingGrad)"/>
+    <rect x="43" y="11" width="10" height="43" rx="3" fill="url(#marketingGrad)"/>
+    <path d="M10 27L25 18L37 22L53 7M43 7H53V17" stroke="#087FD8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <strong>Digital Marketing</strong>
+</div>
 
-              <div class="glass-tile tile-ai">
-                <svg class="tile-icon" aria-hidden="true">
-                  <use href="#i-robot" />
-                </svg>
-                <strong>AI &amp; Automation</strong>
-              </div>
+<!-- AI & AUTOMATION -->
+<div class="glass-tile tile-ai">
+  <svg class="tile-icon" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="aiGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#05C9D5"/>
+        <stop offset="1" stop-color="#4265E8"/>
+      </linearGradient>
+    </defs>
+    <path d="M32 7V14" stroke="#168DDC" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="32" cy="6" r="4" fill="#8A55E8"/>
+    <rect x="9" y="16" width="46" height="37" rx="12" fill="url(#aiGrad)"/>
+    <circle cx="23" cy="32" r="4" fill="white"/>
+    <circle cx="41" cy="32" r="4" fill="white"/>
+    <path d="M23 42Q32 49 41 42" stroke="white" stroke-width="3" stroke-linecap="round"/>
+    <path d="M5 29H9M55 29H59" stroke="#168DDC" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+  <strong>AI &amp; Automation</strong>
+</div>
 
-              <div class="glass-tile tile-software">
-                <svg class="tile-icon" aria-hidden="true">
-                  <use href="#i-terminal" />
-                </svg>
-                <strong>Software Development</strong>
-              </div>
+<!-- SOFTWARE DEVELOPMENT -->
+<div class="glass-tile tile-software">
+  <svg class="tile-icon" viewBox="0 0 64 64" fill="none">
+    <defs>
+      <linearGradient id="softwareGrad" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#398BFF"/>
+        <stop offset="1" stop-color="#8548E8"/>
+      </linearGradient>
+    </defs>
+    <path d="M26 7H38L41 14L48 17L55 14L61 25L56 31V39L61 45L55 56L47 53L40 57L37 64H25L22 57L15 54L8 57L2 46L7 39V31L2 25L8 14L16 17L23 14Z" transform="translate(1 -3) scale(.95)" fill="url(#softwareGrad)"/>
+    <circle cx="32" cy="32" r="12" fill="white"/>
+    <circle cx="32" cy="32" r="6" fill="#4265D8"/>
+  </svg>
+  <strong>Software Development</strong>
+</div>
 
               <!-- decorative glass cubes (faces are added by home.js) -->
               <span class="cube cube-1" aria-hidden="true"></span>
@@ -280,7 +320,6 @@
               <span class="cube cube-6" aria-hidden="true"></span>
             </div>
           </div>
-      
 
   </div>
 </section>
@@ -1039,13 +1078,19 @@
               </a>
             </div>
 
-            <div class="contact-availability">
-              <span class="availability-dot"></span>
-              <div>
-                <strong>Worldwide</strong>
-                <p>Serving Clients Across the Globe 🌍</p>
-              </div>
-            </div>
+          <div class="contact-availability">
+  <div class="availability-icon">
+    <span>🌍</span>
+  </div>
+
+  <div class="availability-content">
+    <span class="availability-label">OUR SERVICE REACH</span>
+    <strong>Serving Worldwide</strong>
+    <p>Connecting Businesses Across the Globe</p>
+  </div>
+
+  <span class="availability-status">GLOBAL</span>
+</div>
           </div>
 
           <form id="enquiryForm" class="feature-enquiry-form reveal">
@@ -1204,9 +1249,9 @@
 
         <div class="footer-column">
           <h3>Quick Links</h3>
-          <a href="#home">Home</a>
+          <a href="index.html">Home</a>
           <a href="about.html">About Us</a>
-          <a href="#services">Services</a>
+          <a href="services.html">Services</a>
           <a href="portfolio.html">Portfolio</a>
           <a href="#contact">Contact</a>
         </div>

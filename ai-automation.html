@@ -493,30 +493,30 @@
 
         <div class="process-carousel">
           <div class="process-track" id="processTrack">
-            <div class="process-card">
+            <div class="process-card" data-step="01">
               <span class="step-badge">01</span>
-              <div class="step-icon">⌕</div>
+              <div class="step-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
               <h3>Understand Requirements</h3>
               <p>We understand your business needs, challenges and goals.</p>
             </div>
 
-            <div class="process-card">
+           <div class="process-card" data-step="02">
               <span class="step-badge">02</span>
-              <div class="step-icon">✧</div>
+              <div class="step-icon"><i class="fa-solid fa-lightbulb"></i></div>
               <h3>Plan The Solution</h3>
               <p>We create a smart strategy and plan the right solution.</p>
             </div>
 
-            <div class="process-card">
+           <div class="process-card" data-step="03">
               <span class="step-badge">03</span>
-              <div class="step-icon">⌘</div>
+              <div class="step-icon"><i class="fa-solid fa-code"></i></div>
               <h3>Develop &amp; Integrate</h3>
               <p>We build and integrate the automation system.</p>
             </div>
 
-            <div class="process-card">
+            <div class="process-card" data-step="04">
               <span class="step-badge">04</span>
-              <div class="step-icon">✓</div>
+              <div class="step-icon"><i class="fa-solid fa-rocket"></i></div>
               <h3>Test &amp; Deliver</h3>
               <p>We test everything and deliver a reliable solution.</p>
             </div>
@@ -806,33 +806,48 @@
     <!-- FOOTER -->
     <footer class="site-footer">
       <div class="footer-grid">
-        <div class="footer-column footer-brand">
-          <a href="index.html" class="logo" aria-label="PERFECT AI SOLUTIONS"
-            ><img
-              src="images/perfect-ai-solutions-logo.png"
-              alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
-              style="
-                display: block;
-                width: 190px;
-                max-width: 42vw;
-                height: auto;
-                object-fit: contain;
-              "
-          /></a>
-          <p>
-            Building the future through technology, creativity and intelligent
-            digital solutions. Helping businesses transform ideas into
-            meaningful results.
-          </p>
-        </div>
+      <div class="footer-column footer-brand">
+
+  <div class="footer-brand-row">
+
+    <!-- COMPANY LOGO -->
+    <a href="#home" class="logo" aria-label="PERFECT AI SOLUTIONS">
+      <img
+        src="images/perfect-ai-solutions-logo.png"
+        alt="PERFECT AI SOLUTIONS — Innovate • Automate • Grow"
+      />
+    </a>
+
+    <!-- FOUNDER DETAILS -->
+    <div class="footer-founder">
+      <img
+        src="images/founder.jpg"
+        alt="R. Ranjith"
+        class="founder-photo"
+      />
+
+      <div class="founder-details">
+        <h3>R. Ranjith</h3>
+        <p>Founder & CEO</p>
+        <span>PERFECT AI SOLUTIONS</span>
+      </div>
+    </div>
+
+  </div>
+
+  <p>
+    Building digital experiences through innovation, technology and
+    creativity.
+  </p>
+
+</div>
 
         <div class="footer-column">
           <h3>Quick Links</h3>
-          <a href="index.html#home">Home</a>
-          <a href="#about">About Us</a>
-          <a href="#services">Our Services</a>
-          <a href="#technology">Technology</a>
-          <a href="#faq">FAQs</a>
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="services.html">Services</a>
+          <a href="portfolio.html">Portfolio</a>
           <a href="#contact">Contact</a>
         </div>
 
@@ -840,9 +855,11 @@
           <h3>Our Services</h3>
           <a href="fashion-modeling.html">Fashion & Product Modeling</a>
           <a href="digital-marketing.html">Digital Marketing</a>
-          <a href="web-development.html">Web Development</a>
-          <a href="software-development.html">Software Development</a>
+           <a href="web-development.html">Web Development</a>
+            <a href="software-development.html">Software Development</a>
           <a href="ai-automation.html">AI & Automation</a>
+         
+         
         </div>
 
         <div class="footer-column">
@@ -861,12 +878,10 @@
       </div>
 
       <div class="footer-bottom">
-        <p>
-          © <span id="currentYear"></span> PERFECT AI SOLUTIONS. All Rights
-          Reserved.
-        </p>
+        <p>© 2026 PERFECT AI SOLUTIONS. All Rights Reserved.</p>
       </div>
     </footer>
+
 
     <button type="button" id="backToTop" aria-label="Back to top">↑</button>
 

@@ -2629,3 +2629,1135 @@ body.modelling-page .feature-enquiry-form {
     grid-template-columns: 1fr !important;
   }
 }
+/* WORLDWIDE AVAILABILITY CARD */
+.contact-availability {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  padding: 20px;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #effaff, #f4f3ff);
+  border: 1px solid #d6eaff;
+  box-shadow: 0 8px 24px rgba(40, 110, 190, 0.08);
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.availability-icon {
+  width: 58px;
+  height: 58px;
+  flex: 0 0 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #d5faff, #dce7ff);
+}
+
+.availability-icon span {
+  font-size: 30px;
+}
+
+.availability-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.availability-label {
+  display: block;
+  color: #2685bd;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 5px;
+}
+
+.availability-content strong {
+  display: block;
+  color: #174b83;
+  font-family: "Manrope", sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.availability-content p {
+  color: #58718d;
+  font-size: 13px;
+  margin: 5px 0 0;
+  line-height: 1.5;
+}
+
+.availability-status {
+  padding: 7px 11px;
+  border-radius: 30px;
+  background: #d9f8ee;
+  color: #13845d;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 480px) {
+  .contact-availability {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .availability-icon {
+    width: 48px;
+    height: 48px;
+    flex-basis: 48px;
+  }
+
+  .availability-content strong {
+    font-size: 17px;
+  }
+
+  .availability-content p {
+    font-size: 11px;
+  }
+
+  .availability-status {
+    font-size: 9px;
+    padding: 6px 8px;
+  }
+}
+/* PREMIUM GRADIENT SERVICE ICONS */
+.hero-visual .glass-tile {
+  gap: 8px !important;
+}
+
+.hero-visual .glass-tile .tile-icon {
+  width: 42px !important;
+  height: 42px !important;
+  display: block !important;
+  color: #168bff !important;
+  padding: 7px !important;
+  border-radius: 13px !important;
+  background: linear-gradient(135deg, #d5faff, #e5ddff) !important;
+  box-shadow: 0 5px 14px rgba(40, 120, 230, 0.16) !important;
+  stroke-width: 2 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+.hero-visual .tile-web .tile-icon {
+  color: #087fe8 !important;
+}
+
+.hero-visual .tile-marketing .tile-icon {
+  color: #7351e8 !important;
+}
+
+.hero-visual .tile-ai .tile-icon {
+  color: #079dbb !important;
+}
+
+.hero-visual .tile-software .tile-icon {
+  color: #4165dc !important;
+}
+
+.hero-visual .glass-tile strong {
+  color: #174477 !important;
+  font-weight: 800 !important;
+}
+.hero-visual .glass-tile .tile-icon {
+  display: block !important;
+  width: 46px !important;
+  height: 46px !important;
+  min-width: 46px !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  overflow: visible !important;
+  margin-bottom: 8px !important;
+}
+.hero-visual .glass-tile .tile-icon {
+  width: 62px !important;
+  height: 62px !important;
+  min-width: 62px !important;
+  margin-bottom: 10px !important;
+}
+
+.hero-visual .glass-tile {
+  padding: 16px 20px !important;
+}
+@media (max-width: 600px) {
+  .hero-visual .glass-tile .tile-icon {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+  }
+}
+.contact-detail-icon.whatsapp-icon svg {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+.contact-detail-icon.whatsapp-icon svg {
+  width: 34px !important;
+  height: 34px !important;
+  display: block !important;
+}
+/* Fashion Modelling Page - Background Image */
+body.modelling-page {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0.78)),
+    url("./images/fashion-background.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Remove navy backgrounds from sections */
+body.modelling-page .section,
+body.modelling-page .section-alt {
+  background-color: transparent !important;
+}
+/* DIGITAL MARKETING – CONTACT VISUAL ALIGNMENT */
+body.dm-page .contact-visual {
+  width: 100% !important;
+  min-height: 340px !important;
+  height: auto !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+body.dm-page .contact-visual figcaption {
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  text-align: left !important;
+  padding: 28px !important;
+  box-sizing: border-box !important;
+}
+
+body.dm-page .contact-visual-tag,
+body.dm-page .contact-visual figcaption strong {
+  display: block !important;
+  width: 100% !important;
+  text-align: left !important;
+}
+
+body.dm-page .contact-visual figcaption strong {
+  max-width: 100% !important;
+  white-space: normal !important;
+  overflow-wrap: anywhere !important;
+  line-height: 1.5 !important;
+}
+
+body.dm-page .contact-visual-chips {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  align-items: center !important;
+  gap: 10px !important;
+  width: 100% !important;
+  margin-top: 18px !important;
+}
+
+body.dm-page .contact-visual-chips li {
+  width: auto !important;
+  white-space: nowrap !important;
+  text-align: center !important;
+  padding: 8px 12px !important;
+}
+body.dm-page .contact-visual-chips li {
+  color: #00d9ff !important;
+  -webkit-text-fill-color: #00d9ff !important;
+}
+body.dm-page .contact-visual-tag {
+  color: #00e5ff !important;
+  -webkit-text-fill-color: #00e5ff !important;
+}
+/* WEB PROCESS – STOP AUTOMATIC SLIDING */
+#webProcessTrack {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 20px !important;
+  width: 100% !important;
+  transform: none !important;
+  animation: none !important;
+  transition: none !important;
+}
+
+#webProcessTrack .web-process-slide {
+  display: contents !important;
+  transform: none !important;
+  animation: none !important;
+  transition: none !important;
+}
+
+.web-process-slider {
+  overflow: visible !important;
+}
+
+.web-process-controls {
+  display: none !important;
+}
+
+#webProcessTrack .web-process-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 900px) {
+  #webProcessTrack {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  #webProcessTrack {
+    grid-template-columns: 1fr !important;
+  }
+}
+/* PREMIUM WEB PROCESS – ADVANCED DESIGN */
+
+#webProcessTrack .web-process-card {
+  position: relative !important;
+  isolation: isolate !important;
+  min-height: 290px !important;
+  padding: 32px 26px !important;
+  border-radius: 24px !important;
+  overflow: hidden !important;
+
+  background: linear-gradient(
+    145deg,
+    #ffffff 5%,
+    #eff8ff 55%,
+    #e4f0ff 100%
+  ) !important;
+
+  border: 1px solid rgba(60, 145, 220, 0.35) !important;
+
+  box-shadow:
+    0 12px 30px rgba(30, 100, 170, 0.1),
+    inset 0 1px 0 #ffffff !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease !important;
+}
+
+/* LARGE BACKGROUND NUMBER */
+#webProcessTrack .web-process-card::before {
+  content: attr(data-step) !important;
+  position: absolute !important;
+  top: 5px !important;
+  right: 16px !important;
+  z-index: -1 !important;
+
+  font-size: 110px !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+
+  color: rgba(25, 120, 210, 0.09) !important;
+}
+
+/* TOP CORNER ACCENT */
+#webProcessTrack .web-process-card::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 6px !important;
+
+  background: linear-gradient(90deg, #08c9d6, #2878ee, #8750e8) !important;
+}
+
+/* NUMBER BADGE */
+#webProcessTrack .step-badge {
+  position: relative !important;
+  width: 62px !important;
+  height: 62px !important;
+  min-width: 62px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  border-radius: 19px !important;
+  background: linear-gradient(135deg, #087de0, #7545e8) !important;
+
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+
+  font-size: 23px !important;
+  font-weight: 900 !important;
+
+  box-shadow: 0 9px 22px rgba(65, 95, 210, 0.28) !important;
+  margin-bottom: 22px !important;
+}
+
+/* TITLE */
+#webProcessTrack .web-process-card h3 {
+  color: #125a96 !important;
+  -webkit-text-fill-color: #125a96 !important;
+  font-size: 21px !important;
+  font-weight: 800 !important;
+  margin: 0 0 12px !important;
+  line-height: 1.4 !important;
+}
+
+/* DESCRIPTION */
+#webProcessTrack .web-process-card p {
+  color: #536b83 !important;
+  -webkit-text-fill-color: #536b83 !important;
+  font-size: 14px !important;
+  line-height: 1.8 !important;
+  margin: 0 !important;
+}
+
+/* HOVER EFFECT */
+#webProcessTrack .web-process-card:hover {
+  transform: translateY(-10px) scale(1.02) !important;
+  border-color: #398fe5 !important;
+
+  box-shadow:
+    0 22px 45px rgba(35, 110, 190, 0.19),
+    0 0 0 3px rgba(40, 130, 230, 0.07) !important;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  #webProcessTrack .web-process-card {
+    min-height: 250px !important;
+    padding: 26px 22px !important;
+  }
+
+  #webProcessTrack .web-process-card::before {
+    font-size: 85px !important;
+  }
+}
+/* WEB DEVELOPMENT CONTACT CARD TEXT COLORS */
+
+body.web-page .contact-info h2 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 32px !important;
+  font-weight: 800 !important;
+}
+
+body.web-page .contact-info h2 span {
+  color: #00e5ff !important;
+  -webkit-text-fill-color: #00e5ff !important;
+}
+
+body.web-page .contact-info > p {
+  color: #f0f8ff !important;
+  -webkit-text-fill-color: #f0f8ff !important;
+  font-size: 15px !important;
+  line-height: 1.8 !important;
+}
+
+body.web-page .contact-info figcaption strong {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 19px !important;
+  line-height: 1.6 !important;
+}
+
+body.web-page .contact-visual-tag {
+  color: #00e5ff !important;
+  -webkit-text-fill-color: #00e5ff !important;
+  font-weight: 800 !important;
+}
+
+body.web-page .contact-visual-chips li {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: rgba(0, 190, 255, 0.16) !important;
+  border: 1px solid rgba(0, 220, 255, 0.4) !important;
+}
+
+/* CONTACT DETAILS */
+body.web-page .contact-detail-card,
+body.web-page .contact-detail.whatsapp-detail {
+  color: #ffffff !important;
+  text-decoration: none !important;
+}
+
+body.web-page .contact-detail-card small,
+body.web-page .contact-detail.whatsapp-detail small {
+  color: #00e5ff !important;
+  -webkit-text-fill-color: #00e5ff !important;
+  font-size: 11px !important;
+  font-weight: 800 !important;
+}
+
+body.web-page .contact-detail-card strong,
+body.web-page .contact-detail.whatsapp-detail strong {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  overflow-wrap: anywhere !important;
+}
+
+body.web-page .contact-detail-icon {
+  color: #00e5ff !important;
+  -webkit-text-fill-color: #00e5ff !important;
+  font-size: 23px !important;
+}
+
+body.web-page .contact-detail-card:hover strong,
+body.web-page .contact-detail.whatsapp-detail:hover strong {
+  color: #00e5ff !important;
+  -webkit-text-fill-color: #00e5ff !important;
+}
+/* CONTACT DETAILS - CLEAR TEXT & PREMIUM CARDS */
+
+body.web-page .contact-detail-list {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 14px !important;
+}
+
+/* Email, WhatsApp and Location cards */
+body.web-page .contact-detail-card,
+body.web-page .contact-detail.whatsapp-detail {
+  display: flex !important;
+  align-items: center !important;
+  gap: 16px !important;
+  width: 100% !important;
+  min-height: 105px !important;
+  padding: 20px 24px !important;
+  box-sizing: border-box !important;
+
+  background: rgba(255, 255, 255, 0.96) !important;
+  border: 1px solid #c5e6fa !important;
+  border-radius: 20px !important;
+
+  text-decoration: none !important;
+  box-shadow: 0 8px 24px rgba(0, 70, 130, 0.12) !important;
+}
+
+/* Labels */
+body.web-page .contact-detail-card small,
+body.web-page .contact-detail.whatsapp-detail small {
+  display: block !important;
+  color: #0086b9 !important;
+  -webkit-text-fill-color: #0086b9 !important;
+  font-size: 12px !important;
+  font-weight: 900 !important;
+  letter-spacing: 1.2px !important;
+  margin-bottom: 8px !important;
+}
+
+/* Main contact text */
+body.web-page .contact-detail-card strong,
+body.web-page .contact-detail.whatsapp-detail strong {
+  display: block !important;
+  color: #174b78 !important;
+  -webkit-text-fill-color: #174b78 !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  line-height: 1.5 !important;
+  overflow-wrap: anywhere !important;
+}
+
+/* Icons */
+body.web-page .contact-detail-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 58px !important;
+  height: 58px !important;
+  min-width: 58px !important;
+  border-radius: 15px !important;
+  background: linear-gradient(135deg, #087de0, #16c6d6) !important;
+  color: #ffffff !important;
+  font-size: 24px !important;
+}
+
+/* Hover */
+body.web-page .contact-detail-card:hover,
+body.web-page .contact-detail.whatsapp-detail:hover {
+  transform: translateY(-4px) !important;
+  border-color: #16a9e8 !important;
+  box-shadow: 0 13px 28px rgba(0, 100, 180, 0.2) !important;
+}
+/* WHATSAPP CARD ALIGNMENT FIX */
+
+body.web-page a.contact-detail.whatsapp-detail {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  width: 100% !important;
+  gap: 16px !important;
+  padding: 20px 24px !important;
+  box-sizing: border-box !important;
+}
+
+/* WhatsApp icon box */
+body.web-page .whatsapp-detail .contact-detail-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 58px !important;
+  height: 58px !important;
+  min-width: 58px !important;
+  flex-shrink: 0 !important;
+  margin: 0 !important;
+  background: #20c96b !important;
+  border-radius: 15px !important;
+}
+
+/* WhatsApp logo */
+body.web-page .whatsapp-detail .contact-detail-icon i.fa-whatsapp {
+  display: inline-block !important;
+  font-family: "Font Awesome 6 Brands", "Font Awesome 5 Brands" !important;
+  font-size: 32px !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  line-height: 1 !important;
+}
+
+/* WhatsApp text */
+body.web-page .whatsapp-detail > div {
+  flex: 1 !important;
+  text-align: left !important;
+  display: block !important;
+}
+
+body.web-page .whatsapp-detail small,
+body.web-page .whatsapp-detail strong {
+  text-align: left !important;
+}
+/* CONTACT VISUAL TEXT SIZE INCREASE */
+
+body.web-page .contact-info figcaption {
+  width: 100% !important;
+}
+
+body.web-page .contact-info .contact-visual-tag {
+  font-size: 16px !important;
+  font-weight: 900 !important;
+  letter-spacing: 2px !important;
+  line-height: 1.6 !important;
+}
+
+body.web-page .contact-info figcaption strong {
+  display: block !important;
+  font-size: 25px !important;
+  font-weight: 800 !important;
+  line-height: 1.6 !important;
+  margin-top: 14px !important;
+}
+
+body.web-page .contact-info .contact-visual-chips {
+  gap: 12px !important;
+  margin-top: 22px !important;
+}
+
+body.web-page .contact-info .contact-visual-chips li {
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  padding: 11px 17px !important;
+  line-height: 1.5 !important;
+}
+
+@media (max-width: 600px) {
+  body.web-page .contact-info figcaption strong {
+    font-size: 21px !important;
+  }
+
+  body.web-page .contact-info .contact-visual-tag {
+    font-size: 13px !important;
+  }
+
+  body.web-page .contact-info .contact-visual-chips li {
+    font-size: 13px !important;
+  }
+}
+/* CONTACT FIGCAPTION - BRIGHT TEXT COLORS */
+
+body.web-page .contact-info .contact-visual-tag {
+  color: #00f0ff !important;
+  -webkit-text-fill-color: #00f0ff !important;
+  font-weight: 900 !important;
+  text-shadow: 0 1px 8px rgba(0, 220, 255, 0.35) !important;
+}
+
+body.web-page .contact-info figcaption strong {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-weight: 900 !important;
+  text-shadow: 0 2px 10px rgba(0, 35, 65, 0.65) !important;
+}
+
+body.web-page .contact-info .contact-visual-chips li {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: rgba(0, 190, 255, 0.32) !important;
+  border: 1px solid #00dfff !important;
+  font-weight: 800 !important;
+  text-shadow: 0 1px 5px rgba(0, 30, 60, 0.6) !important;
+}
+body.web-page .contact-info h2 {
+  color: #00e5ff !important;
+  -webkit-text-fill-color: #00e5ff !important;
+  font-weight: 900 !important;
+  text-shadow: 0 2px 10px rgba(0, 30, 60, 0.6) !important;
+}
+
+body.web-page .contact-info h2 span {
+  color: #ffd84d !important;
+  -webkit-text-fill-color: #ffd84d !important;
+}
+/* SOFTWARE CONTACT SECTION BACKGROUND IMAGE */
+
+body.software-page .contact-section {
+  background-image:
+    linear-gradient(110deg, rgba(5, 35, 75, 0.25), rgba(10, 75, 125, 0.18)),
+    url("./images/software-contact-background.jpg") !important;
+
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-attachment: fixed !important;
+}
+
+/* Keep contact form white */
+body.software-page .feature-enquiry-form {
+  background: #ffffff !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+/* PREMIUM SOFTWARE PROCESS CARDS */
+
+body.software-page #process .cards-grid-4 {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+}
+
+body.software-page #process .process-card {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  min-height: 290px !important;
+  padding: 32px 25px !important;
+  border-radius: 24px !important;
+
+  background: linear-gradient(
+    145deg,
+    #ffffff 0%,
+    #eff8ff 55%,
+    #dceeff 100%
+  ) !important;
+
+  border: 1px solid #b8dcf5 !important;
+  box-shadow: 0 12px 30px rgba(25, 105, 175, 0.13) !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease !important;
+}
+
+/* Gradient top line */
+body.software-page #process .process-card::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 6px !important;
+  background: linear-gradient(90deg, #00c9d8, #2684ef, #8050e8) !important;
+}
+
+/* Large background step number */
+body.software-page #process .process-card::before {
+  content: attr(data-step) !important;
+  position: absolute !important;
+  top: 18px !important;
+  right: 15px !important;
+  z-index: -1 !important;
+  font-size: 105px !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+  color: rgba(20, 115, 205, 0.1) !important;
+}
+
+/* Step badge */
+body.software-page #process .step-badge {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: fit-content !important;
+  padding: 12px 17px !important;
+  margin-bottom: 24px !important;
+  border-radius: 12px !important;
+
+  background: linear-gradient(135deg, #087de0, #7545e8) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+
+  font-size: 13px !important;
+  font-weight: 900 !important;
+  letter-spacing: 1px !important;
+}
+
+/* Card heading */
+body.software-page #process .process-card h3 {
+  color: #1264a5 !important;
+  -webkit-text-fill-color: #1264a5 !important;
+  font-size: 22px !important;
+  font-weight: 900 !important;
+  line-height: 1.4 !important;
+  margin-bottom: 13px !important;
+}
+
+/* Card description */
+body.software-page #process .process-card p {
+  color: #526b83 !important;
+  -webkit-text-fill-color: #526b83 !important;
+  font-size: 14px !important;
+  line-height: 1.8 !important;
+  margin: 0 !important;
+}
+
+/* Hover effect */
+body.software-page #process .process-card:hover {
+  transform: translateY(-10px) !important;
+  border-color: #399be8 !important;
+  box-shadow: 0 22px 42px rgba(30, 110, 190, 0.2) !important;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  body.software-page #process .cards-grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  body.software-page #process .cards-grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+
+  body.software-page #process .process-card {
+    min-height: 250px !important;
+  }
+}
+/* REDUCE WHITE OVERLAY - SHOW MORE IMAGE */
+
+body.software-page #process .process-card:nth-child(1) {
+  background-image:
+    linear-gradient(rgba(225, 242, 255, 0.25), rgba(225, 242, 255, 0.35)),
+    url("./images/software-discover.jpg") !important;
+}
+
+body.software-page #process .process-card:nth-child(2) {
+  background-image:
+    linear-gradient(rgba(225, 242, 255, 0.25), rgba(225, 242, 255, 0.35)),
+    url("./images/software-planning.jpg") !important;
+}
+
+body.software-page #process .process-card:nth-child(3) {
+  background-image:
+    linear-gradient(rgba(225, 242, 255, 0.25), rgba(225, 242, 255, 0.35)),
+    url("./images/software-development.jpg") !important;
+}
+
+body.software-page #process .process-card:nth-child(4) {
+  background-image:
+    linear-gradient(rgba(225, 242, 255, 0.25), rgba(225, 242, 255, 0.35)),
+    url("./images/software-launch.jpg") !important;
+}
+/* FULL IMAGE DISPLAY IN PROCESS CARDS */
+
+body.software-page #process .process-card {
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  background-color: transparent !important;
+  min-height: 320px !important;
+  overflow: hidden !important;
+}
+
+/* Reduce overlay */
+body.software-page #process .process-card:nth-child(1) {
+  background-image:
+    linear-gradient(rgba(10, 45, 75, 0.12), rgba(10, 45, 75, 0.18)),
+    url("./images/software-discover.jpg") !important;
+}
+
+body.software-page #process .process-card:nth-child(2) {
+  background-image:
+    linear-gradient(rgba(10, 45, 75, 0.12), rgba(10, 45, 75, 0.18)),
+    url("./images/software-planning.jpg") !important;
+}
+
+body.software-page #process .process-card:nth-child(3) {
+  background-image:
+    linear-gradient(rgba(10, 45, 75, 0.12), rgba(10, 45, 75, 0.18)),
+    url("./images/software-development.jpg") !important;
+}
+
+body.software-page #process .process-card:nth-child(4) {
+  background-image:
+    linear-gradient(rgba(10, 45, 75, 0.12), rgba(10, 45, 75, 0.18)),
+    url("./images/software-launch.jpg") !important;
+}
+/* SOFTWARE PROCESS CARD TEXT COLORS */
+
+body.software-page #process .process-card .step-badge {
+  background: linear-gradient(135deg, #006de5, #743bea) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-weight: 900 !important;
+}
+
+body.software-page #process .process-card h3 {
+  color: #ffffff !important;
+  -webkit-text-fill-color: skyblue !important;
+  font-size: 23px !important;
+  font-weight: 900 !important;
+  text-shadow: 0 2px 8px rgba(0, 25, 55, 0.9) !important;
+}
+
+body.software-page #process .process-card p {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  line-height: 1.8 !important;
+  text-shadow: 0 2px 7px rgba(0, 25, 55, 0.9) !important;
+}
+body.software-page .contact-info > p {
+  color: #ffffff !important;
+  -webkit-text-fill-color: gray !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1.8 !important;
+  text-shadow: 0 2px 8px rgba(0, 30, 70, 0.85) !important;
+}
+/* PROCESS SECTION - STATIC PREMIUM GRID */
+
+#process .process-carousel {
+  overflow: visible !important;
+  width: 100% !important;
+}
+
+#process #processTrack {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+  width: 100% !important;
+  transform: none !important;
+  animation: none !important;
+  transition: none !important;
+}
+
+/* Process card */
+#process #processTrack .process-card {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  min-width: 0 !important;
+  min-height: 310px !important;
+  padding: 28px 24px !important;
+  border-radius: 24px !important;
+
+  background: linear-gradient(145deg, #dff5ff, #b9e4ff, #d9e7ff) !important;
+
+  border: 1px solid #8bc9f1 !important;
+  box-shadow: 0 12px 30px rgba(25, 100, 170, 0.14) !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: flex-end !important;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease !important;
+}
+
+/* Large watermark number */
+#process #processTrack .process-card::before {
+  content: attr(data-step) !important;
+  position: absolute !important;
+  top: 15px !important;
+  right: 15px !important;
+  z-index: -1 !important;
+  font-size: 100px !important;
+  font-weight: 900 !important;
+  line-height: 1 !important;
+  color: rgba(0, 100, 190, 0.13) !important;
+}
+
+/* Gradient top border */
+#process #processTrack .process-card::after {
+  content: "" !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 6px !important;
+  background: linear-gradient(90deg, #00cbd5, #1688ef, #8045e8) !important;
+}
+
+/* Number badge */
+#process #processTrack .step-badge {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 52px !important;
+  height: 52px !important;
+  border-radius: 15px !important;
+  margin-bottom: 22px !important;
+
+  background: linear-gradient(135deg, #087de0, #7545e8) !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+  font-size: 19px !important;
+  font-weight: 900 !important;
+}
+
+/* Step icon */
+#process #processTrack .step-icon {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 48px !important;
+  height: 48px !important;
+  border-radius: 14px !important;
+  margin-bottom: 17px !important;
+
+  background: #ffffff !important;
+  color: #087de0 !important;
+  font-size: 27px !important;
+  font-weight: 900 !important;
+  box-shadow: 0 5px 15px rgba(20, 100, 170, 0.12) !important;
+}
+
+/* Heading */
+#process #processTrack .process-card h3 {
+  color: #075b9d !important;
+  -webkit-text-fill-color: #075b9d !important;
+  font-size: 20px !important;
+  font-weight: 900 !important;
+  line-height: 1.4 !important;
+  margin-bottom: 12px !important;
+}
+
+/* Description */
+#process #processTrack .process-card p {
+  color: #385b78 !important;
+  -webkit-text-fill-color: #385b78 !important;
+  font-size: 14px !important;
+  font-weight: 600 !important;
+  line-height: 1.8 !important;
+  margin: 0 !important;
+}
+
+/* Hover */
+#process #processTrack .process-card:hover {
+  transform: translateY(-9px) !important;
+  border-color: #1688ef !important;
+  box-shadow: 0 20px 40px rgba(25, 100, 190, 0.2) !important;
+}
+
+/* Hide pagination */
+#process .process-pagination {
+  display: none !important;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  #process #processTrack {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  #process #processTrack {
+    grid-template-columns: 1fr !important;
+  }
+
+  #process #processTrack .process-card {
+    min-height: 260px !important;
+  }
+}
+/* PROCESS ICON PREMIUM DESIGN */
+
+#process #processTrack .step-icon {
+  width: 65px !important;
+  height: 65px !important;
+  min-width: 65px !important;
+  border-radius: 19px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  background: linear-gradient(135deg, #087de0, #12cbd6, #7545e8) !important;
+
+  color: #ffffff !important;
+  font-size: 27px !important;
+
+  box-shadow: 0 9px 22px rgba(20, 115, 210, 0.25) !important;
+  margin-bottom: 20px !important;
+
+  transition: all 0.3s ease !important;
+}
+
+#process #processTrack .step-icon i {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 27px !important;
+}
+
+#process #processTrack .process-card:hover .step-icon {
+  transform: translateY(-5px) rotate(-5deg) !important;
+  box-shadow: 0 13px 27px rgba(20, 115, 210, 0.35) !important;
+}
+/* Fashion & Modelling – Process Paragraph Bright Text */
+body.modelling-page #process #dmProcessTrack .process-card p,
+body.fashion-page #process #dmProcessTrack .process-card p {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  line-height: 1.8 !important;
+  text-shadow: 0 2px 5px rgba(0, 35, 75, 0.95) !important;
+  filter: brightness(1.4) !important;
+}
+/* Portfolio Hero Trust – Bright Text */
+body.portfolio-page .hero-trust span {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  font-size: 15px !important;
+  font-weight: 900 !important;
+  opacity: 1 !important;
+  text-shadow: 0 2px 5px rgba(0, 35, 80, 0.9) !important;
+  filter: brightness(1.5) !important;
+}
