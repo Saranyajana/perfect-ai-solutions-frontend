@@ -85,7 +85,66 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     />
   </head>
+  <style>
+    /* FINAL CTA - LIGHT PREMIUM BACKGROUND */
+    .final-cta-section {
+      background: linear-gradient(
+        135deg,
+        #e8faff 0%,
+        #e5f0ff 50%,
+        #f2eaff 100%
+      ) !important;
+      padding: 85px 24px !important;
+    }
 
+    .final-cta-box {
+      background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #eaf8ff 55%,
+        #f3edff 100%
+      ) !important;
+      border: 1px solid #b9def5 !important;
+      border-radius: 28px !important;
+      box-shadow: 0 15px 40px rgba(40, 110, 190, 0.12) !important;
+    }
+
+    .final-cta-box h2 {
+      color: #164b91 !important;
+      -webkit-text-fill-color: #164b91 !important;
+      font-weight: 900 !important;
+    }
+
+    .final-cta-box h2 span {
+      background: linear-gradient(90deg, #087fe8, #853bd8) !important;
+      -webkit-background-clip: text !important;
+      background-clip: text !important;
+      -webkit-text-fill-color: transparent !important;
+    }
+
+    .final-cta-box p {
+      color: #315777 !important;
+      -webkit-text-fill-color: #315777 !important;
+      font-weight: 600 !important;
+    }
+
+    .final-cta-box .primary-btn {
+      background: linear-gradient(100deg, #087fe8, #7040d8) !important;
+      color: #ffffff !important;
+      -webkit-text-fill-color: #ffffff !important;
+      border-radius: 30px !important;
+    }
+
+    @media (max-width: 600px) {
+      .final-cta-section {
+        padding: 50px 15px !important;
+      }
+
+      .final-cta-box {
+        padding: 40px 20px !important;
+      }
+    }
+  </style>
   <body class="site-theme web-page">
     <div id="scrollProgress"></div>
 
@@ -838,7 +897,7 @@
                     class="service-dropdown-trigger"
                     aria-expanded="false"
                   >
-                    <span id="selectedServiceText">Web Development</span>
+                    <span id="selectedServiceText">Choose a Service</span>
                     <span class="service-arrow">⌄</span>
                   </button>
 
@@ -861,7 +920,7 @@
                   <input
                     type="hidden"
                     id="serviceType"
-                    value="Web Development"
+                    value="Choose a Service"
                   />
                 </div>
               </div>

@@ -718,11 +718,12 @@
                     class="service-dropdown-trigger"
                     aria-expanded="false"
                   >
-                    <span id="aiSelectedServiceText">AI & Automation</span>
+                    <span id="aiSelectedServiceText">Choose a Service</span>
                     <span class="service-arrow">⌄</span>
                   </button>
 
                   <div class="service-dropdown-menu">
+                   
                     <button type="button" data-value="AI & Automation">
                       AI & Automation
                     </button>
@@ -754,7 +755,7 @@
                     type="hidden"
                     id="aiServiceType"
                     name="serviceType"
-                    value="AI & Automation"
+                    value="Choose a Service"
                   />
                 </div>
               </div>
@@ -1020,7 +1021,7 @@ if (currentYear) {
           aiEnquiryMessage.textContent = `Thank you! Your enquiry has been submitted successfully. Your Enquiry ID is ${savedEnquiry.id}. Please save it for tracking.`;
           aiEnquiryForm.reset();
 
-          document.getElementById("aiServiceType").value = "AI & Automation";
+          document.getElementById("aiServiceType").value = "Choose a Service";
         } catch (error) {
           console.error("Enquiry Error:", error);
 
