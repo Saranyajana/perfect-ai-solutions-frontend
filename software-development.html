@@ -24,7 +24,10 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
+    />
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="features.css" />
     <link rel="stylesheet" href="theme.css" />
@@ -33,7 +36,33 @@
     <script src="intro.js"></script>
     <link rel="stylesheet" href="navbar-scroll-fix.css" />
   </head>
+  <style>
+    .tech-stack-card span i {
+      font-size: 52px;
+    }
 
+    .web-tech-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .web-tech-logos i {
+      font-size: 38px;
+    }
+    .tech-stack-card .devicon-python-plain {
+      font-size: 52px !important;
+      color: #3776ab !important;
+    }
+    .tech-logo {
+      width: 58px;
+      height: 58px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+  </style>
   <body class="site-theme software-page">
     <div id="scrollProgress"></div>
 
@@ -379,49 +408,42 @@
             </div>
 
             <div class="tech-stack-card">
-              <span>⚙</span>
+              <span><i class="devicon-spring-original colored"></i></span>
+
               <h3>Spring Boot</h3>
               <small>Application Framework</small>
             </div>
 
             <div class="tech-stack-card">
-              <span>⚛</span>
+              <span><i class="devicon-react-original colored"></i></span>
+
               <h3>React.js</h3>
               <small>Frontend Development</small>
             </div>
 
             <div class="tech-stack-card">
-              <span class="python-logo">
-                <svg
-                  viewBox="0 0 64 64"
-                  width="58"
-                  height="58"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    fill="#3776AB"
-                    d="M31 5 C20 5 17 10 17 18 V25 H34 V28 H11 C5 28 4 34 4 40 C4 47 8 51 16 51 H22 V43 C22 37 27 33 34 33 H44 C51 33 55 28 55 21 V17 C55 9 49 5 40 5 Z"
-                  />
-                  <circle cx="40" cy="13" r="3" fill="#fff" />
-                  <path
-                    fill="#FFD43B"
-                    d="M33 59 C44 59 47 54 47 46 V39 H30 V36 H53 C59 36 60 30 60 24 C60 17 56 13 48 13 H42 V21 C42 27 37 31 30 31 H20 C13 31 9 36 9 43 V47 C9 55 15 59 24 59 Z"
-                  />
-                  <circle cx="24" cy="51" r="3" fill="#fff" />
-                </svg>
-              </span>
+              <img
+                src="images/python-logo.jpg"
+                alt="Python Logo"
+                class="tech-logo"
+              />
+
               <h3>Python</h3>
               <small>Programming &amp; AI</small>
             </div>
 
             <div class="tech-stack-card">
-              <span>▤</span>
+              <span><i class="devicon-mysql-original colored"></i></span>
               <h3>MySQL</h3>
               <small>Database Management</small>
             </div>
 
             <div class="tech-stack-card">
-              <span>🌐</span>
+              <span class="web-tech-logos">
+                <i class="devicon-html5-plain colored"></i>
+                <i class="devicon-css3-plain colored"></i>
+                <i class="devicon-javascript-plain colored"></i>
+              </span>
               <h3>HTML / CSS / JS</h3>
               <small>Web Technologies</small>
             </div>

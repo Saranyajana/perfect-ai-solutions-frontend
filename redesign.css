@@ -4319,3 +4319,308 @@ body.web-page #process .web-process-card p {
   font-size: 14px !important;
   line-height: 1.6 !important;
 }
+/* SOFTWARE SERVICE TOPIC BOX COLORS */
+body.software-page .software-card-topics span {
+  background: rgba(220, 247, 255, 0.95) !important;
+  background-color: #dcf7ff !important;
+  color: darkblue !important;
+  -webkit-text-fill-color: darkblue !important;
+  border: 1px solid #38bdf8 !important;
+  box-shadow: none !important;
+}
+/* WHY CHOOSE US - LIGHT BACKGROUND */
+body.modelling-page #why-us {
+  background: linear-gradient(
+    135deg,
+    #eafaff 0%,
+    #ffffff 50%,
+    #e4f3ff 100%
+  ) !important;
+}
+
+body.modelling-page #why-us .tech-panel-wrap {
+  background: rgba(255, 255, 255, 0.85) !important;
+  border: 1px solid #b9e8f8 !important;
+  box-shadow: none !important;
+}
+
+body.modelling-page #why-us .tech-stack-card {
+  background: #f0faff !important;
+  border: 1px solid #c5eafa !important;
+  box-shadow: none !important;
+}
+/* WHY CHOOSE US TEXT COLORS */
+body.modelling-page #why-us .section-heading h2 {
+  color: #075985 !important;
+  -webkit-text-fill-color: #075985 !important;
+}
+
+body.modelling-page #why-us .section-heading h2 span {
+  color: #0086d1 !important;
+  -webkit-text-fill-color: #0086d1 !important;
+}
+
+body.modelling-page #why-us .section-heading p {
+  color: #245577 !important;
+  -webkit-text-fill-color: #245577 !important;
+  font-weight: 600 !important;
+}
+
+body.modelling-page #why-us .tech-stack-card strong {
+  color: #075985 !important;
+  -webkit-text-fill-color: #075985 !important;
+  font-weight: 800 !important;
+}
+/* PREMIUM WHY CHOOSE US DESIGN */
+
+body.modelling-page #why-us .section-heading h2 {
+  color: #1246a0 !important;
+  -webkit-text-fill-color: #1246a0 !important;
+  font-weight: 900 !important;
+  letter-spacing: 1px !important;
+}
+
+body.modelling-page #why-us .section-heading h2 span {
+  background: linear-gradient(90deg, #087fe8, #8138d8) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+body.modelling-page #why-us .section-heading p {
+  color: #315777 !important;
+  -webkit-text-fill-color: #315777 !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 1.8 !important;
+}
+
+body.modelling-page #why-us .tech-stack-card {
+  background: linear-gradient(145deg, #ffffff, #eaf7ff) !important;
+  border: 1px solid #b9dcf8 !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 22px rgba(35, 115, 190, 0.1) !important;
+}
+
+body.modelling-page #why-us .tech-stack-card strong {
+  color: #1246a0 !important;
+  -webkit-text-fill-color: #1246a0 !important;
+  font-size: 16px !important;
+  font-weight: 850 !important;
+  letter-spacing: 0.2px !important;
+}
+
+body.modelling-page #why-us .tech-stack-card span {
+  font-size: 32px !important;
+  filter: none !important;
+}
+/* PREMIUM WHY CHOOSE US CARDS */
+
+body.modelling-page #why-us .tech-stack-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 22px !important;
+}
+
+body.modelling-page #why-us .tech-stack-card {
+  min-height: 165px !important;
+  padding: 28px 18px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 15px !important;
+
+  background: linear-gradient(145deg, #ffffff, #e8f7ff) !important;
+  border: 1px solid #b8e4fa !important;
+  border-radius: 22px !important;
+
+  box-shadow:
+    0 8px 25px rgba(20, 100, 170, 0.1),
+    inset 0 1px 0 #ffffff !important;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease !important;
+}
+
+body.modelling-page #why-us .tech-stack-card:hover {
+  transform: translateY(-8px) !important;
+  border-color: #38a9ee !important;
+  box-shadow: 0 16px 32px rgba(20, 110, 190, 0.18) !important;
+}
+
+body.modelling-page #why-us .tech-stack-card span {
+  width: 65px !important;
+  height: 65px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 18px !important;
+  background: linear-gradient(135deg, #d9f3ff, #e9e5ff) !important;
+  font-size: 34px !important;
+}
+
+body.modelling-page #why-us .tech-stack-card strong {
+  color: #124b91 !important;
+  -webkit-text-fill-color: #124b91 !important;
+  font-size: 16px !important;
+  font-weight: 850 !important;
+  text-align: center !important;
+}
+
+@media (max-width: 768px) {
+  body.modelling-page #why-us .tech-stack-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+  }
+
+  body.modelling-page #why-us .tech-stack-card {
+    min-height: 145px !important;
+    padding: 20px 10px !important;
+  }
+}
+/* FINAL CTA - LIGHT PREMIUM DESIGN */
+
+body.modelling-page .final-cta-section {
+  background: linear-gradient(
+    135deg,
+    #eafaff 0%,
+    #dcefff 50%,
+    #f5f0ff 100%
+  ) !important;
+  padding: 70px 20px !important;
+}
+
+body.modelling-page .final-cta-box {
+  background: linear-gradient(135deg, #ffffff, #e8f7ff) !important;
+  border: 1px solid #b9e4fa !important;
+  border-radius: 26px !important;
+  box-shadow: 0 15px 40px rgba(30, 110, 190, 0.12) !important;
+}
+
+body.modelling-page .final-cta-box h2 {
+  color: #124b91 !important;
+  -webkit-text-fill-color: #124b91 !important;
+  font-weight: 900 !important;
+}
+
+body.modelling-page .final-cta-box h2 span {
+  background: linear-gradient(90deg, #087fe8, #853bd8) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+body.modelling-page .final-cta-box p {
+  color: #315777 !important;
+  -webkit-text-fill-color: #315777 !important;
+  font-weight: 600 !important;
+}
+
+/* PREMIUM FINAL CTA DESIGN */
+body.modelling-page .final-cta-section {
+  position: relative !important;
+  overflow: hidden !important;
+  padding: 85px 24px !important;
+  background: linear-gradient(120deg, #e1f6ff, #f5f0ff, #e4f2ff) !important;
+}
+
+body.modelling-page .final-cta-box {
+  position: relative !important;
+  isolation: isolate !important;
+  overflow: hidden !important;
+  max-width: 1100px !important;
+  margin: auto !important;
+  padding: 65px 35px !important;
+  text-align: center !important;
+  border-radius: 30px !important;
+  border: 1px solid #b8ddf8 !important;
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #eaf8ff 55%,
+    #f2edff 100%
+  ) !important;
+  box-shadow: 0 20px 55px rgba(39, 112, 190, 0.14) !important;
+}
+
+body.modelling-page .final-cta-box::before {
+  content: "" !important;
+  position: absolute !important;
+  width: 230px !important;
+  height: 230px !important;
+  border-radius: 50% !important;
+  background: rgba(56, 189, 248, 0.13) !important;
+  top: -120px !important;
+  right: -60px !important;
+  z-index: -1 !important;
+}
+
+body.modelling-page .final-cta-box::after {
+  content: "" !important;
+  position: absolute !important;
+  width: 190px !important;
+  height: 190px !important;
+  border-radius: 50% !important;
+  background: rgba(139, 92, 246, 0.1) !important;
+  bottom: -110px !important;
+  left: -50px !important;
+  z-index: -1 !important;
+}
+
+body.modelling-page .final-cta-box h2 {
+  color: #174b91 !important;
+  -webkit-text-fill-color: #174b91 !important;
+  font-size: clamp(27px, 4vw, 43px) !important;
+  font-weight: 950 !important;
+  line-height: 1.25 !important;
+}
+
+body.modelling-page .final-cta-box h2 span {
+  background: linear-gradient(90deg, #087fe8, #853bd8) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+body.modelling-page .final-cta-box p {
+  max-width: 680px !important;
+  margin: 18px auto 28px !important;
+  color: #315777 !important;
+  -webkit-text-fill-color: #315777 !important;
+  font-size: 16px !important;
+  line-height: 1.8 !important;
+  font-weight: 600 !important;
+}
+
+body.modelling-page .final-cta-box .primary-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 15px 32px !important;
+  border-radius: 50px !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  background: linear-gradient(100deg, #087fe8, #7040d8) !important;
+  box-shadow: 0 9px 22px rgba(53, 105, 210, 0.25) !important;
+  font-weight: 800 !important;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease !important;
+}
+
+body.modelling-page .final-cta-box .primary-btn:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 14px 28px rgba(53, 105, 210, 0.32) !important;
+}
+
+@media (max-width: 600px) {
+  body.modelling-page .final-cta-section {
+    padding: 50px 15px !important;
+  }
+
+  body.modelling-page .final-cta-box {
+    padding: 45px 20px !important;
+  }
+}
