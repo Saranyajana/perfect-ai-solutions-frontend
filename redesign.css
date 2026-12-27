@@ -4110,3 +4110,212 @@ body.ai-page #why-us .why-grid .why-card p {
 body.home-page #contact .section-tag {
   margin-left: 15px !important;
 }
+
+/* Large faded number watermark */
+body.web-page #process .web-process-card::before {
+  content: attr(data-step);
+  position: absolute !important;
+  top: 8px !important;
+  right: 14px !important;
+  font-size: 85px !important;
+  font-weight: 1000 !important;
+  line-height: 1 !important;
+  color: rgba(25, 140, 220, 0.09) !important;
+  z-index: -1 !important;
+  pointer-events: none !important;
+}
+
+/* Number badge */
+body.web-page #process .step-badge {
+  position: relative !important;
+  z-index: 2 !important;
+  box-shadow: 0 5px 15px rgba(18, 130, 230, 0.2) !important;
+}
+
+/* Heading accent */
+body.web-page #process .web-process-card h3 {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+body.web-page #process .web-process-card h3::after {
+  content: "" !important;
+  display: block !important;
+  width: 35px !important;
+  height: 3px !important;
+  margin-top: 8px !important;
+  border-radius: 5px !important;
+  background: linear-gradient(90deg, #12cde0, #2676f5) !important;
+}
+
+/* Text above decoration */
+body.web-page #process .web-process-card p {
+  position: relative !important;
+  z-index: 2 !important;
+}
+/* REMOVE PROCESS CARD DECORATIVE CIRCLES */
+body.web-page #process .web-process-card::before,
+body.web-page #process .web-process-card::after {
+  content: none !important;
+  display: none !important;
+}
+
+/* KEEP STEP BADGE NORMAL */
+body.web-page #process .web-process-card .step-badge {
+  position: relative !important;
+  z-index: 2 !important;
+}
+/* PREMIUM PROCESS CARD INNER DESIGN */
+
+body.web-page #process .web-process-card {
+  position: relative !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+}
+
+/* Top gradient accent */
+body.web-page #process .web-process-card {
+  border-top: 4px solid transparent !important;
+  border-image: linear-gradient(90deg, #12d4d6, #1f7bff, #7b3ff2) 1 !important;
+}
+
+/* Step badge */
+body.web-page #process .step-badge {
+  border-radius: 12px !important;
+  background: linear-gradient(135deg, #12d4d6, #1f7bff) !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  box-shadow: 0 5px 14px rgba(31, 123, 255, 0.25) !important;
+}
+
+/* Heading underline */
+body.web-page #process .web-process-card h3::after {
+  width: 48px !important;
+  height: 3px !important;
+  border-radius: 5px !important;
+  background: linear-gradient(90deg, #12d4d6, #1f7bff, #7b3ff2) !important;
+  transition: width 0.3s ease !important;
+}
+
+body.web-page #process .web-process-card:hover h3::after {
+  width: 85px !important;
+}
+
+/* Bottom progress accent */
+body.web-page #process .web-process-card {
+  background-image: linear-gradient(
+    135deg,
+    rgba(18, 212, 214, 0.07),
+    transparent 55%,
+    rgba(123, 63, 242, 0.06)
+  ) !important;
+}
+
+/* Hover effect */
+body.web-page #process .web-process-card:hover {
+  transform: translateY(-6px) !important;
+  box-shadow: 0 14px 28px rgba(31, 123, 255, 0.16) !important;
+}
+body.web-page #process .web-process-card img {
+  width: 100% !important;
+  height: 125px !important;
+  object-fit: cover !important;
+  display: block !important;
+  border-radius: 12px !important;
+  margin: 12px 0 !important;
+}
+body.web-page #process .web-process-card img {
+  width: 100% !important;
+  height: 150px !important;
+  object-fit: contain !important;
+  display: block !important;
+  border-radius: 12px !important;
+  margin: 12px 0 !important;
+  background: #f0f8ff !important;
+}
+/* FULL CARD BACKGROUND IMAGE */
+body.web-page #process .web-process-card {
+  position: relative !important;
+  overflow: hidden !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body.web-page #process .web-process-card img {
+  position: absolute !important;
+  inset: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  border-radius: inherit !important;
+  margin: 0 !important;
+  z-index: 0 !important;
+}
+
+body.web-page #process .web-process-card .step-badge,
+body.web-page #process .web-process-card h3,
+body.web-page #process .web-process-card p {
+  position: relative !important;
+  z-index: 2 !important;
+}
+/* PROCESS CARD - BRIGHT TEXT OVER IMAGE */
+
+body.web-page #process .web-process-card {
+  isolation: isolate !important;
+}
+
+body.web-page #process .web-process-card::before {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0 !important;
+  background: linear-gradient(
+    180deg,
+    rgba(5, 35, 75, 0.18),
+    rgba(5, 35, 75, 0.82)
+  ) !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+}
+
+body.web-page #process .web-process-card .step-badge {
+  position: relative !important;
+  z-index: 2 !important;
+  color: darkblue !important;
+  -webkit-text-fill-color: whitesmoke !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-weight: 900 !important;
+  text-shadow: 0 2px 5px rgba(0, 20, 60, 0.9) !important;
+}
+body.web-page #process .web-process-card h3 {
+  position: relative !important;
+  z-index: 2 !important;
+  color: #00e5ff !important;
+  -webkit-text-fill-color: darkblue !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-weight: 900 !important;
+  text-shadow:
+    0 0 3px #ffffff,
+    0 0 8px rgba(0, 229, 255, 0.9),
+    0 0 15px rgba(0, 150, 255, 0.7) !important;
+}
+body.web-page #process .web-process-card p {
+  position: relative !important;
+  z-index: 2 !important;
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  font-weight: 900 !important;
+  text-shadow: 0 2px 5px rgba(0, 20, 60, 0.9) !important;
+}
+body.web-page #process .web-process-card h3 {
+  font-size: 20px !important;
+}
+
+body.web-page #process .web-process-card p {
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+}
