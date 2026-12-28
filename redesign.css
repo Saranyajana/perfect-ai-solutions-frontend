@@ -4658,3 +4658,167 @@ body.dm-page .final-cta-box .primary-btn {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
 }
+body.home-page #contact .section-heading p {
+  color: #164b70 !important;
+  -webkit-text-fill-color: darkblue !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+body.dm-page #contact .section-heading p {
+  color: #164b70 !important;
+  -webkit-text-fill-color: darkblue !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+body.web-page #contact .section-heading p {
+  color: #164b70 !important;
+  -webkit-text-fill-color: darkblue !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+body.modelling-page #contact .section-heading p {
+  color: #164b70 !important;
+  -webkit-text-fill-color: darkblue !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+body.ai-page #contact .section-heading p {
+  color: #164b70 !important;
+  -webkit-text-fill-color: darkblue !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+body.software-page #contact .section-heading p {
+  color: #164b70 !important;
+  -webkit-text-fill-color: darkblue !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  filter: none !important;
+  text-shadow: none !important;
+}
+/* SOFTWARE DEVELOPMENT - FINAL CTA */
+body.software-page .final-cta-section {
+  background: linear-gradient(135deg, #e8faff, #e5f0ff, #f2eaff) !important;
+  padding: 85px 24px !important;
+}
+
+body.software-page .final-cta-box {
+  background: linear-gradient(135deg, #ffffff, #eaf8ff, #f3edff) !important;
+  border: 1px solid #b9def5 !important;
+  border-radius: 28px !important;
+  box-shadow: 0 15px 40px rgba(40, 110, 190, 0.12) !important;
+}
+
+body.software-page .final-cta-box .section-tag {
+  background: #dff5ff !important;
+  color: #087eaa !important;
+  -webkit-text-fill-color: #087eaa !important;
+  border: 1px solid #38bdf8 !important;
+}
+
+body.software-page .final-cta-box h2 {
+  color: #164b91 !important;
+  -webkit-text-fill-color: #164b91 !important;
+  font-weight: 900 !important;
+}
+
+body.software-page .final-cta-box h2 span {
+  color: #853bd8 !important;
+  -webkit-text-fill-color: #853bd8 !important;
+}
+
+body.software-page .final-cta-box p {
+  color: #315777 !important;
+  -webkit-text-fill-color: #315777 !important;
+  font-weight: 600 !important;
+}
+
+body.software-page .final-cta-box .primary-btn {
+  background: linear-gradient(100deg, #087fe8, #7040d8) !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+@media (max-width: 600px) {
+  body.software-page .final-cta-section {
+    padding: 50px 15px !important;
+  }
+
+  body.software-page .final-cta-box {
+    padding: 40px 20px !important;
+  }
+}
+/* SOFTWARE DEVELOPMENT - FINAL CTA */
+body.ai-page .final-cta-section {
+  background: linear-gradient(135deg, #e8faff, #e5f0ff, #f2eaff) !important;
+  padding: 85px 24px !important;
+}
+
+body.ai-page .final-cta-box {
+  background: linear-gradient(135deg, #ffffff, #eaf8ff, #f3edff) !important;
+  border: 1px solid #b9def5 !important;
+  border-radius: 28px !important;
+  box-shadow: 0 15px 40px rgba(40, 110, 190, 0.12) !important;
+}
+
+body.ai-page .final-cta-box .section-tag {
+  background: #dff5ff !important;
+  color: #087eaa !important;
+  -webkit-text-fill-color: #087eaa !important;
+  border: 1px solid #38bdf8 !important;
+}
+
+body.ai-page .final-cta-box h2 {
+  color: #164b91 !important;
+  -webkit-text-fill-color: #164b91 !important;
+  font-weight: 900 !important;
+}
+
+body.ai-page .final-cta-box h2 span {
+  color: #853bd8 !important;
+  -webkit-text-fill-color: #853bd8 !important;
+}
+
+body.ai-page .final-cta-box p {
+  color: #315777 !important;
+  -webkit-text-fill-color: #315777 !important;
+  font-weight: 600 !important;
+}
+
+body.ai-page .final-cta-box .primary-btn {
+  background: linear-gradient(100deg, #087fe8, #7040d8) !important;
+  color: #fff !important;
+  -webkit-text-fill-color: #fff !important;
+}
+
+@media (max-width: 600px) {
+  body.ai-page .final-cta-section {
+    padding: 50px 15px !important;
+  }
+
+  body.ai-page .final-cta-box {
+    padding: 40px 20px !important;
+  }
+}
