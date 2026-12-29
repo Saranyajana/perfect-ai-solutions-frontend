@@ -1724,3 +1724,196 @@ body.about-page .founder-specialties span {
 .about-footer .footer-bottom a {
   line-height: 1.8 !important;
 }
+
+.about-footer .footer-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.about-footer .footer-logo img {
+  width: 190px;
+  max-width: 70%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.about-footer .footer-logo:hover img {
+  transform: scale(1.04);
+}
+
+.about-footer .footer-brand {
+  text-align: center;
+}
+
+/* FINAL MOBILE FOOTER SPACING FIX */
+
+@media (max-width: 768px) {
+  body.about-page .about-footer {
+    padding: 15px 18px 10px !important;
+  }
+
+  body.about-page .about-footer-main {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    grid-auto-rows: auto !important;
+    align-content: start !important;
+    gap: 0 14px !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  body.about-page .footer-brand {
+    grid-column: 1 / -1 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.about-page .footer-brand-top {
+    margin: 0 0 5px !important;
+    padding: 0 !important;
+    gap: 8px !important;
+  }
+
+  body.about-page .footer-logo img {
+    width: 165px !important;
+  }
+
+  body.about-page .footer-founder img {
+    width: 55px !important;
+    height: 55px !important;
+  }
+
+  body.about-page .footer-tagline {
+    margin: 5px 0 !important;
+  }
+
+  body.about-page .footer-description {
+    margin: 4px 0 12px !important;
+    line-height: 1.45 !important;
+  }
+
+  body.about-page .footer-links,
+  body.about-page .footer-contact {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  body.about-page .footer-links h3,
+  body.about-page .footer-contact h3 {
+    margin: 0 0 7px !important;
+  }
+
+  body.about-page .footer-links a,
+  body.about-page .footer-contact a,
+  body.about-page .footer-contact span {
+    margin: 5px 0 !important;
+    line-height: 1.45 !important;
+  }
+
+  body.about-page .footer-bottom {
+    margin: 0 !important;
+    padding-top: 9px !important;
+  }
+}
+
+/* MOBILE FOOTER FONT SIZE FIX */
+
+@media (max-width: 768px) {
+  body.about-page .footer-tagline {
+    font-size: 11px !important;
+  }
+
+  body.about-page .footer-description {
+    font-size: 11px !important;
+    line-height: 1.5 !important;
+  }
+
+  body.about-page .footer-links h3,
+  body.about-page .footer-contact h3 {
+    font-size: 15px !important;
+  }
+
+  body.about-page .footer-links a,
+  body.about-page .footer-contact a,
+  body.about-page .footer-contact span {
+    font-size: 11px !important;
+    line-height: 1.5 !important;
+  }
+
+  body.about-page .footer-founder h4 {
+    font-size: 12px !important;
+  }
+
+  body.about-page .footer-founder span {
+    font-size: 10px !important;
+  }
+
+  body.about-page .footer-bottom p,
+  body.about-page .footer-bottom a {
+    font-size: 10px !important;
+  }
+}
+
+/* MOBILE EMAIL SINGLE LINE FIX */
+
+@media (max-width: 768px) {
+  body.about-page .footer-contact {
+    min-width: 0 !important;
+  }
+
+  body.about-page .footer-contact a[href^="mailto:"] {
+    white-space: nowrap !important;
+    overflow-wrap: normal !important;
+    word-break: normal !important;
+    font-size: 10px !important;
+    letter-spacing: -0.3px !important;
+    display: block !important;
+  }
+}
+/* LOGO AND FOUNDER - SAME ROW */
+
+@media (max-width: 768px) {
+  body.about-page .footer-brand-top {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  body.about-page .footer-logo {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  body.about-page .footer-logo img {
+    width: 155px !important;
+    max-width: 100% !important;
+  }
+
+  body.about-page .footer-founder {
+    flex: 0 0 auto !important;
+    display: grid !important;
+    grid-template-columns: 48px auto !important;
+    align-items: center !important;
+    gap: 7px !important;
+    text-align: left !important;
+  }
+
+  body.about-page .footer-founder img {
+    grid-row: 1 / 3 !important;
+    width: 48px !important;
+    height: 48px !important;
+  }
+
+  body.about-page .footer-founder h4,
+  body.about-page .footer-founder span {
+    white-space: nowrap !important;
+  }
+}
